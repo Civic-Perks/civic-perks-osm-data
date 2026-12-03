@@ -93,6 +93,11 @@ is a pilot's shape, not a city's: full-city coverage needs tiled captures (each
 tile is one Overpass answer) and is the per-city work of the next pass. The file
 records `radiusMeters`, so no client can mistake a disk for a city.
 
+## Where it is published
+
+With the icon catalogue, in **<https://github.com/Civic-Perks/civic-perks-osm-data>** (`places/`).
+`node scripts/publish-osm-data.mjs` in the app repository refreshes it.
+
 ## Licence
 
 The data is © OpenStreetMap contributors, **ODbL-1.0**, read through the Overpass

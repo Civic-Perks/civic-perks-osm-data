@@ -62,6 +62,12 @@ so a complete rebuild cannot bloat a phone's city client.
 The cached answers live in `source/`, so a rebuild without network reproduces
 the same tree; delete a cache file to re-read that key.
 
+## Where it is published
+
+With the places tree, in **<https://github.com/Civic-Perks/civic-perks-osm-data>** (`icons/`),
+readable from `raw.githubusercontent.com` without the app. `node scripts/publish-osm-data.mjs` in the
+app repository refreshes it.
+
 ## Licence
 
 Tag data © OpenStreetMap contributors, **ODbL-1.0**, read from Taginfo. Icons
