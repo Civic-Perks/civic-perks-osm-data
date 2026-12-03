@@ -76,8 +76,10 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Phase 1 today: 6 cities captured, 1,200 places** (Lisbon, Porto, Madrid,
-Barcelona, Paris, Berlin). The remaining 41 European cities are `pending`.
+**Today: all 170 cities of the mirror's world list are captured — 45,758 places** (Europe 47 cities /
+13,100 places, Asia 56 / 14,707, Africa 24 / 6,122, North America 20 / 5,948, South America 13 / 3,766,
+Oceania 10 / 1,915). A city that has not been read yet would still be written `pending` with zero
+places; none is.
 
 ## How to add a city
 
@@ -87,11 +89,19 @@ node mirror/scripts/build-places-dataset.mjs                # offline, rebuilds 
 node tests/osm-places-dataset.mjs                           # the contract check
 ```
 
-The capture is a **1.2 km disk around the city's point** with at most 200 named
+The capture is a **1.2 km disk around the city's point** with at most 300 named
 places, tried against three public Overpass hosts with a naming User-Agent. That
 is a pilot's shape, not a city's: full-city coverage needs tiled captures (each
 tile is one Overpass answer) and is the per-city work of the next pass. The file
 records `radiusMeters`, so no client can mistake a disk for a city.
+
+For a whole continent, use the batch tool: it asks for several cities' disks in
+one query and splits the answer locally by distance, falling back to one city at
+a time when a dense group is too heavy for the public servers.
+
+```bash
+node mirror/scripts/fetch-cities-batch.mjs --continent europe
+```
 
 ## Where it is published
 
