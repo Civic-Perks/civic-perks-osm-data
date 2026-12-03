@@ -1,0 +1,1316 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "leisure",
+ "total": 1803,
+ "returned": 145,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "park",
+ "values": [
+  {
+   "value": "swimming_pool",
+   "count": 3115537,
+   "fraction": 0.2584,
+   "inWiki": true,
+   "description": "A swimming pool (water area only)",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pitch",
+   "count": 2905092,
+   "fraction": 0.2409,
+   "inWiki": true,
+   "description": "An area designed for practising sport, normally designated with appropriate markings.",
+   "icon": "pitch",
+   "match": "name"
+  },
+  {
+   "value": "garden",
+   "count": 1603473,
+   "fraction": 0.133,
+   "inWiki": true,
+   "description": "A place where flowers and other plants are grown in a decorative and structured manner or for scientific purposes.",
+   "icon": "garden",
+   "match": "name"
+  },
+  {
+   "value": "park",
+   "count": 1310182,
+   "fraction": 0.1087,
+   "inWiki": true,
+   "description": "A park, usually in an urban (municipal) setting, created for recreation and relaxation.",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "playground",
+   "count": 1025014,
+   "fraction": 0.085,
+   "inWiki": true,
+   "description": "A playground: an area designed for children to play.",
+   "icon": "playground",
+   "match": "name"
+  },
+  {
+   "value": "picnic_table",
+   "count": 512424,
+   "fraction": 0.0425,
+   "inWiki": true,
+   "description": "A table with benches for food and rest",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sports_centre",
+   "count": 271402,
+   "fraction": 0.0225,
+   "inWiki": true,
+   "description": "A sports centre is a distinct facility where sports take place within an enclosed area.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "track",
+   "count": 168475,
+   "fraction": 0.014,
+   "inWiki": true,
+   "description": "A track for running, cycling and other non-motorised racing such as horses, greyhounds.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "nature_reserve",
+   "count": 152179,
+   "fraction": 0.0126,
+   "inWiki": true,
+   "description": "A protected area of importance for wildlife, flora, fauna or features of geological or other special interest.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "fitness_centre",
+   "count": 111356,
+   "fraction": 0.0092,
+   "inWiki": true,
+   "description": "Fitness centre, health club or gym with exercise machines, fitness classes or both, for exercise.",
+   "icon": "fitness-centre",
+   "match": "name"
+  },
+  {
+   "value": "fitness_station",
+   "count": 105667,
+   "fraction": 0.0088,
+   "inWiki": true,
+   "description": "An outdoor facility where people can practise typical fitness exercises",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "outdoor_seating",
+   "count": 92057,
+   "fraction": 0.0076,
+   "inWiki": true,
+   "description": "A seating area located outside, usually for the consumption of food and drinks from neighbouring cafes and restaurants, often belonging to one or more of them, but not necessarily adjacent.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "slipway",
+   "count": 69360,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "A slipway: a ramp for launching a boat into water",
+   "icon": "slipway",
+   "match": "name"
+  },
+  {
+   "value": "bleachers",
+   "count": 62638,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "Raised, tiered rows of benches found at spectator events.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "stadium",
+   "count": 52179,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "A major sports facility with substantial tiered seating.",
+   "icon": "stadium",
+   "match": "name"
+  },
+  {
+   "value": "firepit",
+   "count": 51932,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "A fire ring or fire pit, often at a campsite or picnic site",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sports_hall",
+   "count": 49767,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A sufficiently large single room that is suitable for practising sports indoors and does not have a \"centre\" character.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "golf_course",
+   "count": 39684,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "A golf course",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "marina",
+   "count": 32062,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "A facility for mooring leisure yachts and motor boats.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "dog_park",
+   "count": 31463,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "A designated area, with or without a fenced boundary, where dog-owners are permitted to exercise their pets unrestrained.",
+   "icon": "dog-park",
+   "match": "name"
+  },
+  {
+   "value": "common",
+   "count": 30566,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "Identify land over which the public has general rights of use for certain leisure activities.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "resort",
+   "count": 26141,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A place used for relaxation or recreation, attracting visitors for vacations, tourism and/or going swimming in a pool and/or a nearby body of water.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "horse_riding",
+   "count": 22342,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A facility where people practise horse riding, usually in their spare time, e.g. a riding centre. For a riding arena use tag:leisure=pitch + tag:sport=equestrian.",
+   "icon": "horse-riding",
+   "match": "name"
+  },
+  {
+   "value": "fishing",
+   "count": 19985,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A public or private place for fishing.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sauna",
+   "count": 18341,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A room or object designed as a place to heat a wet or dry body.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "beach_resort",
+   "count": 15389,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A managed beach, including within the boundary any associated facilities. Entry may also require payment of a fee.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "water_park",
+   "count": 13379,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "An amusement park with features like water slides, recreational pools (e.g. wave pools) or lazy rivers.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "dance",
+   "count": 11884,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A dance venue or dance hall.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "miniature_golf",
+   "count": 11028,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place or area where you can play miniature golf.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "ice_rink",
+   "count": 10181,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "An artificially created place where you can skate and play bandy or ice hockey.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "amusement_arcade",
+   "count": 9317,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A venue with pay-to-play games.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bird_hide",
+   "count": 8379,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A place that is used to observe wildlife, especially birds.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bandstand",
+   "count": 8365,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A bandstand is an open structure where musical bands can perform concerts",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "schoolyard",
+   "count": 8200,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Outdoor area for spending school breaks.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "adult_gaming_centre",
+   "count": 8005,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A venue with gambling machines, usually with a minimum age requirement.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "swimming_area",
+   "count": 6908,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "An area for swimming within a larger body of water (such as a river, lake or the sea) that is marked by a rope, buoys or similar",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bowling_alley",
+   "count": 6536,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A facility that is equipped to play the game of bowling.",
+   "icon": "bowling-alley",
+   "match": "name"
+  },
+  {
+   "value": "recreation_ground",
+   "count": 6148,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "The open-air recreational space.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bathing_place",
+   "count": 6013,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An outdoor location without significant facilities that is commonly used for bathing; a wild swimming spot.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "hot_tub",
+   "count": 5457,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A very small pool with hot water and often air jets, intended for few people and no movement.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "court_area",
+   "count": 3973,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An area that contains one or more \"court sport\" pitches",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "indoor_play",
+   "count": 3786,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A indoor play area, offering play facilities and event hosting for children.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "escape_game",
+   "count": 3318,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A physical adventure game in which players solve a series of puzzles using clues, hints and strategy to complete the objectives at hand.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "disc_golf_course",
+   "count": 2868,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place to play disc golf.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 2482,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Do not use, use key:leisure with appropriate value instead.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "hackerspace",
+   "count": 1924,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place where people with common interests (science, technology, ...) meet.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "summer_camp",
+   "count": 1753,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place for supervised recreation camps for children or teenagers.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "climbing",
+   "count": 1634,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place used for climbing.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "tanning_salon",
+   "count": 1473,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Place where customers can use UV lamps to tan their skin.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pitch_area",
+   "count": 1436,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A area around one or more pitches.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "trampoline_park",
+   "count": 1279,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A leisure facility consisting of many interlinked trampolines.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "barefoot",
+   "count": 984,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Specifies that a path is specifically designed for people to walk barefoot.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sport",
+   "count": 673,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "hammock",
+   "count": 662,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A hammock, permanently located in the same place.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "wildlife_hide",
+   "count": 587,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to observe wildlife.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "shooting_ground",
+   "count": 516,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where shooting enthusiasts can practice a range of disciplines.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "paddling_pool",
+   "count": 474,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shallow pool, typically less than 30cm (1 ft.) deep, for children to play in.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "social_club",
+   "count": 474,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A member's club which typically provides facilities similar to pub.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pitch_surface",
+   "count": 426,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "practice_pitch",
+   "count": 409,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small place set up for practicing a given sport, but not appropriate for a full game.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "spa",
+   "count": 378,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "batting_cage",
+   "count": 311,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A batting cage is an area where someone practice batting or catching.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "park_connector",
+   "count": 299,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "parklet",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Sidewalk extension on parking lanes that provides more space and amenities for people using the street.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sunbathing",
+   "count": 242,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A designated outdoor place for sunbathing.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "high_ropes_course",
+   "count": 211,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An adventure park, where people climb, walk or otherwise move on prebuilt wires and other objects.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pit",
+   "count": 202,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "piste",
+   "count": 200,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "grass",
+   "count": 198,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 190,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "table",
+   "count": 190,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 177,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "bike_park",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area designed for practising cycling skills, usually featuring obstacles, jumps, berms or technical trail features. May be designed for BMX, mountain bikes, dirt jumping, pump tracks or skills areas.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "maze",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "racetrack",
+   "count": 154,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "racetrack",
+   "match": "name"
+  },
+  {
+   "value": "village_swing",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A traditional large swing designed for multiple adults",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "club",
+   "count": 147,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "mixed-use_track",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "hot_spring",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:natural=hot_spring or tag:bath:type=hot_spring instead.",
+   "icon": "hot-spring",
+   "match": "name"
+  },
+  {
+   "value": "picnic_platform",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "axe_throwing",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A facility equipped to play the game of axe throwing.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sport_pitch",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "soccer_golf",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place or area where you can play soccer golf.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "star_gazing",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "graffiti_wall",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "park_footway",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "swimming_platform",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A swimming platform.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "fox_covert",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A planted or natural area set aside as habitat for foxes used in fox hunting.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bleacher",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "wellness",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wellness establishment.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "turkish_bath",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:amenity=public_bath + tag:bath:type=hammam instead.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "craft_studio",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where customers pay to make their own handicrafts on the premises.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "long_jump",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "music_venue",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An indoor place to hear live music which is not a theatre.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "swimming",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "swimming",
+   "match": "name"
+  },
+  {
+   "value": "water_slide",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "picnic_site",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "picnic-site",
+   "match": "name"
+  },
+  {
+   "value": "ski_resort",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "karaoke",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "karaoke",
+   "match": "name"
+  },
+  {
+   "value": "sport_park",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "square",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "square",
+   "match": "name"
+  },
+  {
+   "value": "range",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "nature_wood",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sailing_club",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:club=sailing or tag:club=sport + tag:sport=sailing instead.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "arena",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:leisure=sports_centre, tag:leisure=stadium or tag:leisure=pitch instead.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "mahjong",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "events",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place that provides facilities for events such as banquets, weddings etc.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "arcade_machine",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An arcade machine.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "grandstand",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "school",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "festival_grounds",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place dedicated for festivals - like song and dance festivals",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "offroad_driving",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "shooting_range",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "indoor_seating",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "picnic",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area set aside for casual outdoor eating.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "picnic_table;firepit",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "terrace",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "diving_platform",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pavilion",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "disused:<different>",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "golf_greens",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "stage",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "animal_training",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "*",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "aikido_dojo",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sports",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "village_green",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "firepit;picnic_table",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "stadium;pitch",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "hunting_reserve",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A hunting reserve.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sports_centre;pitch",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "beach",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A purposely built structure on the shore for recreational purposes. Note that natural=beach is commonly used also for those",
+   "icon": "beach",
+   "match": "name"
+  },
+  {
+   "value": "courtyard",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "patio",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "pool",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "recreation_center",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "sport_centre",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "commons",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "shooting-ground",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "beach_resort_hut",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "bingo_hall",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An establishment for playing in game of bingo.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "rage_room",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rage room, also known as smash room or anger room, is a space where individuals can release their frustration by smashing and destroying objects.",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "archery_station",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "free_flying",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  },
+  {
+   "value": "urban equip",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "group"
+  }
+ ]
+}

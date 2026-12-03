@@ -1,0 +1,596 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "healthcare",
+ "total": 1564,
+ "returned": 65,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "hospital",
+ "values": [
+  {
+   "value": "pharmacy",
+   "count": 330831,
+   "fraction": 0.2958,
+   "inWiki": true,
+   "description": "A shop where a pharmacist sells prescription medications. Used in addition to tag:amenity=pharmacy.",
+   "icon": "pharmacy",
+   "match": "name"
+  },
+  {
+   "value": "doctor",
+   "count": 157024,
+   "fraction": 0.1404,
+   "inWiki": true,
+   "description": "A place to get medical attention or a check up from a physician. Used in addition to tag:amenity=doctors.",
+   "icon": "doctor",
+   "match": "name"
+  },
+  {
+   "value": "clinic",
+   "count": 151521,
+   "fraction": 0.1355,
+   "inWiki": true,
+   "description": "A medical facility, with more staff than a doctor's office, that does not admit inpatients. Used in addition to tag:amenity=clinic.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "hospital",
+   "count": 134701,
+   "fraction": 0.1204,
+   "inWiki": true,
+   "description": "A hospital providing in-patient medical treatment, used in addition to tag:amenity=hospital.",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "dentist",
+   "count": 130954,
+   "fraction": 0.1171,
+   "inWiki": true,
+   "description": "A dentist practice / surgery. Used in addition to amenity=dentist",
+   "icon": "dentist",
+   "match": "name"
+  },
+  {
+   "value": "centre",
+   "count": 46776,
+   "fraction": 0.0418,
+   "inWiki": true,
+   "description": "Unspecific healthcare facility. Usage without further specification is discouraged.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "physiotherapist",
+   "count": 29285,
+   "fraction": 0.0262,
+   "inWiki": true,
+   "description": "A facility where a physiotherapist practices physical therapy (kinesiology, exercise, mobilization, etc).",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "alternative",
+   "count": 25679,
+   "fraction": 0.023,
+   "inWiki": true,
+   "description": "A facility where alternative or complementary medicine is practiced: e.g. acupuncture, chiropractic, naturopathy, etc.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "laboratory",
+   "count": 24158,
+   "fraction": 0.0216,
+   "inWiki": true,
+   "description": "A medical laboratory, a place which performs analysis and diagnostics on body fluids.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 22627,
+   "fraction": 0.0202,
+   "inWiki": true,
+   "description": "Unspecific healthcare object. Usage without further specification is discouraged.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "psychotherapist",
+   "count": 11060,
+   "fraction": 0.0099,
+   "inWiki": true,
+   "description": "An office of a psychotherapist or clinical psychologist.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "optometrist",
+   "count": 7005,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "An optometrist's office",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "rehabilitation",
+   "count": 6205,
+   "fraction": 0.0055,
+   "inWiki": true,
+   "description": "Medical rehabilitation facility, usually inpatient or residential",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "podiatrist",
+   "count": 5381,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "The office of a podiatrist for the treatment of disorders of the foot, ankle, and lower extremities.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "counselling",
+   "count": 4830,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "A facility where health counselling is provided, e.g. dietitian, nutrition, addiction.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "nurse",
+   "count": 3582,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "A facility where a trained health professional (nurse) provides healthcare, who is not a physician.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "speech_therapist",
+   "count": 3474,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "A speech therapist, a health specialist who deals with speech, voice, swallowing or hearing impairment.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "blood_donation",
+   "count": 2641,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "Facility where you can donate blood, plasma and/or platelets, and possibly have stem cell samples taken",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "hospice",
+   "count": 2191,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A facility which provides palliative care to terminally ill people and support to their relatives.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "occupational_therapist",
+   "count": 2174,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A facility where an occupational therapist practices.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "dialysis",
+   "count": 1782,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "Facility where people can get dialysis.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "sample_collection",
+   "count": 1781,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "Site or dedicated healthcare facility where samples of blood/urine/etc are obtained or collected for purpose of analyzing them for healthcare diagnostics.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "midwife",
+   "count": 1637,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A facility where healthcare is provided by a midwife, a health professional who cares for mothers and newborns around childbirth",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "audiologist",
+   "count": 1415,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A facility where an audiologist identifies and treats hearing problems.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "birthing_centre",
+   "count": 1100,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "An outpatient birthing centre operated primarily by midwives, where pregnant mothers in labor can deliver their babies.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "community_health_worker",
+   "count": 1080,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A community health worker, a trained member of a community who provides basic health and medical care within their community.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "health_aide",
+   "count": 1042,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A community-based front-line health worker trained to provide basic care and connect people with healthcare services.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "vaccination_centre",
+   "count": 461,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A healthcare facility specifically dedicated to administering vaccinations to individuals, to provide immunisation against infectious diseases.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "blood_bank",
+   "count": 378,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A center where blood gathered as a result of blood donation is stored and preserved for later use in blood transfusion",
+   "icon": "blood-bank",
+   "match": "name"
+  },
+  {
+   "value": "health_post",
+   "count": 313,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A village or neighborhood health post, without a permanent physician.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "nutrition_counselling",
+   "count": 292,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "a place where a dietitian, dietician or nutritionist provides a dietary counselling.",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "department",
+   "count": 213,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "midwife;clinic",
+   "count": 182,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "medical_imaging",
+   "count": 138,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "primary",
+   "count": 125,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "nursing_home",
+   "count": 106,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "speech_therapist;occupational_therapist",
+   "count": 104,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "emergency_ward",
+   "count": 92,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 84,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "mental_health_clinic",
+   "count": 83,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "radiology",
+   "count": 71,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "speech_therapist;occupational_therapist;physiotherapist",
+   "count": 63,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "therapist",
+   "count": 63,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "doctor, pharmacy, birthing center",
+   "count": 61,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "home_care",
+   "count": 61,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "doctors;clinic",
+   "count": 60,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "paramedic",
+   "count": 60,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "psychiatry",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "clinic;midwife",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "veterinary",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "veterinary",
+   "match": "name"
+  },
+  {
+   "value": "center",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "clinic;doctor",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "nursing",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "departement",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "health_centre",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "psychomotricist",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "doctor;pharmacy",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "dispensory",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "doctors",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "doctor",
+   "match": "alias"
+  },
+  {
+   "value": "psychologist",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "sanatorium",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "mental_health",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "ward",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "chiropractor",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  },
+  {
+   "value": "specialist",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "group"
+  }
+ ]
+}

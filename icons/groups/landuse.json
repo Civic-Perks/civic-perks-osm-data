@@ -1,0 +1,1937 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "landuse",
+ "total": 2175,
+ "returned": 214,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "landuse",
+ "values": [
+  {
+   "value": "farmland",
+   "count": 11957967,
+   "fraction": 0.2239,
+   "inWiki": true,
+   "description": "Area of farmland used mainly for tillage (annual crops).",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "residential",
+   "count": 10855996,
+   "fraction": 0.2033,
+   "inWiki": true,
+   "description": "A portion of land predominantly used for residential purposes.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "grass",
+   "count": 7803405,
+   "fraction": 0.1461,
+   "inWiki": true,
+   "description": "A smaller area of grass, usually mown and managed.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "forest",
+   "count": 6190446,
+   "fraction": 0.1159,
+   "inWiki": true,
+   "description": "Forest or woodland, sometimes considered to be restricted to managed woodlands or tree plantations.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "meadow",
+   "count": 5660344,
+   "fraction": 0.106,
+   "inWiki": true,
+   "description": "An area of meadow or pasture: land primarily vegetated by grass and other non-woody plants, mainly used for hay or grazing.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "orchard",
+   "count": 1913441,
+   "fraction": 0.0358,
+   "inWiki": true,
+   "description": "Used to mark intentional planting of trees or shrubs maintained for food production",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "farmyard",
+   "count": 1657652,
+   "fraction": 0.031,
+   "inWiki": true,
+   "description": "Area of land with farm buildings (farmhouse, sheds, stables, barns, etc.).",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "industrial",
+   "count": 1471970,
+   "fraction": 0.0276,
+   "inWiki": true,
+   "description": "An area with predominantly workshops, factories or warehouses.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "vineyard",
+   "count": 886313,
+   "fraction": 0.0166,
+   "inWiki": true,
+   "description": "Used to tag vineyards, a piece of land where grapes are grown.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "commercial",
+   "count": 610805,
+   "fraction": 0.0114,
+   "inWiki": true,
+   "description": "A commercial zone, predominantly offices or services.",
+   "icon": "commercial",
+   "match": "name"
+  },
+  {
+   "value": "cemetery",
+   "count": 607724,
+   "fraction": 0.0114,
+   "inWiki": true,
+   "description": "A place where people, or sometimes animals are buried that isn't part of a place of worship",
+   "icon": "cemetery",
+   "match": "name"
+  },
+  {
+   "value": "allotments",
+   "count": 499685,
+   "fraction": 0.0094,
+   "inWiki": true,
+   "description": "allotment gardens with multiple land parcels assigned to individuals or families for gardening.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "retail",
+   "count": 428080,
+   "fraction": 0.008,
+   "inWiki": true,
+   "description": "An area that encloses predominantly shops.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 278321,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "An area being built on.",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "basin",
+   "count": 275858,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "An area of land artificially graded to hold water. Includes also structures typically without water.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "quarry",
+   "count": 255714,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "An area of land used for surface extraction (open-pit mining).",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "recreation_ground",
+   "count": 195367,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "An open green space for general recreation, which often includes formal or informal pitches, nets and so on. Often municipally owned, sometimes part of colleges / companies or commercially operated.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "reservoir",
+   "count": 184942,
+   "fraction": 0.0035,
+   "inWiki": true,
+   "description": "Using this tag is discouraged; use tag:natural=water + tag:water=reservoir instead.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "flowerbed",
+   "count": 166334,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "An area designated for flowers.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "religious",
+   "count": 165800,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "An area used for religious purposes.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "brownfield",
+   "count": 163497,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "Land which was developed which is no longer in use.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "greenhouse_horticulture",
+   "count": 125023,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "Land area used for growing plants in greenhouses.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "aquaculture",
+   "count": 103292,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "An area on land or water that is used to farm aquatic organisms.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "railway",
+   "count": 101942,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "An area of land dedicated to train operation or support, including areas around tracks, rail corridors, yards, sidings, station complexes, and ancillary man-made objects along the tracks.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "garages",
+   "count": 98976,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "An area occupied by multiple private garage buildings.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "military",
+   "count": 97242,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "Area used for military purposes.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "greenfield",
+   "count": 95572,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "Undeveloped land scheduled to turn into a construction site",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "village_green",
+   "count": 91351,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A village green is a distinctive area of grassy public land in a village centre. Not a generic tag for urban greenery.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "plant_nursery",
+   "count": 88169,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Represents land that is used solely for plant nurseries, which grow live plants.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "logging",
+   "count": 76782,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "An area where some or all trees have been cut down.",
+   "icon": "logging",
+   "match": "name"
+  },
+  {
+   "value": "landfill",
+   "count": 59004,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A site for permanent or long term storage of waste materials.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "education",
+   "count": 45862,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "An area used by educational facilities.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "static_caravan",
+   "count": 33497,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A plot for static caravans.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "highway",
+   "count": 31114,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A land used for a highway, including all auxiliary areas like associated footways and verges, ditches, etc.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "salt_pond",
+   "count": 21714,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A place where sea water is evaporated to extract its salt",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "greenery",
+   "count": 14393,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An area covered in unspecified or various types of decorative vegetation. Consider using a more specific tag instead",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "animal_keeping",
+   "count": 11521,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An area of land that is used to keep animals",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "plantation",
+   "count": 6343,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Unclear meaning, see instead landuse=orchard, landuse=plant_nursery, landuse=forest and landuse=farmland.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "conservation",
+   "count": 4346,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "winter_sports",
+   "count": 4331,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An area dedicated to winter sports (e.g. skiing)",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "traffic_island",
+   "count": 4021,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Usually a pedestrian refuge in the middle of highways linked by crossings.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "farm",
+   "count": 3806,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:landuse=farmyard or tag:landuse=farmland instead.",
+   "icon": "farm",
+   "match": "name"
+  },
+  {
+   "value": "yes",
+   "count": 3457,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Pointless tag adding no value, never use it",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "paddy",
+   "count": 3366,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An area of farmland where the surface and shape of the ground is suitable for growing rice.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "institutional",
+   "count": 3245,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Land used for institutional purposes. May include buildings for the government, associations or social facilities and their associated infrastructure like car parks, service roads, yards etc.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "apiary",
+   "count": 2921,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An area of land where beehives of honey bees are kept.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "harbour",
+   "count": 2559,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "The harbour land, consisting of queys, wharfs, piers, warehouses, storage areas, stockpiles, service roads, railway tracks, and much more. Often behind a fence with its own access control.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "reservoir_watershed",
+   "count": 2150,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A restricted area around a public water supply in order to ensure clean water.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "civic_admin",
+   "count": 1906,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used for civic / governmental / public institutional administration buildings.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "depot",
+   "count": 1900,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used as a depot for trains, buses, trams, containers or other objects.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "shrubs",
+   "count": 1727,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area of cultivated decorative shrubs or bushes",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "tree_pit",
+   "count": 1555,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A planting area for trees, typically found in urban settings.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "churchyard",
+   "count": 1401,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Area surrounding a church or chapel — Deprecated: consider tag:landuse=religious instead.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "clearing",
+   "count": 1361,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "governmental",
+   "count": 1261,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 1213,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "mine",
+   "count": 996,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "healthcare",
+   "count": 995,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area of land used for healthcare purposes.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "agriculture",
+   "count": 980,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:landuse=farmland, tag:landuse=meadow or tag:landuse=orchard instead.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "school",
+   "count": 904,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "greenhouse",
+   "count": 763,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "storage",
+   "count": 763,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "tourism",
+   "count": 732,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "government",
+   "count": 646,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "fairground",
+   "count": 640,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A site where the fair takes place.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "peat_cutting",
+   "count": 621,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An excavation created by the removal of peat",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "civic",
+   "count": 584,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used for civil services such as post offices, libraries or fire stations.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "sand",
+   "count": 537,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "wasteland",
+   "count": 517,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "grave_yard",
+   "count": 504,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "gravel",
+   "count": 502,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "livestock",
+   "count": 493,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:landuse=farmyard or tag:landuse=meadow instead.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "public",
+   "count": 429,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "service",
+   "count": 411,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "paddock",
+   "count": 375,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "parking",
+   "count": 368,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "parking",
+   "match": "name"
+  },
+  {
+   "value": "road",
+   "count": 351,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "plot",
+   "count": 335,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "garden",
+   "count": 330,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "garden",
+   "match": "name"
+  },
+  {
+   "value": "utility",
+   "count": 329,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "forestry",
+   "count": 287,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used for forestry activity.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "common",
+   "count": 268,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "mixed",
+   "count": 267,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "culture",
+   "count": 264,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used for cultural endeavours.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "scrub",
+   "count": 262,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "shelterbelt",
+   "count": 262,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "logistics",
+   "count": 259,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "animal_enclosure",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "settlement",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "natural_reserve",
+   "count": 233,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "water_wellfield",
+   "count": 217,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "park",
+   "count": 215,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "cattlegrave",
+   "count": 212,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "emergency",
+   "count": 210,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "leisure",
+   "count": 205,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "houseboat",
+   "count": 196,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "civil",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "pasture",
+   "count": 184,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "dump",
+   "count": 172,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "piste",
+   "count": 169,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "residential (Individual Dwelling Unit)",
+   "count": 168,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "dirt",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "abandoned",
+   "count": 160,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "mine_spoils",
+   "count": 160,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "general_building",
+   "count": 159,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "water_storage",
+   "count": 158,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "grassland",
+   "count": 150,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "urban_green",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "observatory",
+   "count": 130,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "special_use",
+   "count": 127,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "vacant",
+   "count": 120,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "border_control",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "breeding",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Land which is used for breeding animals",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "canal",
+   "count": 105,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "land used for a canal, including all auxiliary areas like associated towpath, turning basins, bridge ramps and turnpikes, etc.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "outdoor",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "none",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "courtyard",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "open",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "college_court",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "lane",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "patio",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "kitchen_garden",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "hospital",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "street",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Rarely used duplicate of tag:landuse=highway.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "government_office",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "playground",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "playground",
+   "match": "name"
+  },
+  {
+   "value": "campements d'éleveurs",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "events_venue_plot",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "motorway",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "windfarm",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "public_works",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "non-military government-owned land (not buildings) not generally accessible to the public and for which no other landuse tag applies.  Such uses include waterworks, wastewater treatment planta, vehicle depots, highway maintenance yards, clo",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "agricultural",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "gravel lot",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "fixme",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "aire de battage",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "resort",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "sport",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "fuel",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "recreation",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "research",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "police",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "dehesa",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "schoolyard",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "concrete_surface",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "paved",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "disused",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "square",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "square",
+   "match": "name"
+  },
+  {
+   "value": "corral",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "concrete",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "cutting",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "gher",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "airport",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "name"
+  },
+  {
+   "value": "natural",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "natural",
+   "match": "name"
+  },
+  {
+   "value": "unknown",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "green",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "ground",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "industrial;retail",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "transportation",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "autodrome",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "nature_reserve",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "pipeline",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "bain",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "beach_section",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "reclaimed",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "community_services",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "land",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "parcel",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "ruins",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "golf",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "golf",
+   "match": "name"
+  },
+  {
+   "value": "highway_island",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "embassy_compound",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "fishfarm",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "prison",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "prison",
+   "match": "name"
+  },
+  {
+   "value": "fell",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "livestock_dip",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "waterway",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "cropland",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "drainage",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "orchard abandon",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "planned",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "asphalt",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "clearcut",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "college",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "college",
+   "match": "name"
+  },
+  {
+   "value": "power",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "zone_of_alienation",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "bare_ground",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "geoglyph",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "horticulture",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area used for horticulture.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "marketplace",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "pitch",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "name"
+  },
+  {
+   "value": "public_facility",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "shrubbery",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "storage_area",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "office",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "warehouse",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "water",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "name"
+  },
+  {
+   "value": "community_food_growing",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "coppice",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "gravel_pit",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "pit",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "radio",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "transport",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "trees",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:landuse=forest or tag:landuse=orchard instead.",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "famy",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "greenland",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "pedestrian",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "Public Attractions and Landmarks",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "city_green",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "crop_land",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "reforestation",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "traffic",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "other",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "Spontaneous Camp",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  },
+  {
+   "value": "training",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landuse",
+   "match": "group"
+  }
+ ]
+}

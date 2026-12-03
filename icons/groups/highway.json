@@ -1,0 +1,974 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "highway",
+ "total": 699,
+ "returned": 107,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "marker",
+ "values": [
+  {
+   "value": "residential",
+   "count": 70222121,
+   "fraction": 0.2297,
+   "inWiki": true,
+   "description": "Road in a residential area",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "service",
+   "count": 66766056,
+   "fraction": 0.2184,
+   "inWiki": true,
+   "description": "Provides access to a building, service station, beach, campsite, industrial estate, business park, etc.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "footway",
+   "count": 33617193,
+   "fraction": 0.11,
+   "inWiki": true,
+   "description": "A path mainly or exclusively for pedestrians.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "track",
+   "count": 30301834,
+   "fraction": 0.0991,
+   "inWiki": true,
+   "description": "A minor land-access road like a farm or forest track.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "unclassified",
+   "count": 18624539,
+   "fraction": 0.0609,
+   "inWiki": true,
+   "description": "Public access road, non-residential.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "path",
+   "count": 16722363,
+   "fraction": 0.0547,
+   "inWiki": true,
+   "description": "A generic path used by pedestrians, small vehicles, for animal riding or livestock walking. Not designated for use by two-track vehicles. Unless subtagged very broad, non-specific meaning.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crossing",
+   "count": 13858500,
+   "fraction": 0.0453,
+   "inWiki": true,
+   "description": "The location of a street crossing for pedestrians, cyclists, or equestrians.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tertiary",
+   "count": 9244816,
+   "fraction": 0.0302,
+   "inWiki": true,
+   "description": "A road linking small settlements, or the local centres of a large town or city.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "street_lamp",
+   "count": 6886481,
+   "fraction": 0.0225,
+   "inWiki": true,
+   "description": "A single pole with one or more lights to illuminate the street.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "secondary",
+   "count": 5922471,
+   "fraction": 0.0194,
+   "inWiki": true,
+   "description": "A highway linking large towns. In cities, an arterial road of lesser importance.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bus_stop",
+   "count": 4231231,
+   "fraction": 0.0138,
+   "inWiki": true,
+   "description": "A bus stop is a place where public buses stop for passengers.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "primary",
+   "count": 4166189,
+   "fraction": 0.0136,
+   "inWiki": true,
+   "description": "A major highway linking large towns. In cities, a major arterial road.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "turning_circle",
+   "count": 2577600,
+   "fraction": 0.0084,
+   "inWiki": true,
+   "description": "A widened area of road that allows vehicles to turn more easily.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stop",
+   "count": 2567994,
+   "fraction": 0.0084,
+   "inWiki": true,
+   "description": "A point at which a vehicle must come to a complete stop.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "living_street",
+   "count": 2363369,
+   "fraction": 0.0077,
+   "inWiki": true,
+   "description": "Road with very low speed limits and other pedestrian friendly traffic rules.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cycleway",
+   "count": 2282082,
+   "fraction": 0.0075,
+   "inWiki": true,
+   "description": "For designated cycleways.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "steps",
+   "count": 2169140,
+   "fraction": 0.0071,
+   "inWiki": true,
+   "description": "For flights of steps on footways and paths.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_signals",
+   "count": 2039809,
+   "fraction": 0.0067,
+   "inWiki": true,
+   "description": "A traffic signal (or a set of those) for regulating circulation.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trunk",
+   "count": 2032137,
+   "fraction": 0.0066,
+   "inWiki": true,
+   "description": "An important road that is not a motorway.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "give_way",
+   "count": 1732780,
+   "fraction": 0.0057,
+   "inWiki": true,
+   "description": "Used to mark give way (also known as yield) signs or markings.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorway",
+   "count": 1385986,
+   "fraction": 0.0045,
+   "inWiki": true,
+   "description": "High capacity highways designed to safely carry fast motor traffic.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorway_link",
+   "count": 925514,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "The link roads (sliproads / ramps) leading to and from a motorway.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pedestrian",
+   "count": 899377,
+   "fraction": 0.0029,
+   "inWiki": true,
+   "description": "Roads mainly / exclusively for pedestrians",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trunk_link",
+   "count": 595139,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "The link road (sliproad / ramp) leading to and from a trunk highway.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "primary_link",
+   "count": 500746,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "Connecting slip roads/ramps of primary highways",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "construction",
+   "count": 448110,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A highway (road, track or path) currently under construction.",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "secondary_link",
+   "count": 387658,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "Connecting slip roads/ramps of secondary highways",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tertiary_link",
+   "count": 281872,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Connecting slip road/ramp of a tertiary highway.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "milestone",
+   "count": 248529,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Stone or metal marker on the side of a road indicating a reference and an approximation of the distance travelled.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorway_junction",
+   "count": 241373,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "An exit from a motorway or other major road.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "platform",
+   "count": 191698,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A platform at a bus stop or station.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "turning_loop",
+   "count": 169850,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A widened area of a highway with a non-traversable island for turning around, often circular and at the end of a road.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "proposed",
+   "count": 164209,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A road that is about to be built, but where any construction work hasn't yet been started.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bridleway",
+   "count": 123612,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A way intended for use by equestrians.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "corridor",
+   "count": 83843,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A corridor inside a building",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "speed_camera",
+   "count": 79490,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A fixed road-side or overhead speed camera.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "passing_place",
+   "count": 71017,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A passing place on a single track road.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "emergency_access_point",
+   "count": 61348,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Sign number which can be used to define your current position in case of an emergency.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "elevator",
+   "count": 59582,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An elevator (or lift) is used to travel vertically, providing passenger and freight access between pathways at different floor levels. May be solely vertical (typical case) or inclined.",
+   "icon": "elevator",
+   "match": "name"
+  },
+  {
+   "value": "mini_roundabout",
+   "count": 58452,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A road junction where the traffic goes around a painted circle or traversable island and has right of way.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "raceway",
+   "count": 46642,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A racetrack for motorised racing, e.g. cars, motorbikes and karts.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rest_area",
+   "count": 42688,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Place where drivers can leave the road to rest, but not refuel.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "busway",
+   "count": 40694,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A dedicated, separate roadway for buses.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_mirror",
+   "count": 39638,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Mirror that reflects the traffic on one road when direct view is blocked.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "road",
+   "count": 39452,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Road with unknown classification.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "services",
+   "count": 32891,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Place where drivers can leave a road to refuel, rest, or take refreshments.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "emergency_bay",
+   "count": 21466,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An area beside a highway where you can safely stop your car in case of breakdown or emergency.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trailhead",
+   "count": 19190,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A trailhead is a designated or customary place where a trip on a trail begins or ends.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_sign",
+   "count": 10021,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Traffic sign object at its actual location.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "toll_gantry",
+   "count": 7838,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A tag on a node to denote a transponder or camera gantry that exists for the purpose of electronically collecting tolls.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "priority",
+   "count": 7551,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Identifies an intersection at which one road has the right of way (priority) while another road must stop or give way.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "speed_display",
+   "count": 5671,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dynamic electronic sign that displays the speed of the passer-by motorist",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "via_ferrata",
+   "count": 5162,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A mountain route equipped with fixed cables, stemples, ladders, and bridges where climber is attached to supporting equipment limiting fall.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "no",
+   "count": 3977,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Sometimes used to show that a way is not a (physical) highway on objects where it would not be obvious otherwise.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ladder",
+   "count": 2600,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Use for a ladder, a vertical or inclined set of steps or rungs intended for climbing or descending of a person with the help of hands.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "planned",
+   "count": 2277,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "escape",
+   "count": 2089,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Emergency lane beside long descending slopes for trucks to stop after brake failure.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hitchhiking",
+   "count": 1551,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A designated slugging location.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cyclist_waiting_aid",
+   "count": 1119,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Street furniture and devices for cyclists that are intended to make waiting at esp. traffic lights more comfortable.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_island",
+   "count": 918,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_calming",
+   "count": 838,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_signals;crossing",
+   "count": 708,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sidewalk",
+   "count": 688,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bus_guideway",
+   "count": 574,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A busway that is side guided \"rails like\", not suitable for other traffic.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "disused",
+   "count": 356,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "yes",
+   "count": 318,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Do not use, use tag:highway=road instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scramble",
+   "count": 285,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dummy",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "edge",
+   "count": 195,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fake_speed_camera",
+   "count": 185,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "no_traffic_signals",
+   "count": 185,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crossing;traffic_signals",
+   "count": 174,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "abandoned",
+   "count": 172,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "razed",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Unmaintained Track Road",
+   "count": 134,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stop;crossing",
+   "count": 116,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "turntable",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A circular section of road that can rotate, allowing motor vehicles to be rotated in a tight space.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "junction",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "route",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "demolished",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle_junction",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ford",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pathway",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "footpath",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Residential",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "red_light_camera",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A fixed road-side or overhead red light enforcement camera.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "foot",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crossing;stop",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lot_limit",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residential_link",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "winter",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bus_stop;street_lamp",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "street_sign",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stop_position",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "link",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "turning_circle;crossing",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crossing;give_way",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wheelwash",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "closed",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobile_speed_camera",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "give_way;crossing",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "proposal",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "destroyed",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "culvert",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "platform;bus_stop",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residencial",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tram_crossing",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  }
+ ]
+}

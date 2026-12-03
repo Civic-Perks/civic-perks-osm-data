@@ -1,0 +1,1766 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "natural",
+ "total": 1228,
+ "returned": 195,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "mountain",
+ "values": [
+  {
+   "value": "tree",
+   "count": 35272885,
+   "fraction": 0.3633,
+   "inWiki": true,
+   "description": "A single tree.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "water",
+   "count": 23839707,
+   "fraction": 0.2456,
+   "inWiki": true,
+   "description": "Any inland body of water, from natural such as a lake or pond to artificial like a moat or canal.",
+   "icon": "water",
+   "match": "name"
+  },
+  {
+   "value": "wood",
+   "count": 12864975,
+   "fraction": 0.1325,
+   "inWiki": true,
+   "description": "Tree-covered area (a 'forest' or 'wood')",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "scrub",
+   "count": 5882183,
+   "fraction": 0.0606,
+   "inWiki": true,
+   "description": "Uncultivated land covered with shrubs, bushes or stunted trees.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "wetland",
+   "count": 5213206,
+   "fraction": 0.0537,
+   "inWiki": true,
+   "description": "A natural area subject to inundation or with waterlogged ground",
+   "icon": "wetland",
+   "match": "name"
+  },
+  {
+   "value": "grassland",
+   "count": 2468461,
+   "fraction": 0.0254,
+   "inWiki": true,
+   "description": "An area where the vegetation is dominated by grasses and other herbaceous (non-woody) plants.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "tree_row",
+   "count": 2163528,
+   "fraction": 0.0223,
+   "inWiki": true,
+   "description": "A line of trees.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bare_rock",
+   "count": 1354566,
+   "fraction": 0.014,
+   "inWiki": true,
+   "description": "An area with sparse or no vegetation, so that the bedrock becomes visible",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "coastline",
+   "count": 1296695,
+   "fraction": 0.0134,
+   "inWiki": true,
+   "description": "The line between sea and land indicating mean high water (springs): the water lies on the right side of the way.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "peak",
+   "count": 1118715,
+   "fraction": 0.0115,
+   "inWiki": true,
+   "description": "The top (summit) of a hill or mountain.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "cliff",
+   "count": 1061160,
+   "fraction": 0.0109,
+   "inWiki": true,
+   "description": "A vertical or almost vertical natural drop in terrain, usually with a bare rock surface. The bottom of the cliff is on the right side of the way.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "heath",
+   "count": 696806,
+   "fraction": 0.0072,
+   "inWiki": true,
+   "description": "A dwarf-shrub habitat, characterised by open, low growing woody vegetation, often dominated by plants of the Ericaceae.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "sand",
+   "count": 599904,
+   "fraction": 0.0062,
+   "inWiki": true,
+   "description": "An area covered by sand with no or very little vegetation.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "scree",
+   "count": 407310,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "Unconsolidated angular stones formed by rockfall and weathering from adjacent rock faces.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shrub",
+   "count": 318973,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "A small to medium-sized single shrub, usually less than 6 meters tall.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "spring",
+   "count": 285880,
+   "fraction": 0.0029,
+   "inWiki": true,
+   "description": "A place where ground water flows naturally from the ground",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "ridge",
+   "count": 274875,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "A mountain landform with a continuous elevated crest or linear hill",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "beach",
+   "count": 251378,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "Landform along a body of water which consists of sand, shingle or other loose material.",
+   "icon": "beach",
+   "match": "name"
+  },
+  {
+   "value": "rock",
+   "count": 250831,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "A notable rock or group of rocks attached to the underlying bedrock",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "glacier",
+   "count": 118850,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A permanent body of ice formed naturally from snow that is moving under its own weight.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shrubbery",
+   "count": 106596,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "An area of woody shrubbery that is actively maintained or pruned by humans. A slightly wilder look is also possible.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "reef",
+   "count": 106285,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A feature (rock, sandbar, coral, etc) lying permanently beneath the surface of the water.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "stone",
+   "count": 97079,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A single notable freestanding rock, which may differ from the composition of the terrain it lies in.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bay",
+   "count": 95053,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "Named area of water mostly surrounded by land but with level connection to the ocean or a lake.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shingle",
+   "count": 89679,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "An accumulation of rounded rock fragments on a beach or riverbed.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "saddle",
+   "count": 81356,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "The lowest point along a ridge or between two mountain tops.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "cave_entrance",
+   "count": 73584,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "An entrance to a cave: a natural underground space large enough for a human to enter",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "cape",
+   "count": 65005,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A piece of elevated land sticking out into the sea or large lake.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "valley",
+   "count": 64802,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A natural depression flanked by ridges or ranges of mountains or hills",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hill",
+   "count": 64595,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A hill is a landform that is elevated above the surrounding terrain, but is smaller than a mountain.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "land",
+   "count": 56236,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use multipolygon relation for islands in lakes and rivers or tag:natural=coastline and tag:place=island for islands in the sea instead.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "sinkhole",
+   "count": 56186,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A natural depression or hole in the surface topography.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "landform",
+   "count": 49897,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A various geological features.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "fell",
+   "count": 38157,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Habitat above tree line covered with grass, dwarf shrubs and mosses.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "crevasse",
+   "count": 36945,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A large crack in a glacier",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "mud",
+   "count": 28679,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Area covered with mud: water saturated fine grained soil without significant plant growth.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "earth_bank",
+   "count": 23697,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Large erosion gully or steep earth bank.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "gully",
+   "count": 21306,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Small scale cut in relief created by water erosion.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "tree_group",
+   "count": 20483,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Small group of trees.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "tree_stump",
+   "count": 14081,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A base remaining from a cut down or broken tree.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "strait",
+   "count": 10445,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A narrow area of water surrounded by land on two sides and by water on two other sides.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "volcano",
+   "count": 10387,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An opening exposed on the earth's surface where volcanic material is emitted.",
+   "icon": "volcano",
+   "match": "name"
+  },
+  {
+   "value": "arete",
+   "count": 9656,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A thin, almost knife-like, ridge of rock which is typically formed when two glaciers erode parallel U-shaped valleys",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "grass",
+   "count": 9072,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Area, typically covered by grass.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "birds_nest",
+   "count": 8781,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A natural bird's nest.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "mountain_range",
+   "count": 8035,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A mountain range, a series of high ridges and mountain peaks ranged in a line and connected by high ground.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "landslide",
+   "count": 8032,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Debris fields from large-scale down-slope earth movements.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shoal",
+   "count": 7943,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An area of the water floor which nears the water surface and is exposed at low tide or when a river/lake is not full of water.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hot_spring",
+   "count": 7458,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A spring of geothermally heated groundwater",
+   "icon": "hot-spring",
+   "match": "name"
+  },
+  {
+   "value": "tree , genus:en=coconut",
+   "count": 6770,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "peninsula",
+   "count": 4052,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A piece of land projecting into water from a larger land mass, nearly surrounded by water",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 4042,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "islet",
+   "count": 3987,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "termite_mound",
+   "count": 3906,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A termite mound is the aboveground part of a termite nest.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "dune",
+   "count": 3682,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A hill of sand formed by wind, covered with no or very little vegetation",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "plant",
+   "count": 3150,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A plant.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "slope",
+   "count": 2640,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "blockfield",
+   "count": 2511,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area covered by boulder- or block-sized rocks.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "tundra",
+   "count": 2061,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Treeless cold climate habitat with open, low growing sedges, grasses, mosses and lichens.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "gorge",
+   "count": 1901,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A narrow valley with steep, rocky walls",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "geyser",
+   "count": 1690,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A spring characterized by intermittent discharge of water ejected turbulently and accompanied by steam",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "ground",
+   "count": 1539,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "arch",
+   "count": 1298,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rock arch naturally formed by erosion, with an opening underneath.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "trees",
+   "count": 1163,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "desert",
+   "count": 873,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barren area of land or desolate terrain, especially one with little water or vegetation.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "forest",
+   "count": 733,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bedrock",
+   "count": 655,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "spot_elevation",
+   "count": 624,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hedge",
+   "count": 605,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "locality",
+   "count": 597,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "meadow",
+   "count": 585,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "See natural=grassland instead. An area of natural meadow",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "anthill",
+   "count": 553,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An anthill is the aboveground part of an ant nest.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "river_terrace",
+   "count": 540,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "plateau",
+   "count": 493,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A flat highland area",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "greenery",
+   "count": 414,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shake_hole",
+   "count": 414,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "fumarole",
+   "count": 375,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A fumarole is an opening in a planet's crust, which emits steam and gases",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "riverbed",
+   "count": 336,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Area of riverbed.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "moor",
+   "count": 324,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Don't use, see wikipage",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "depression",
+   "count": 311,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "cave",
+   "count": 305,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "crater",
+   "count": 305,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:natural=sinkhole or tag:historic=bomb_crater instead.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "atoll",
+   "count": 293,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A ring-shaped coral reef ithat encircles a lagoon partially or completely, and may include small islands.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "island",
+   "count": 291,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "divide",
+   "count": 290,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bare_ground",
+   "count": 282,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area of a bare ground without vegetation.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bush",
+   "count": 264,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "knoll",
+   "count": 261,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "mean_low_water_springs",
+   "count": 259,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "stream",
+   "count": 259,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "floodplain",
+   "count": 256,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "unprotected_spring",
+   "count": 256,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "moraine",
+   "count": 255,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hills",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "not_applicable",
+   "count": 243,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "caldera",
+   "count": 237,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "isthmus",
+   "count": 224,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A narrow strip of land, bordered by water on both sides and connecting two larger land masses",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "flowers",
+   "count": 217,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Area where a notable flower species grows naturally",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "plain",
+   "count": 209,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "point",
+   "count": 203,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "pond",
+   "count": 200,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "snowfield",
+   "count": 200,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "beaver_dam",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A beaver dam.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "food_bush",
+   "count": 195,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "underwater rock",
+   "count": 192,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "waterhole",
+   "count": 180,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "canyon",
+   "count": 179,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shrubs",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "wash",
+   "count": 160,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "park",
+   "count": 158,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "avalanche_dam",
+   "count": 147,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dam used for protection from avalanches.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "couloir",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A narrow gully with a steep gradient in a mountainous terrain.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "garden",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "garden",
+   "match": "name"
+  },
+  {
+   "value": "rocks",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shrub_row",
+   "count": 130,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "flat",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "watershed link",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "unprotected_well",
+   "count": 120,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "feature",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "fallen_tree",
+   "count": 117,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "wild_animals",
+   "count": 115,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "wallow",
+   "count": 111,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "water_well",
+   "count": 111,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "woodland",
+   "count": 108,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "volcanic_vent",
+   "count": 106,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "posidonia",
+   "count": 105,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 105,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "headland",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "dirt",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "ledge",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "boulder",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "awash rock",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "lake",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:natural=water + tag:water=lake instead.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "mesa",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "blowhole",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An opening to a sea cave which has grown landwards resulting in blasts of water from the opening due to the wave action.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A deprecated tag, use tag:anthropogenic=yes instead.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "fjard",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "basin",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "sparsewood",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "terrace_edge",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "earth_wall",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "esker",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Esker: a long winding mound of stratified sand and gravel deposited by a glacier.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "mushroom",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "surface_water",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "high-water",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hillock",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "gravel",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "contour_line",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "geosite",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "ravine",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shoulder",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "drainage_basin",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "dry_lake",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area of flat, dried-up land that is almost always dry, but rarely fills with water creating a very shallow lake. Found in desert climates.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "oilfield",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "lava",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "avoid, see discussion",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shake_holes",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "fen",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "pass",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "diff",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "drainage_divide",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "wadi",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bare_earth",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shakehole",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "steep_shore",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "dunes",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "oasis",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "protected_spring",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "rock_overhang",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shallow cave-like opening at the base of a bluff or cliff, which may be used as a place to protect against bad weather conditions.",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "faultline",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "brush",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bush_row",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "coastline_in_construction",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "Tree",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "water_tap",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "bank",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "lawn",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "pebbles",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "sapling",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "storks_nest",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "waterfall",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "waterfall",
+   "match": "name"
+  },
+  {
+   "value": "hillside",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "massif",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "denotes the main mass of an individual mountain",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "river_site",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "ditch",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "embankment",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "field",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "flowerbed",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "hole",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "pit",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "stones",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "greenfield",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "shale",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "clearing",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  },
+  {
+   "value": "pines",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "mountain",
+   "match": "group"
+  }
+ ]
+}

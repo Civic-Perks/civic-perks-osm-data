@@ -1,0 +1,1658 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "office",
+ "total": 5380,
+ "returned": 183,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "commercial",
+ "values": [
+  {
+   "value": "government",
+   "count": 312203,
+   "fraction": 0.214,
+   "inWiki": true,
+   "description": "An office of a (supra)national, regional or local government agency or department",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "company",
+   "count": 309385,
+   "fraction": 0.2121,
+   "inWiki": true,
+   "description": "An office of a private company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "estate_agent",
+   "count": 104065,
+   "fraction": 0.0713,
+   "inWiki": true,
+   "description": "A place where you can rent or buy a house.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 98816,
+   "fraction": 0.0677,
+   "inWiki": true,
+   "description": "Generic tag for unspecified office type.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "insurance",
+   "count": 81374,
+   "fraction": 0.0558,
+   "inWiki": true,
+   "description": "An office at which you can take out insurance policies.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "lawyer",
+   "count": 56070,
+   "fraction": 0.0384,
+   "inWiki": true,
+   "description": "An office for a lawyer.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "educational_institution",
+   "count": 49324,
+   "fraction": 0.0338,
+   "inWiki": true,
+   "description": "An office for an educational institution.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "association",
+   "count": 36407,
+   "fraction": 0.025,
+   "inWiki": true,
+   "description": "An office of a non-profit organisation, society, e.g. student, sport, consumer, automobile, bike association, etc.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "telecommunication",
+   "count": 34404,
+   "fraction": 0.0236,
+   "inWiki": true,
+   "description": "An office for a telecommunication company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "ngo",
+   "count": 24331,
+   "fraction": 0.0167,
+   "inWiki": true,
+   "description": "An office for a non-profit, non-governmental organisation (NGO).",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "it",
+   "count": 23056,
+   "fraction": 0.0158,
+   "inWiki": true,
+   "description": "An office for an IT company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "accountant",
+   "count": 19244,
+   "fraction": 0.0132,
+   "inWiki": true,
+   "description": "An office for an accountant.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "religion",
+   "count": 18846,
+   "fraction": 0.0129,
+   "inWiki": true,
+   "description": "An office of a community of faith.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "diplomatic",
+   "count": 17573,
+   "fraction": 0.012,
+   "inWiki": true,
+   "description": "An embassy, diplomatic mission, consulate or liaison office of a foreign government or parastatal entity in a host country.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "employment_agency",
+   "count": 17184,
+   "fraction": 0.0118,
+   "inWiki": true,
+   "description": "An office for an employment service.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "research",
+   "count": 15839,
+   "fraction": 0.0109,
+   "inWiki": true,
+   "description": "An office for research and development",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "architect",
+   "count": 15352,
+   "fraction": 0.0105,
+   "inWiki": true,
+   "description": "An office for an architect or group of architects.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "tax_advisor",
+   "count": 14322,
+   "fraction": 0.0098,
+   "inWiki": true,
+   "description": "An office for a financial expert specially trained in tax law",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "financial",
+   "count": 12373,
+   "fraction": 0.0085,
+   "inWiki": true,
+   "description": "An office of a company in the financial sector.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "logistics",
+   "count": 11951,
+   "fraction": 0.0082,
+   "inWiki": true,
+   "description": "An office for a company offering logistics.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "advertising_agency",
+   "count": 11743,
+   "fraction": 0.0081,
+   "inWiki": true,
+   "description": "An advertising agency",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "notary",
+   "count": 11294,
+   "fraction": 0.0077,
+   "inWiki": true,
+   "description": "An office for a notary public (common law)",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "financial_advisor",
+   "count": 8791,
+   "fraction": 0.006,
+   "inWiki": true,
+   "description": "A professional who offers financial planning and sells financial services to clients.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "property_management",
+   "count": 8646,
+   "fraction": 0.0059,
+   "inWiki": true,
+   "description": "Office of a property rental company for residential apartments or commercial office space or any other property.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "political_party",
+   "count": 8605,
+   "fraction": 0.0059,
+   "inWiki": true,
+   "description": "An office of a political party",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "consulting",
+   "count": 8521,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "An office for a consulting firm, providing expert professional advice to other companies or organisations.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "energy_supplier",
+   "count": 8485,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "An office for an energy supplier.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "security",
+   "count": 7904,
+   "fraction": 0.0054,
+   "inWiki": true,
+   "description": "An office for private security guards.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "newspaper",
+   "count": 7212,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "An office of a newspaper",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "engineer",
+   "count": 6533,
+   "fraction": 0.0045,
+   "inWiki": true,
+   "description": "An office for an engineer or group of engineers.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "coworking",
+   "count": 6132,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "An office where people can go to work (typically requires a fee); not limited to a single employer.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "construction_company",
+   "count": 4859,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "An office of a building construction company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "travel_agent",
+   "count": 4773,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "An office of a travel agent.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "water_utility",
+   "count": 4684,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "The office for a water utility company or water board.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "foundation",
+   "count": 4675,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "An office of a foundation",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "therapist",
+   "count": 4633,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "An office of a therapist.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "union",
+   "count": 4021,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "An office of a trade union, an association of workers forming a bargaining unit.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "forestry",
+   "count": 3548,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A forestry office",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "moving_company",
+   "count": 3364,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "An office which offers a relocation service.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "administrative",
+   "count": 3363,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:office=government instead.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "charity",
+   "count": 3196,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "An office of a charitable organization",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "courier",
+   "count": 2831,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A courier delivery service, which is neither a post office nor a national post.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "graphic_design",
+   "count": 2673,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "An office of a graphic designer.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "guide",
+   "count": 2615,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "An office of tour guides, mountain guides, hiking guides, dive guides, etc.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "surveyor",
+   "count": 2384,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "An office of a person doing technical surveys, such as land surveys or risk and damage evaluations of properties and equipment.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "university",
+   "count": 2241,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "An office providing services to university students or staff, or the office of a department / faculty in a university.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "physician",
+   "count": 2214,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "Describes that a medical office belongs to a physician.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "cooperative",
+   "count": 1810,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "The office of a cooperative (an autonomous association of persons or organizations).",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "quango",
+   "count": 1497,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "An office of a quasi-autonomous non-governmental organisation.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "vacant",
+   "count": 1367,
+   "fraction": 0.0009,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "transport",
+   "count": 1326,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "An office of a freight forwarder or transport company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "camping",
+   "count": 1221,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Sometimes used to tag the reception of a campsite. Consider using a more descriptive tag instead.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "publisher",
+   "count": 997,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "An office of a publisher.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "parish",
+   "count": 971,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Consider using the more used tag:office=religion instead.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "translator",
+   "count": 758,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An office of a translator.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "taxi",
+   "count": 732,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "taxi",
+   "match": "name"
+  },
+  {
+   "value": "medical",
+   "count": 687,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An unspecified medical office - consider more specific tags instead",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "healthcare",
+   "count": 682,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An office of the health-care company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "harbour_master",
+   "count": 656,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "The Harbourmaster's office.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "chamber",
+   "count": 588,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Seat of a professional chamber, such as bar associations or chambers of commerce.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "geodesist",
+   "count": 526,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "An office of scientists studying Earth shape.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "engineering",
+   "count": 515,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 473,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "bail_bond_agent",
+   "count": 426,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An office where a person can pledge money or property as collateral to secure the temporary release of a defendant from jail.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "interior_design",
+   "count": 412,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An office for an interior designer or a group of interior designers.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "tutoring",
+   "count": 338,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An office of tutor or tutoring centre.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "private_investigator",
+   "count": 319,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An office of a private investigator",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "mortgage",
+   "count": 299,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "politician",
+   "count": 287,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A politician's office.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "marketing",
+   "count": 286,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "bank",
+   "count": 285,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "visa",
+   "count": 276,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An office of an organisation or business which offers visa assistance.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "health_insurance",
+   "count": 270,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "design",
+   "count": 221,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "personal_service",
+   "count": 208,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "school",
+   "count": 208,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office for a certain subdomain of a school.",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "auctioneer",
+   "count": 204,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "club",
+   "count": 202,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office of a club.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "military",
+   "count": 184,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "police",
+   "count": 177,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "administration",
+   "count": 173,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "education",
+   "count": 172,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "solicitor",
+   "count": 169,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "web_design",
+   "count": 156,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "reception",
+   "count": 154,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A reception office of a campsite, business center or other place.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "nursing_service",
+   "count": 149,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "international_organization",
+   "count": 148,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office of an international or intergovernmental organization.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "pest_control",
+   "count": 144,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office of a pest control service you can call to eliminate pests in your home or workplace.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "wedding_planner",
+   "count": 144,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office of a wedding planner",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "commercial",
+   "count": 142,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "name"
+  },
+  {
+   "value": "airline",
+   "count": 137,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office for an airline company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "event_management",
+   "count": 130,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An office offering support for event planning and management",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "podologist",
+   "count": 130,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "adoption_agency",
+   "count": 128,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where prospective parent/s may adopt a child or children.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "private",
+   "count": 127,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "labor_union",
+   "count": 126,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "public_transport",
+   "count": 126,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "broadcaster",
+   "count": 122,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A radio or television broadcasting station.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "tax",
+   "count": 121,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged. To tag the tax office use tag:office=government + tag:government=tax, to tag tax advisor use tag:office=tax_advisor.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard",
+   "count": 117,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Lifeguard administration office",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "software",
+   "count": 117,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "media",
+   "count": 113,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "utility",
+   "count": 107,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "builder",
+   "count": 102,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "cleaning",
+   "count": 101,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "financial_services",
+   "count": 100,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "finance",
+   "count": 92,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "healer",
+   "count": 92,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "investment",
+   "count": 92,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "recruitment",
+   "count": 91,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "credit_broker",
+   "count": 89,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "radio_station",
+   "count": 89,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "home_care",
+   "count": 87,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "leasing",
+   "count": 83,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "organization",
+   "count": 83,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "incubator",
+   "count": 79,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "service",
+   "count": 78,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "towing",
+   "count": 77,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "industrial",
+   "count": 73,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "civil_engineer",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "translation",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "apartments",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "fire_department",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "communication",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "developer",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "church",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "contractor",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "printing",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "railway",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An office of the railway company.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "property_developer",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "travel_agency",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "distributor",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "social_facility",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "training",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "lost_property",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where lost articles can be retrieved if found by someone.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "rental",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An office that rents different kinds vehicles or (sport) equipment.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "occupational_safety",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "laboratory",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "labour_union",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "trade_union",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "transportation",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "call_centre",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A centralized office for receiving or transmitting a large volume of requests by telephone",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "facility_management",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "power_utility",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "beach",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "beach",
+   "match": "name"
+  },
+  {
+   "value": "insurance_agent",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "Station 2",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "psychologist",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "tourist_accommodation",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An office managing chalets",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "archive",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An office of an archive.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "hospital",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "coworking_space",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "information",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An information office.",
+   "icon": "information",
+   "match": "name"
+  },
+  {
+   "value": "property_maintenance",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "shipping_agent",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "post_office",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "electronics",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "solicitors",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "trade",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "general_contractor",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "landscape_architect",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An office of a landscape architect.",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "coaching",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "delivery",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "rectory",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "aviation",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "government institution",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "business",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "security_office",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "agriculture",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "call_center",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "natural_gas_utility",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "corporate_office",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "theatre",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "theatre",
+   "match": "name"
+  },
+  {
+   "value": "consultant",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "reception_desk",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "waste_management",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "event_planner",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "logistics_service",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "mortgage_broker",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "cheque_cashing",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "investment_advisor",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "television station",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  },
+  {
+   "value": "council",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "group"
+  }
+ ]
+}

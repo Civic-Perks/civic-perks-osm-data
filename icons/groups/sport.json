@@ -1,0 +1,5546 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "sport",
+ "total": 24922,
+ "returned": 615,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "pitch",
+ "values": [
+  {
+   "value": "soccer",
+   "count": 666696,
+   "fraction": 0.1983,
+   "inWiki": true,
+   "description": "Association football, more commonly known as football or soccer - a sport played on a large soccer pitch by two teams of 11 players trying to kick the ball into the opponent's goal.",
+   "icon": "soccer",
+   "match": "name"
+  },
+  {
+   "value": "tennis",
+   "count": 605570,
+   "fraction": 0.1801,
+   "inWiki": true,
+   "description": "A sport played by two or four players using a strung racket and a hollow ball on a rectangular court divided by a low net.",
+   "icon": "tennis",
+   "match": "name"
+  },
+  {
+   "value": "basketball",
+   "count": 360188,
+   "fraction": 0.1071,
+   "inWiki": true,
+   "description": "A sport in which two teams of five players play on a rectangular court to score by throwing a ball into the opponent's basket.",
+   "icon": "basketball",
+   "match": "name"
+  },
+  {
+   "value": "baseball",
+   "count": 180229,
+   "fraction": 0.0536,
+   "inWiki": true,
+   "description": "A bat-and-ball game played between two teams of nine players on a field (pitch or stadium) each who take turns batting and fielding.",
+   "icon": "baseball",
+   "match": "name"
+  },
+  {
+   "value": "multi",
+   "count": 168198,
+   "fraction": 0.05,
+   "inWiki": true,
+   "description": "Property added to otherwise marked sports facility to indicate as suitable for more than one sport, without listing them",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "equestrian",
+   "count": 114804,
+   "fraction": 0.0341,
+   "inWiki": true,
+   "description": "A sport practised with a horse as a partner, where speed is not the primary focus. For horse racing use tag:sport=horse_racing.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming",
+   "count": 110572,
+   "fraction": 0.0329,
+   "inWiki": true,
+   "description": "A place where people swim for sport.",
+   "icon": "swimming",
+   "match": "name"
+  },
+  {
+   "value": "fitness",
+   "count": 96077,
+   "fraction": 0.0286,
+   "inWiki": true,
+   "description": "A physical activity comprising various exercises that improve body strength, agility and stamina (group classes, cardio machines, weightlifting or other related activities).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "climbing",
+   "count": 92745,
+   "fraction": 0.0276,
+   "inWiki": true,
+   "description": "Marks elements to represent natural climbing sites (climbing areas, sectors, crags, frozen waterfalls, etc.) or artificial climbs (climbing walls, indoor climbing halls, etc.).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics",
+   "count": 77257,
+   "fraction": 0.023,
+   "inWiki": true,
+   "description": "A collection of sports which combines various athletic contests based on the skills of running, jumping, and throwing.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running",
+   "count": 72281,
+   "fraction": 0.0215,
+   "inWiki": true,
+   "description": "Human propulsion using legs and feet only.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "table_tennis",
+   "count": 55915,
+   "fraction": 0.0166,
+   "inWiki": true,
+   "description": "A bat and ball game played over a table.",
+   "icon": "table-tennis",
+   "match": "name"
+  },
+  {
+   "value": "beachvolleyball",
+   "count": 40600,
+   "fraction": 0.0121,
+   "inWiki": true,
+   "description": "A sport played on a sand court by two teams of (usually) 2 players, who hit the ball with their hands over the high net to the opponent's side, where it is not allowed to touch the ground.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "boules",
+   "count": 38091,
+   "fraction": 0.0113,
+   "inWiki": true,
+   "description": "A group of games in which the objective is to throw or roll heavy balls as close as possible to a small target ball, also called pétanque, lyonnaise, bocce, or bocce volo.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "golf",
+   "count": 37253,
+   "fraction": 0.0111,
+   "inWiki": true,
+   "description": "A stick and ball game played from a 'tee' to a hole.",
+   "icon": "golf",
+   "match": "name"
+  },
+  {
+   "value": "volleyball",
+   "count": 36517,
+   "fraction": 0.0109,
+   "inWiki": true,
+   "description": "A sport played on a court with a solid or compact surface by two teams of 6 players, who hit the ball with their hands over the high net to the opponent's side, where it is not allowed to touch the ground.",
+   "icon": "volleyball",
+   "match": "name"
+  },
+  {
+   "value": "pickleball",
+   "count": 34396,
+   "fraction": 0.0102,
+   "inWiki": true,
+   "description": "A tennis-like game played with a solid, non-compressible paddles and a slow-flying, hollow, perforated plastic ball on a smaller court (the size of a doubles badminton court).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard",
+   "count": 30303,
+   "fraction": 0.009,
+   "inWiki": true,
+   "description": "An area designated and equipped for skateboarding.",
+   "icon": "skateboard",
+   "match": "name"
+  },
+  {
+   "value": "shooting",
+   "count": 25360,
+   "fraction": 0.0075,
+   "inWiki": true,
+   "description": "Identifies given object as used for practicing shooting sports.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football",
+   "count": 23440,
+   "fraction": 0.007,
+   "inWiki": true,
+   "description": "A sport played by two teams of eleven players on a rectangular field with goalposts at each end.",
+   "icon": "american-football",
+   "match": "name"
+  },
+  {
+   "value": "motor",
+   "count": 23351,
+   "fraction": 0.0069,
+   "inWiki": true,
+   "description": "Motorsport: a sport with motorised vehicles, e.g. car racing.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal",
+   "count": 19703,
+   "fraction": 0.0059,
+   "inWiki": true,
+   "description": "A sport played by two teams of 5 players on a (mainly indoor) hard-surface pitch with touchlines and a D-shaped penalty area, who try to kick the ball into the opponent's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket",
+   "count": 18516,
+   "fraction": 0.0055,
+   "inWiki": true,
+   "description": "A bat-and-ball sport contested by two teams of eleven players, played on a circular or oval-shaped, grassy field.",
+   "icon": "cricket",
+   "match": "name"
+  },
+  {
+   "value": "padel",
+   "count": 18093,
+   "fraction": 0.0054,
+   "inWiki": true,
+   "description": "A sport played by pairs on a fully enclosed court with solid perforated paddles, where the objective is to bounce the ball into the opponent’s court, with the option of using the walls during play.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bowls",
+   "count": 17024,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "Sport in which the objective is to roll biased balls so that they stop close to a smaller ball.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "netball",
+   "count": 15017,
+   "fraction": 0.0045,
+   "inWiki": true,
+   "description": "A sport in which 2 teams of 7 players play on a rectangular court to score by throwing a ball into the opponent's basket without running with the ball or dribbling.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "four_square",
+   "count": 14069,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "A hand ball game played on a square court.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "badminton",
+   "count": 12912,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A sport played using a racquet and shuttlecock, by singles or teams of two against each other on a rectangular court divided by a raised net.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling",
+   "count": 12788,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "The use of bicycles for sport, also called bicycling, mountain biking or biking.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motocross",
+   "count": 12436,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "Motorcycle racing on unpaved surfaces.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "karting",
+   "count": 11182,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "A motorized race using small open four-wheeled vehicles on a paved surface.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "chess",
+   "count": 10548,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "Chess is a popular two-player strategy board game.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "softball",
+   "count": 10301,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "A bat-and-ball game similar to baseball.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "horse_racing",
+   "count": 8664,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "An equestrian sport in which several horses simultaneously race against each other.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_union",
+   "count": 8049,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A full-contact ball sport played by two teams of 15 players on a large rectangular pitch with H-shaped goals at both ends.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "yoga",
+   "count": 7805,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A holistic practice combining physical postures, breathing techniques and meditation to improve flexibility, strength and mental well-being.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball",
+   "count": 7785,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A sport played on a hard court by two teams of 7 players, who pass a ball with their hands to throw it into the opponent's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball",
+   "count": 7539,
+   "fraction": 0.0022,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "free_flying",
+   "count": 7064,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "Provides a way to tag sites for free flying and additional related amenities.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnastics",
+   "count": 6609,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A sport based on physical strength, balance, acrobatic elements and aesthetics of movement (including mainly artistic, rhythmic and acrobatic gymnastics).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "field_hockey",
+   "count": 6274,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A sport in which two teams of 11 players on a rectangular court use curved sticks to direct a hard ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "archery",
+   "count": 5949,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "The art, practice, or skill of propelling arrows with the use of a bow.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_hockey",
+   "count": 5860,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A sport played on an ice rink where two teams of 6 skaters use sticks to shoot a hard rubber puck into the opponent's net to score points.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skiing",
+   "count": 5754,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Identifies given object as related to skiing.",
+   "icon": "skiing",
+   "match": "name"
+  },
+  {
+   "value": "bmx",
+   "count": 5095,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A cycle sport performed on BMX bikes in competitive racing or in freestyle stunts.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "scuba_diving",
+   "count": 4775,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "To mark a physical object as for scuba diving",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gaelic_games",
+   "count": 4380,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "Gaelic Games as played within the GAA, LGFA and Camogie Association in Ireland, including Gaelic Football, Hurling, Ladies Gaelic Football, Camogie, Handball and Rounders.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pelota",
+   "count": 4100,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A variety of court sports played with a ball using one's hand, a racket, a wooden bat (pala), or a basket propulsor (txistera), against a wall or between two teams separated by a line or a net.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "disc_golf",
+   "count": 3865,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "Disc golf, also known as Frolf, Folf, Frisbee disc or frisbee golf, is a flying disc game, as well as a precision and accuracy sport, in which individual players throw a flying disc at a target.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer",
+   "count": 3563,
+   "fraction": 0.0011,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tetherball",
+   "count": 3291,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "Tetherball is a game where two players use their hands to strike a volleyball which is suspended from stationary metal pole by a rope or tether.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "billiards",
+   "count": 3175,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Cue sports, a wide variety of games of skill generally played with a cue stick which is used to strike billiard balls, moving them around a cloth-covered billiards table bounded by rubber cushions.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "model_aerodrome",
+   "count": 3159,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Where RC model aircraft are flown.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canoe",
+   "count": 3115,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Paddle propelled lightweight narrow boats.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "horseshoes",
+   "count": 3086,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Throwing horseshoes at a peg target.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby",
+   "count": 3014,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A hand and foot ball game played between two teams.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket_nets",
+   "count": 2866,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "An area bounded by netting, used to practise batting and bowling for the sport of cricket and to enable smaller groups to play.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "10pin",
+   "count": 2727,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A bowling game popular in North America with 10 pins.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football",
+   "count": 2613,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "This tag is ambiguous. Use more specific tag instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_skating",
+   "count": 2564,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A sport or pastime involving moving across ice on ice skates.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "shuffleboard",
+   "count": 2526,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Shuffleboard is a game in which players use cues to push weighted discs, with the purpose of having them come to rest within a marked scoring area.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "climbing_adventure",
+   "count": 2493,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "An adventure park, where people climb, walk or otherwise move on prebuilt wires and other objects.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "australian_football",
+   "count": 2366,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A sport played between two teams of eighteen players on an oval field, also called football, footy, Aussie rules, or AFL.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_league",
+   "count": 2272,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A full-contact ball sport played by two teams of 13 players on a large rectangular pitch with H-shaped goals at both ends.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_skating",
+   "count": 2230,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A sport in which a skater moves using roller skates (quad or inline) on a hard surface.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "exercise",
+   "count": 2201,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hockey",
+   "count": 2120,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "This tag is ambiguous. Use more specific tag instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_handball",
+   "count": 2051,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A sport played by singles or pairs on a one, three, or four-walled court, in which players use their hands to hit a small, rubber ball against a wall.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "orienteering",
+   "count": 1963,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Orienteering",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paintball",
+   "count": 1875,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A game in which players mark their opponents with colored paint capsules shot out of an air gun.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pilates",
+   "count": 1866,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "An exercise programme using dynamic, fluid and controlled movements with fewer repetitions, aimed at strengthening the core and improving posture.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "miniature_golf",
+   "count": 1781,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Miniature golf, also known as minigolf, mini-putt, crazy golf, or putt-putt, is an offshoot of the sport of golf focusing solely on the putting aspect of its parent game.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "sailing",
+   "count": 1770,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A sport encompassing various racing formats in which boats with sails are propelled by the wind.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rowing",
+   "count": 1693,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A water sport in which the rider(s) sits facing backward in a light, narrow boat and uses oars attached to the craft to propel it.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bullfighting",
+   "count": 1508,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Bullfighting, both on foot and on horseback, is a physical contest in which bulls are fought by humans.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "boxing",
+   "count": 1470,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Boxing is a combat sport in which two people engage in a contest by throwing punches with gloved hands against each other.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "9pin",
+   "count": 1424,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A bowling game played in Europe with only 9 pins.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rc_car",
+   "count": 1410,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Model cars/trucks that are radio-controlled.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_stock",
+   "count": 1387,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A sport played by two teams of usually four players, who slide heavy, tapered stocks with vertical handles across an ice surface towards a mobile target.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball",
+   "count": 1367,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "martial_arts",
+   "count": 1358,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Codified systems and traditions of combat practices. If possible, use more specific value(s).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "surfing",
+   "count": 1294,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A surface water sport in which a surfer uses a board to ride on the forward face of a moving wave.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "five-a-side",
+   "count": 1218,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "An informal variant of association football played without strict rules by two teams of 5 players on an indoor or outdoor pitch (with or without boards), who try to kick the ball into the opponent's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paddle_tennis",
+   "count": 1172,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A game adapted from tennis, but played on a smaller court with a lower net, a solid perforated paddle and a lower-compression tennis ball.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gaga",
+   "count": 1162,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Gaga (or gaga ball) is a variant of dodgeball that is played in a gaga \"pit\"",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "racquet",
+   "count": 1070,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A sport played on an indoor or outdoor court (either fully enclosed or with a front wall) where all surfaces, including the ceiling, are in play, using a strung racket and a small, hollow rubber ball.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "baseball;softball",
+   "count": 1066,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ski_jumping",
+   "count": 1061,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Ski jumping is a winter sport in which competitors aim to achieve the longest jump after descending from a specially designed ramp on their skis.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mtb",
+   "count": 1032,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A cycle sport performed on mountain-bikes on dedicated pistes",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "trampoline",
+   "count": 967,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Trampolining is a sport that is carried out on large trampolines indoor or outdoors.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;soccer",
+   "count": 950,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "table_soccer",
+   "count": 940,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Table Soccer or Table Football, also known as Foosball, Fussball, Kicker, or Tecball, is a table-top game and sport based off association football (soccer).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "karate",
+   "count": 939,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Karate – a Japanese system of fighting.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "batting_cage",
+   "count": 926,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A batting cage is an area where you practice batting or catching.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fishing",
+   "count": 860,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "taekwondo",
+   "count": 854,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Korean martial art.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "squash",
+   "count": 845,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A racket and ball sport played by two or four players in a four-walled court with marked out-of-court lines, using a strung racket and a small, hollow rubber ball.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;volleyball",
+   "count": 842,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skating",
+   "count": 831,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:sport=ice_skating, tag:sport=roller_skating or tag:sport=skateboard instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "korfball",
+   "count": 823,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A sport in which 2 teams, each made up of 2 men and 2 women, play on a rectangular court to score by throwing a ball into a 3.5-metre-high basket.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx",
+   "count": 817,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "calisthenics",
+   "count": 816,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A form of strength training consisting of a variety of movements that use the body's own weight as resistance.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "croquet",
+   "count": 770,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A sport played in singles or doubles on court, where players try to hit 4 balls (black, blue, yellow and red) with a mallet through 6 hoops and strike a peg.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;athletics",
+   "count": 764,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_skating;ice_hockey",
+   "count": 761,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_hockey;ice_skating",
+   "count": 744,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;tennis",
+   "count": 718,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "lacrosse",
+   "count": 708,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A team sport played with a lacrosse stick and a lacrosse ball. Players use the head of the lacrosse stick to carry pass, catch, and shoot the ball into the goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "crossfit",
+   "count": 702,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "CrossFit, a branded fitness regimen",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;basketball",
+   "count": 697,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "judo",
+   "count": 691,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A martial art and Olympic sport focused on throwing and pinning opponents using their training jacket, strictly prohibiting strikes and leg-attacks, and featuring selective joint-locks and chokes.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;padel",
+   "count": 683,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;futsal",
+   "count": 656,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "water_ski",
+   "count": 653,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A water sport in which the rider, standing frontways on one or two skis, is towed by a motorboat or a cable ski system while holding a rope.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "curling",
+   "count": 651,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A sport in which players slide stones on a sheet of ice towards a target area which is segmented into four concentric rings.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ultralight_aviation",
+   "count": 647,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Ultralight aviation",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;multi",
+   "count": 639,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;pickleball",
+   "count": 625,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "toboggan",
+   "count": 621,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A sport in which people race sitting on a toboggan (small sledge) against time or each other on a dedicated snowy or icy track.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;basketball",
+   "count": 614,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;netball",
+   "count": 608,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;volleyball",
+   "count": 605,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;american_football",
+   "count": 603,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dog_racing",
+   "count": 523,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Various race sports where the dog's speed is of primary importance (e.g. greyhound racing, dachshund racing, sled dog racing, dog skijoring):",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;handball",
+   "count": 505,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "laser_tag",
+   "count": 484,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Laser tag is a tag game played in an arena.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "marching_band",
+   "count": 483,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "team_handball",
+   "count": 477,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "darts",
+   "count": 475,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Darts is a form of throwing game in which small missiles are thrown at a circular target (dartboard) fixed to a wall.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;tennis",
+   "count": 472,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "polo",
+   "count": 448,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sport played by two teams of 4 players on horseback, who use long wooden mallets to pass and hit a small hard ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;athletics",
+   "count": 443,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gateball",
+   "count": 430,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sport played by two teams of 5 players, each with 5 red or white balls, who try to hit them with a mallet through 3 small hoops and strike a peg.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kitesurfing",
+   "count": 428,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A water sport that involves using wind power with a large kite to pull a rider across the water.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;basketball",
+   "count": 419,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "jiu-jitsu",
+   "count": 409,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;handball",
+   "count": 395,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;football",
+   "count": 395,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cockfighting",
+   "count": 392,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A blood sport between two roosters (cocks), or more accurately gamecocks, held in a ring called a cockpit.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "netball;basketball",
+   "count": 388,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 382,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Do not use, use key:sport with appropriate value.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "parkour",
+   "count": 378,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Parkour is a training discipline using movement that developed from military obstacle course training.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "via_ferrata",
+   "count": 376,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;running",
+   "count": 374,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_hockey",
+   "count": 363,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sport played on a hard, smooth surface, with players on roller skates using sticks to direct a hard ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dog",
+   "count": 362,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "funnel_ball",
+   "count": 357,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;fitness",
+   "count": 350,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;soccer",
+   "count": 347,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bmx;cycling",
+   "count": 340,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;baseball",
+   "count": 340,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "wakeboarding",
+   "count": 340,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A water sport in which the rider, standing sideways on a wakeboard, is towed either by a motorboat or by a cable system in order to perform aerial manoeuvres.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fencing",
+   "count": 339,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Fencing is the martial art of fighting with blades. Divided into three weapon categories: foil, sabre (spelled saber in the United States) and épée.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "aikido",
+   "count": 322,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A Japanese martial art by blending with the motion of the attacker and redirecting the force of the attack rather than opposing it head-on.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "petanque",
+   "count": 322,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:sport=boules + tag:boules=petanque instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "baseball;soccer",
+   "count": 320,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canadian_football",
+   "count": 320,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sport played by two teams of 12 players on a rectangular field with goal posts at each end.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kickboxing",
+   "count": 318,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Kickboxing is a group of stand-up combat sports based on kicking and punching.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "obstacle_course",
+   "count": 315,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A series of challenging physical obstacles an individual or team must navigate, usually while being timed.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;five-a-side",
+   "count": 310,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "weightlifting",
+   "count": 310,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A recreational physical exercise in which people lift weights, often in the form of dumbbells, barbells, or machines.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "car_racing",
+   "count": 297,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;handball",
+   "count": 297,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "biathlon",
+   "count": 291,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "The biathlon is a winter sport that combines cross-country skiing and rifle shooting.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;rugby",
+   "count": 289,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;soccer",
+   "count": 288,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;volleyball;basketball",
+   "count": 287,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;soccer",
+   "count": 282,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motor;motocross",
+   "count": 269,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;running",
+   "count": 267,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard;bmx",
+   "count": 267,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;basketball",
+   "count": 266,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mini_tennis",
+   "count": 266,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;netball",
+   "count": 266,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dog_agility",
+   "count": 265,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Dog agility is a dog sport in which a handler directs a dog through an obstacle course in a race for both time and accuracy.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dance",
+   "count": 264,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Generic dance sport.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;futsal",
+   "count": 264,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cross_country_skiing",
+   "count": 263,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ski",
+   "count": 263,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "shooting_range",
+   "count": 262,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;lacrosse",
+   "count": 261,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;multi",
+   "count": 259,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx;skateboard;roller_skating;kick_scooter",
+   "count": 257,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "horse_riding",
+   "count": 257,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Ambigous tag for horse related sports",
+   "icon": "horse-riding",
+   "match": "name"
+  },
+  {
+   "value": "skittles",
+   "count": 256,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "weightlifting;crossfit",
+   "count": 251,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "diving",
+   "count": 247,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A springboard or tower used to jump into water.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;basketball",
+   "count": 244,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "netball;tennis",
+   "count": 242,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "barre",
+   "count": 239,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An exercise performed with the help of a ballet barre, utilising elements of ballet, Pilates and functional training.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motor;karting",
+   "count": 235,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dog_training",
+   "count": 229,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;multi",
+   "count": 226,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hopscotch",
+   "count": 223,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A hopscotch.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;soccer",
+   "count": 222,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pesäpallo",
+   "count": 222,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Pesäpallo, sometimes known as Finnish baseball, is a fast-moving bat-and-ball sport where the offense tries to score by hitting the ball successfully and running through the bases, while the defense tries to put the batter and runners out.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "snooker",
+   "count": 222,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Snooker is a cue sport that is played on a rectangular table covered with a green cloth with pockets at each of the four corners and in the middle of each long side.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;exercise",
+   "count": 218,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "water_ski;wakeboarding",
+   "count": 218,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paragliding",
+   "count": 216,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:sport=free_flying instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;rugby_union",
+   "count": 214,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "wrestling",
+   "count": 214,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A competitive Olympic sport where two athletes try to throw and pin their opponent’s shoulders to the mat using takedowns and throws, strictly without submissions, strikes, or grabbing clothes.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;field_hockey",
+   "count": 212,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gliding",
+   "count": 211,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Flying unpowered aircraft known as gliders or sailplanes",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bowling",
+   "count": 207,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:sport=9pin or tag:sport=10pin instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;soccer;basketball",
+   "count": 207,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "parachuting",
+   "count": 206,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Action sport of exiting an aircraft and returning to Earth with the aid of gravity, then slowing down during the last part of the descent by using a parachute.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;basketball",
+   "count": 203,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gym",
+   "count": 203,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;cricket",
+   "count": 200,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bobsleigh",
+   "count": 198,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Bobsleigh, luge, and  skeleton are winter sports in which one person or teams of two or four make timed runs down narrow, twisting, banked, iced tracks in a gravity-powered sled.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "speedway",
+   "count": 196,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Motorcycle speedway, usually referred to as speedway, is a motorcycle sport involving four and sometimes up to six riders competing over four anti-clockwise laps of an oval circuit.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "teqball",
+   "count": 194,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A ball sport that is played on a curved table, combining elements of sepak takraw and table tennis.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "windsurfing",
+   "count": 192,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A surface water sport that combines elements of surfing and sailing, where the rider stands on a board powered by the wind through a sail.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;volleyball",
+   "count": 188,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;gymnastics",
+   "count": 183,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "shooting;archery",
+   "count": 181,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "safety_training",
+   "count": 176,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;basketball;volleyball",
+   "count": 174,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;football",
+   "count": 173,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;volleyball",
+   "count": 172,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "billiards;darts",
+   "count": 170,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "australian_football;cricket",
+   "count": 166,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_skiing",
+   "count": 166,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;swimming",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "stair_climbing",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "nine_mens_morris",
+   "count": 160,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Nine Men's Morris is a popular two-player strategy board game.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cliff_diving",
+   "count": 158,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Non-competitive diving is jumping from a cliff or a rock into water.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;volleyball",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "water_sports",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Sport activities conducted in or on waterbodies. If possible, use more specific value(s).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dancing",
+   "count": 152,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Dance sports",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "yoga;pilates",
+   "count": 152,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;ice_hockey",
+   "count": 150,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;handball",
+   "count": 149,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard;roller_skating",
+   "count": 147,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rodeo",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rodeo.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "sepak_takraw",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played by two teams of 3 players on a badminton-sized hard court, who try to get the ball over the high net to the opponent's side, mainly by kicking it and without using their hands.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "axe_throwing",
+   "count": 145,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Axe throwing (sport).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_climbing",
+   "count": 142,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;soccer",
+   "count": 141,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;futsal",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "airsoft",
+   "count": 137,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;soccer",
+   "count": 136,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;multi",
+   "count": 132,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx;skateboard;kick_scooter;roller_skating",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "streetball",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An informal variation of basketball, typically played on outdoor half-courts with one basket.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cornhole",
+   "count": 129,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;tennis",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_union;soccer",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;handball;soccer",
+   "count": 126,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "softball;baseball",
+   "count": 126,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;soccer;lacrosse",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kickball",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A ball sport played on a diamond-shaped pitch between two teams of 10 players, who kick a large ball and run around the bases.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "trial",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;australian_football",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;tennis;basketball",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;futsal",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;yoga",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;cycling",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;soccer",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "workout",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beachsoccer",
+   "count": 115,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played on a sand court by two teams of 5 players trying to kick the ball into the opponent's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby;soccer",
+   "count": 115,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paddle",
+   "count": 114,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;basketball;soccer",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bmx;mtb",
+   "count": 112,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "field_hockey;soccer",
+   "count": 111,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;soccer",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kayak",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bullfighting;course_landaise",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "equestrian;polo",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fronton",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tamburello",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A tamburello.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "touch_football",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Seems to be used for touch rugby, which is also known as touch football, as opposed to the American sport known as touch football.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hornussen",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A traditional Swiss national outdoor game where one team launches a hard puck with a long, flexible rod, and the opposing team try to intercept it with wooden paddles.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "padel;tennis",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;badminton",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "street_hockey",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bmx;skateboard",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "footballgolf",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Footballgolf, also known as soccergolf or just footgolf is a sport similar to golf, but played with a football which is kicked around the course.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;swimming",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "sumo",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A traditional martial arts sport of Japan.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;soccer",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bicycle",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bicycle",
+   "match": "name"
+  },
+  {
+   "value": "ice_hockey;soccer",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "racquetball",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;multi",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bocce",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paddleball",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A paddle-ball, racquet sport for two or four players.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;multi",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;volleyball;basketball",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pole_dance",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Pole dance as kind of sport, which combines dance and acrobatics centered around a vertical pole.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ski;snowboard",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;tennis",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;beachvolleyball",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;basketball;soccer",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;athletics",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kung_fu",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "paddel",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;hockey",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;soccer;basketball",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "schoolyard_handball",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canoeing",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bmx;cycling;trotinette",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;weightlifting",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;pickleball",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;tennis",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;futsal;volleyball",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;squash",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "floorball",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport where 5 players and a goalkeeper in each team play on a hard surface using light sticks to direct a hollow plastic ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;handball;basketball",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;tennis",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;running",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;gaelic_games",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fistball",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played on a rectangular court by two teams of 5 players, who use their fists to hit the ball over the high net to the opponent's side, where it is allowed to touch the ground.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "zurkhaneh_sport",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A traditional Iranian system of athletics consisting of multiple disciplines, such as team skills, shield lifting, club swinging, iron bow lifting, ritual spinning, and traditional wrestling.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;multi",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "candlepin",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A bowling game with a handheld ball and long, narrow pins, popular in New England and the Canadian Maritime provinces.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;soccer",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;athletics",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;swimming",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "frontón",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;swimming",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "krachtbal",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Team sport played with a heavy ball on a rectangular pitch, originating in West-Flanders, Belgium.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "course_camarguaise",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;volleyball;handball",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "drag_racing",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sports complex or raceway that features drag racing",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ultimate",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Ultimate, also known as ultimate frisbee, is a team sport played with a flying disc (frisbee).",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx;skateboard",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;athletics;running",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;fitness",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;futsal",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bandy",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played by two teams of 11 players on a rectangular ice field, in which skaters use sticks to direct a ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motocross;motor",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;mtb",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pilates;yoga",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;badminton",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "all",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beach_tennis",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played by two or four players using solid, perforated paddles and a lower-compression tennis ball on a rectangular sand court divided by a raised net.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pickleball;basketball",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;handball",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "indoor_skydiving",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "summer_toboggan",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A summer toboggan. Consider use tag:attraction=summer_toboggan instead.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "balle_pelote",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played by two teams of 5 players, who hit a small ball called a pelote back and forth using a hand fitted with a leather glove.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;badminton",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "jogging",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "unknown",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;lacrosse",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;tennis",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beachvolleyball;soccer",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;rugby_league",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "darts;billiards",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnasium",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_skating;skateboard",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;running",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canoe;kayak",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;crossfit",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;ice_skating",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "walking",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A race walking.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bodybuilding",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport where athletes use progressive resistance training to develop, shape and sculpt their muscular system for aesthetic exhibition.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;skateboard",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motor;rallycross",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard;bmx;roller_skating",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;tennis;volleyball",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;soccer;athletics",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;football",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnastics;fitness",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "quad",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;pesäpallo",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "five-a-side;basketball",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "free_flying;paragliding",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "coleo",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;roller_skating",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;fitness",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;basketball;soccer",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "exercice",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;athletics",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pool",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_skiing;roller_skating;skiing",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "yoga;fitness",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "*",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;handball;volleyball",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;ice_hockey",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;soccer;basketball",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "muay_thai",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;american_football;lacrosse",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;soccer;basketball",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "water_polo",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A competitive sport played in water by two teams of 7 players, who pass a ball with hands to throw it into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;running;athletics",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;multi",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "frontenis",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;handball",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;multi",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "lucha_canaria",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skiing;cycling",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "slackline",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "boules;petanque",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canadian_football;soccer",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;tennis",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skydiving",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;handball",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx;skateboard;roller_skating",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "enduro",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;gym",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;skiing",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard;cycling",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;beachvolleyball",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canoe_polo",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Canoe Polo, also known as Kayak Polo, is one of the competitive disciplines of canoeing",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hockey;soccer",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "krav_maga",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;soccer;basketball;volleyball",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;cycling;skiing",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soocer",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "atv",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "badminton;volleyball",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;rugby",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ground_golf",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mini_soccer",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rounders",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;five-a-side",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "camel_racing",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "club",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "lawn_bowling",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "american_football;running",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "baseball;american_football",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bouldering",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "boxing;kickboxing",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "firefighting",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gaelic_games;soccer",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gorodki",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hiking",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Going for a long, vigorous walk, usually on trails or footpaths in the countryside.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;tennis;volleyball",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;multi",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beachvolleyball;volleyball",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fighting",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mtb;bmx",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;climbing",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;padel",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;badminton",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;skiing",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;bodybuilding",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;futsal",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_hockey;basketball",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "snorkeling",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A snorkeling.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;baseball;softball",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "weightlifting;fitness",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beachtennis",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A beach tennis, variation o tennis, played on sand.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "castells",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "dodgeball",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dodgeball, kind of a sport.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;basketball;volleyball",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;futsal;handball",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "capoeira",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "exercise;fitness",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fire_fighting",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "karate;martial_arts",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "roller_skating;roller_hockey",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rowing;canoe",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;long_jump",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;canadian_football",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;gymnastics",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;basketball;volleyball",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;gymnastics",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;volleyball;tennis",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "boating",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "brazilian_jiu-jitsu",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "climbing;bouldering",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;boxing",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;volleyball",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pumptrack",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skating;hockey",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;tennis;basketball;volleyball",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "10pin;billiards",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "lacrosse;soccer",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mini_golf",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "padle",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;softball",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tambourin",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_skating;ice_hockey;curling",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;walking",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "shinty",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;surfing",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;futsal;basketball",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "8pin",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Bowling game played in France in department of Aveyron and some places in Paris with only 8 pins",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beach_soccer",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A beach soccer.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bullfighting;course_camarguaise",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;Mountain_Biking;hiking;Single_Track",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;gymnastics;exercise",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_hockey;ice_skating;hockey",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skateboard;basketball",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ski;skiing",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;basketball;futsal",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "wakeboarding;water_ski",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "1",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "baseball;soccer;softball",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;handball;soccer;volleyball",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;athletics",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;table_tennis",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "bicycle_car",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skiing;snowboarding",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "spinning",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;gymnastics",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "track",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;swimming",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;pumptrack",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hockey;skating",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mixed",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;fitness",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;basketball",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "archery;shooting",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;fitness",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "BASE",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "billiards;darts;table_soccer",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canoe;rowing",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;pilates",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;running",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futsal;volleyball;basketball;handball",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "jokgu",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "karting;motor",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;handball",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "pickleball;tennis",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ski_jump_take_off",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "canyoning",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "checkers",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ems",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnastics;multi",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;tennis",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ice_skating;ice_hockey;multi",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motoball",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "motor;testing",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;basketball;handball",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "panna",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rafting",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;multi;volleyball",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;five-a-side",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "takraw",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;american_football",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "badminton;tennis",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;athletics",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;handball;futsal",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "box",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;cricket_nets",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;cricket",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "futbol",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnastics;fitness;exercise",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "nordic_walking",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "sailing;canoe",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "any",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;basketball",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "ball_hockey",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport in which two teams of 6 players play on a hard surface using hockey sticks to direct a hard plastic ball into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;hockey",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;tennis;soccer",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "billards",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "equestrian;horse_racing",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;athletics",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "football;rugby",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;multi",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "judo;karate",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "kyudo",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "nordic;roller_skating",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "skiing;snowboard",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;ice_hockey;ice_skating",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;tennis;swimming",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "angling",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "association_football",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "athletics;multi",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "badminton;table_tennis",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "climbing;fitness",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "equestrian;rodeo",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "exercise_area",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;yoga;exercise",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "handball;volleyball",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "padel;pickleball",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_league;rugby_union",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_union;cricket",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;field_hockey;lacrosse",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "squash;tennis",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming_pool",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;paddle_tennis",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;badminton;volleyball",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;skateboard",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "basketball;soccer;running;ice_hockey;volleyball;swimming;fitness;tennis;table_tennis;skiing;skateboard",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cricket;rugby_union",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "five-a-side;tennis",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "flying",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "high_ropes_course",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "hockey;basketball",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mullti",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "rugby_league;soccer",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "seven-a-side",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "soccer;basketball;tennis;volleyball",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;scuba_diving",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "asphalt_stock",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "badminton;basketball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "beachhandball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sport played on a sand court by two teams of 4 players, who pass a ball with their hands to throw it into the opposing team's goal.",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "crossfit;fitness",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "cycling;bmx;mtb",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;calisthenics",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "fitness;running",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "geteball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "gymnastics;swimming",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "judo;jiu-jitsu",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "mixed_martial_arts",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "multi;basketball;football",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "padel;paddle_tennis",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "running;jogging;skiing",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "snooker;pool",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "snowboarding;skiing",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;beachvolleyball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "swimming;water_polo",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "t-ball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;basketball;netball",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tennis;hockey",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "tubing",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  },
+  {
+   "value": "volleyball;multi",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pitch",
+   "match": "group"
+  }
+ ]
+}

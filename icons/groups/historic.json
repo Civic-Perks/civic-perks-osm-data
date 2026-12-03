@@ -1,0 +1,2621 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "historic",
+ "total": 4163,
+ "returned": 290,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "monument",
+ "values": [
+  {
+   "value": "memorial",
+   "count": 524028,
+   "fraction": 0.2224,
+   "inWiki": true,
+   "description": "Small memorials, usually remembering special persons, people who lost their lives in the wars, past events or missing places.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wayside_cross",
+   "count": 242585,
+   "fraction": 0.1029,
+   "inWiki": true,
+   "description": "A historical cross along a way, symbol of Christian faith.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "archaeological_site",
+   "count": 231949,
+   "fraction": 0.0984,
+   "inWiki": true,
+   "description": "A place in which evidence of past activity is preserved.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 193178,
+   "fraction": 0.082,
+   "inWiki": true,
+   "description": "Used to add the historic significance of the objects described by other tags.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ruins",
+   "count": 190849,
+   "fraction": 0.081,
+   "inWiki": true,
+   "description": "Remains of historic structures that were once complete, but have fallen into partial or complete disrepair.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wayside_shrine",
+   "count": 175357,
+   "fraction": 0.0744,
+   "inWiki": true,
+   "description": "A shrine often showing a religious depiction. Tag is used also for modern shrines.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "boundary_stone",
+   "count": 98697,
+   "fraction": 0.0419,
+   "inWiki": true,
+   "description": "A historic physical marker that identifies a historic boundary",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "building",
+   "count": 96051,
+   "fraction": 0.0408,
+   "inWiki": true,
+   "description": "Unspecified historic building.",
+   "icon": "building",
+   "match": "name"
+  },
+  {
+   "value": "tomb",
+   "count": 75450,
+   "fraction": 0.032,
+   "inWiki": true,
+   "description": "A structure where somebody has been buried.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "monument",
+   "count": 72377,
+   "fraction": 0.0307,
+   "inWiki": true,
+   "description": "A memorial object, which is especially large, built to remember, show respect to a person or group of people or to commemorate an event.",
+   "icon": "monument",
+   "match": "name"
+  },
+  {
+   "value": "castle",
+   "count": 54910,
+   "fraction": 0.0233,
+   "inWiki": true,
+   "description": "Used for various kinds of castles, palaces, fortresses, manors, stately homes, kremlins, shiros and other.",
+   "icon": "castle",
+   "match": "name"
+  },
+  {
+   "value": "charcoal_pile",
+   "count": 52699,
+   "fraction": 0.0224,
+   "inWiki": true,
+   "description": "Historic site of a charcoal pile. Often still in good condition in hilly forest areas.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "shieling",
+   "count": 22075,
+   "fraction": 0.0094,
+   "inWiki": true,
+   "description": "An abandoned mountain pasture",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "citywalls",
+   "count": 21163,
+   "fraction": 0.009,
+   "inWiki": true,
+   "description": "A citywall is a fortification used to defend a city.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "manor",
+   "count": 21122,
+   "fraction": 0.009,
+   "inWiki": true,
+   "description": "Historic manors/mansions having different use today",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bomb_crater",
+   "count": 20381,
+   "fraction": 0.0086,
+   "inWiki": true,
+   "description": "A bomb crater",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "railway",
+   "count": 19545,
+   "fraction": 0.0083,
+   "inWiki": true,
+   "description": "Denotes an active or disused railway, or a railway feature of important historic value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "heritage",
+   "count": 16879,
+   "fraction": 0.0072,
+   "inWiki": true,
+   "description": "A building/area/site/monument officially recognized for its historic or cultural value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mine",
+   "count": 13639,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "Location of historic underground mine workings for minerals such as coal or lead.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "church",
+   "count": 13179,
+   "fraction": 0.0056,
+   "inWiki": true,
+   "description": "A church with a historical value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mine_shaft",
+   "count": 11280,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "Vertical shaft of a historic mine.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "milestone",
+   "count": 10242,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "A historic marker that shows the distance to important destinations.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 9985,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "A feature without historical significance.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "city_gate",
+   "count": 9862,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "A city gate within a city wall.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "fort",
+   "count": 9515,
+   "fraction": 0.004,
+   "inWiki": true,
+   "description": "A military fort, a stand-alone defensive structure which differs from a castle in that there is no permanent residence.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "aircraft",
+   "count": 8310,
+   "fraction": 0.0035,
+   "inWiki": true,
+   "description": "A decommissioned aircraft which generally remains in one place.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "house",
+   "count": 7950,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A historic house.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cannon",
+   "count": 6882,
+   "fraction": 0.0029,
+   "inWiki": true,
+   "description": "A historic/retired cannon. Usually found on forts or battlefields.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wreck",
+   "count": 5978,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "A nautical craft that has been sunk or destroyed.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stone",
+   "count": 5242,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A stone shaped or placed by man with historical value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "hollow_way",
+   "count": 5051,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "Is a path/way which has over time fallen significantly lower than the land on either side. They are created incrementally by erosion, by water and traffic.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tower",
+   "count": 4280,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A tower with a historical value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "roman_road",
+   "count": 4216,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bunker",
+   "count": 3694,
+   "fraction": 0.0016,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "monastery",
+   "count": 2999,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A historically significant monastery site.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "maritime",
+   "count": 2980,
+   "fraction": 0.0013,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "farm",
+   "count": 2909,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A historical farm, kept in its original state.",
+   "icon": "farm",
+   "match": "name"
+  },
+  {
+   "value": "bridge",
+   "count": 2803,
+   "fraction": 0.0012,
+   "inWiki": false,
+   "description": "",
+   "icon": "bridge",
+   "match": "name"
+  },
+  {
+   "value": "locomotive",
+   "count": 2734,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A decommissioned locomotive which generally remains in one place",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "district",
+   "count": 2595,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A designated historic district.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "grave",
+   "count": 2297,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "naval",
+   "count": 2246,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "military",
+   "count": 2200,
+   "fraction": 0.0009,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cemetery",
+   "count": 2126,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A cemetery with historic significance.",
+   "icon": "cemetery",
+   "match": "name"
+  },
+  {
+   "value": "wall",
+   "count": 1993,
+   "fraction": 0.0008,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "battlefield",
+   "count": 1947,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "The site of a battle or military skirmish in the past.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wayside_chapel",
+   "count": 1816,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:historic=wayside_shrine or tag:amenity=place_of_worship + tag:religion=christian instead.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "quarry",
+   "count": 1707,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tank",
+   "count": 1679,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A decommissioned tank which generally remains in one place",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "railway_car",
+   "count": 1678,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A decommissioned railway car which generally remains in one place",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "industrial",
+   "count": 1645,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "aqueduct",
+   "count": 1560,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A historic structure to convey water",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lavoir",
+   "count": 1404,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A disused lavoir mapped for its historical value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "chapel",
+   "count": 1402,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A chapel with a historical value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "technical_monument",
+   "count": 1390,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "pillory",
+   "count": 1329,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A pillory.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ancient_road",
+   "count": 1320,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "road",
+   "count": 1285,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A road or street that is of historical importance.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "watermill",
+   "count": 1285,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A historic mill using the power of water in its production process.",
+   "icon": "watermill",
+   "match": "name"
+  },
+  {
+   "value": "ship",
+   "count": 1235,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A decommissioned ship/submarine which generally remains in one place",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "threshing_floor",
+   "count": 1161,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "shelter",
+   "count": 1079,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "vehicle",
+   "count": 1058,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A decommissioned vehicle which generally remains in one place",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "crop_mark",
+   "count": 920,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "school",
+   "count": 911,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "castle_wall",
+   "count": 874,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A fortification surrounding the bailey of a castle.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "railway_station",
+   "count": 856,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Denotes either a historic railway station building or the reminders of former railway.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "path",
+   "count": 854,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "way",
+   "count": 806,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "canal",
+   "count": 804,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mine_adit",
+   "count": 778,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A historic horizontal or nearly horizontal entrance to an underground mine.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "granary",
+   "count": 658,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A historic storage building for grain.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "fountain",
+   "count": 615,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lime_kiln",
+   "count": 611,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Built structure which was used in the past to produce quicklime from limestone.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "marker",
+   "count": 566,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "name"
+  },
+  {
+   "value": "fire_hydrant",
+   "count": 553,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "anchor",
+   "count": 540,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A historic/retired anchor. Usually found in historic maritime areas.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "highwater_mark",
+   "count": 537,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A marker indicating a past flood or high water.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "trench",
+   "count": 534,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "rune_stone",
+   "count": 503,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Stones, boulders or bedrock with historical runic inscriptions.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "folly",
+   "count": 494,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A building or other architectural structure constructed primarily for decoration, but suggesting through its appearance some other purpose.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mule_path",
+   "count": 486,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "heritage_building",
+   "count": 483,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "temple",
+   "count": 470,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An ancient pagan temple in_situ and in various degree of preservation, such as Ziggurat, Egyptian temple, Mithraeum, Erechtheion, Buddhist, Meso-American and other ancient religious and rituals' temples, with a historical and archaeological",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "barn",
+   "count": 454,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lighthouse",
+   "count": 439,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "lighthouse",
+   "match": "name"
+  },
+  {
+   "value": "factory",
+   "count": 430,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "villa",
+   "count": 407,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "train_station",
+   "count": 393,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tree_shrine",
+   "count": 387,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A tree with a religious image on it",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "gate",
+   "count": 380,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "gate",
+   "match": "name"
+  },
+  {
+   "value": "pound",
+   "count": 369,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A former amenity to hold stray or seized animals, often walled.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "protected_building",
+   "count": 368,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ditch",
+   "count": 364,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "epigraph",
+   "count": 362,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A historic inscription on an object",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "windmill",
+   "count": 358,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A historic mill using the power of wind in its production process.",
+   "icon": "windmill",
+   "match": "name"
+  },
+  {
+   "value": "fortification",
+   "count": 330,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stone_wall",
+   "count": 311,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "water_well",
+   "count": 311,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "park",
+   "count": 308,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "croft",
+   "count": 305,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "kiln",
+   "count": 305,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mound",
+   "count": 302,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "palace",
+   "count": 296,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "caravanserai",
+   "count": 287,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Inn that provided lodging for caravans",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ice_house",
+   "count": 271,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "country_marker",
+   "count": 269,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "townhall",
+   "count": 243,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tramway",
+   "count": 242,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "optical_telegraph",
+   "count": 233,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Semaphore system",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "millstone",
+   "count": 220,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A large round stone used for grinding grain or other materials.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "coat_of_arms",
+   "count": 219,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "machine",
+   "count": 207,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A historic machine.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ab_anbar",
+   "count": 206,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tree",
+   "count": 199,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "aircraft_wreck",
+   "count": 197,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "earthworks",
+   "count": 195,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "hospital",
+   "count": 191,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "place_of_worship",
+   "count": 183,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "name"
+  },
+  {
+   "value": "exhibit",
+   "count": 181,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "razed:watermill",
+   "count": 179,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "creamery",
+   "count": 176,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A creamery is an industrial building where butter and sometimes cheese or ice-cream were made from milk. For rural communities, it also served as a social gathering point.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "smithy",
+   "count": 163,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Used to describe a former smithy or forge which might since have gone out of use or re-used as something else.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cattle_crush",
+   "count": 159,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A cattle crush is a strongly built stall for holding cattle.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "statue",
+   "count": 154,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "track",
+   "count": 152,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "minecart",
+   "count": 150,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A cart used to transport coal or ore from a mine.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "advertising",
+   "count": 145,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "highway",
+   "count": 145,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "guidepost",
+   "count": 142,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "timber_tow",
+   "count": 142,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "milepost",
+   "count": 141,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "drinking_fountain",
+   "count": 137,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "disused",
+   "count": 136,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "pillar",
+   "count": 136,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "warehouse",
+   "count": 131,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A historic warehouse, a building to store bulk produce or goods for commercial purposes.",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "bisse",
+   "count": 130,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "martello_tower",
+   "count": 130,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Defensive tower built by the British Empire during French Revolutionary Wars.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "clochan",
+   "count": 127,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mounting_block",
+   "count": 126,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mill",
+   "count": 124,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "rampart",
+   "count": 124,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Ramparts are linear defensive barriers of bank or wall, usually broad-topped and made from earth or masonry.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "train",
+   "count": 124,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "watchtower",
+   "count": 124,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "well",
+   "count": 121,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "ogham_stone",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A stone with an Ogham script on it. They are most commonly found in Ireland as free standing stones, lying on the ground, recycled in buildings such as churches or as artefacts in museums.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "telephone_booth",
+   "count": 108,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mineshaft",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "battery",
+   "count": 103,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "survey_point",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cross",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "cross",
+   "match": "name"
+  },
+  {
+   "value": "abbey",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "artwork",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "garden",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "garden",
+   "match": "name"
+  },
+  {
+   "value": "tow",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stećak",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Specifies megalithic gravestone from medieval Bosnia.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mosque",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A mosque with a historical and archaeological value.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "boundary_marker",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "fence",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "name"
+  },
+  {
+   "value": "gallows",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Remains of a gallows.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stone_tap",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "column",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "locality",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "missile",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An unused and unarmed missile which generally remains in one place.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "time_capsule",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "police_call_box",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A type of telephone kiosk historically used by the police.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "site",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "synagogue",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "prison",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "prison",
+   "match": "name"
+  },
+  {
+   "value": "hunting_stand",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "fortress",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "high_cross",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An early medieaval standing cross, richly decorated, often with a ring surrounding the crossing point.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "rail",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "rail",
+   "match": "name"
+  },
+  {
+   "value": "razed:mineshaft",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stocks",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "theatre",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "theatre",
+   "match": "name"
+  },
+  {
+   "value": "wash_house",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "water_pump",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bell",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "clearance_cairn",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "piste",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "round_tower",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Slim, conical tower built as a bell tower and watchtower in Ireland.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "pub",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bullaun_stone",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A stone with one or more depressions",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "hotel",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "gun_emplacement",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mansion",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mine_level",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "moat",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "toro",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bandstand",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cathedral",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "village",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "village",
+   "match": "name"
+  },
+  {
+   "value": "barracks",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "place",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "grave_yard",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "standing_stone",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "caboose",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mass_path",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Use on relations to combine highways into a mass path.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wine_press",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Historic structure used for squeezing the juice from grapes which remains in one place.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "abri_de_berger",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "housefigure",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "neighbourhood",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "artifact",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "dovecote",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "chimney",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "street_lamp",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "architecture",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "flood_mark",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A point that represents recorded maximum of water table. It is usually a plaque, painting, engraving or pole with marked level of flood.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "packhorse_trail",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "palais",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tyring_platform",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A platform used for putting the iron rim on a cart wheel.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "water_tower",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "boat",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lizza",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "rocket",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "rocket",
+   "match": "name"
+  },
+  {
+   "value": "brewery",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bastion",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "crop_marking",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "sawmill",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "spring",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "fire_station",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fire-station",
+   "match": "name"
+  },
+  {
+   "value": "memorial_site",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "museum",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "museum",
+   "match": "name"
+  },
+  {
+   "value": "post_office",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "camino_real",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "sea_bank",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "aerialway",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "aerialway",
+   "match": "name"
+  },
+  {
+   "value": "crash_site",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "helicopter",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bell_tower",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "coffin_rest",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stable",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "station",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "adit",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cairn",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "hogback",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A Viking grave marker in the shape of a pig's back, found in Northern England, Scotland, Ireland, Wales and with stylistic differences in Cornwall.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "shop",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "name"
+  },
+  {
+   "value": "courthouse",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "gun",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tombstone",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tram",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "vallum",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "wayside_cross;memorial",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lock_gate",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "mine_crater",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "workhouse",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "landmark",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landmark",
+   "match": "name"
+  },
+  {
+   "value": "route",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "suburb",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "dam",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "dam",
+   "match": "name"
+  },
+  {
+   "value": "border",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "settlement",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tower_house",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "tunnel",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "tunnel",
+   "match": "name"
+  },
+  {
+   "value": "market_cross",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A cross marking a market place, sometimes moved to a new location.",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "steps",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "airplane",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "boundary",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "car",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "car",
+   "match": "name"
+  },
+  {
+   "value": "footway",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "pump",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "bridge_site",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "crane",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "laundry",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "laundry",
+   "match": "name"
+  },
+  {
+   "value": "movie_set",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "trap",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "film_location",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "artillery",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "maze",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "pumping_station",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "railway:station",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "shield",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "stećak_necropolis",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "transformer_tower",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cellar",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "farmhouse",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "propeller",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "droebel",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "lock",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "plaque",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "radar",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "site_of_former_pub",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "cabin",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "razed:windmill",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "runway",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  },
+  {
+   "value": "station_site",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "group"
+  }
+ ]
+}

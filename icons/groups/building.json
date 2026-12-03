@@ -1,0 +1,6491 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "building",
+ "total": 9542,
+ "returned": 720,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "building",
+ "values": [
+  {
+   "value": "yes",
+   "count": 566227839,
+   "fraction": 0.7909,
+   "inWiki": true,
+   "description": "A building of an unspecified type.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house",
+   "count": 69355592,
+   "fraction": 0.0969,
+   "inWiki": true,
+   "description": "A single dwelling unit built for inhabitation by a single household.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential",
+   "count": 16778040,
+   "fraction": 0.0234,
+   "inWiki": true,
+   "description": "A general tag for a building constructed primarily for residential purposes.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "detached",
+   "count": 10655670,
+   "fraction": 0.0149,
+   "inWiki": true,
+   "description": "A detached house: a free-standing residential building usually housing a single family.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garage",
+   "count": 8403076,
+   "fraction": 0.0117,
+   "inWiki": true,
+   "description": "Denotes a single-owner private garage",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartments",
+   "count": 8191774,
+   "fraction": 0.0114,
+   "inWiki": true,
+   "description": "A building arranged into individual dwellings, often on separate floors. May also have retail outlets on the ground floor.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shed",
+   "count": 4677805,
+   "fraction": 0.0065,
+   "inWiki": true,
+   "description": "A small, simple structure used as storage or workshop.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "industrial",
+   "count": 2726702,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A building constructed to house some manufacturing process",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "roof",
+   "count": 2629098,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "A building open on at least two sides.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hut",
+   "count": 2447319,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A small and crude shelter.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farm_auxiliary",
+   "count": 2441270,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A building on a farm that is not a dwelling.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semidetached_house",
+   "count": 2117358,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "A house that shares a common wall with another on one side.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commercial",
+   "count": 1549142,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A building constructed for non-specific commercial activities to take place there.",
+   "icon": "commercial",
+   "match": "name"
+  },
+  {
+   "value": "school",
+   "count": 1393741,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A building originally built as a school building.",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "terrace",
+   "count": 1388764,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "The outline of a linear row of residential dwellings, each of which normally has its own entrance, which form a terrace (\"row-house\" or \"townhouse\" in North American English).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "retail",
+   "count": 1347635,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A building that was originally built as a retail building for selling goods to the public.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 1154143,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A building under construction",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "outbuilding",
+   "count": 1130821,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A less important building near to and on the same piece of land as a larger building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garages",
+   "count": 1094999,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A block of private garages each with a separate owner.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "greenhouse",
+   "count": 861060,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A building in which plants are grown",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "barn",
+   "count": 822627,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A building that was originally built as a barn - an agricultural building used for storage and as a covered workplace.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cabin",
+   "count": 664203,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A small, roughly built house typically found in rural areas.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "static_caravan",
+   "count": 595018,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A mobile home (caravan) (semi)permanently left on a single site.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "service",
+   "count": 574394,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Service building usually is a small unmanned building with certain machinery (like pumps or transformers).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "warehouse",
+   "count": 513676,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A building that was originally built as a commercial building for storage of goods.",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "bungalow",
+   "count": 454523,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Simple single-storey flat house.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "church",
+   "count": 442713,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A building that was built as a church.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farm",
+   "count": 420889,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A farmhouse is the main building of a farm",
+   "icon": "farm",
+   "match": "name"
+  },
+  {
+   "value": "allotment_house",
+   "count": 375358,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A small outbuilding for short visits in a allotment garden.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "carport",
+   "count": 371567,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A covered structure originally built as a carport used to offer limited protection to vehicles, primarily cars, from the elements.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "office",
+   "count": 317258,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A building that was originally built as an office building which contains spaces mainly designed to be used for offices.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ruins",
+   "count": 303263,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Frequently used to mark ruined buildings. However, this usage conflicts with general use of building tag. In theory it should only be used for buildings constructed to look like ruins.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "public",
+   "count": 252113,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A building constructed as accessible to the public (town hall, police station, court house).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "civic",
+   "count": 214251,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A building originally built as a civic building to host any civic amenity (town hall, library, community centre etc.).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "university",
+   "count": 181792,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A university building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hospital",
+   "count": 175786,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A building which forms part of a hospital.",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "hotel",
+   "count": 168479,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A building designed with separate rooms available for overnight accommodation.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kindergarten",
+   "count": 132465,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A generic kindergarten building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chapel",
+   "count": 124044,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Building built as chapel.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "boathouse",
+   "count": 119376,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A building for storing boats",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ger",
+   "count": 113628,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A portable, round tent (yurt or ger)",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mosque",
+   "count": 110652,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A building that was built as a mosque.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage_tank",
+   "count": 109233,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A storage tank",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "manufacture",
+   "count": 99464,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building constructed to house some manufacturing process, see also tag:building=industrial.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hangar",
+   "count": 97648,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building that was built as a hangar for the storage of aeroplanes, helicopters or space-craft.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dormitory",
+   "count": 76947,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Sleeping and living quarters provided by an institution.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bunker",
+   "count": 76010,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A hardened military building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "silo",
+   "count": 69471,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A silo is a building for storing bulk materials.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "train_station",
+   "count": 62296,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A train station building",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "transformer_tower",
+   "count": 59561,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A small but tall building constructed to comprise a transformer and connect to an overhead power line.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "college",
+   "count": 57726,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building constructed to house a college.",
+   "icon": "college",
+   "match": "name"
+  },
+  {
+   "value": "stable",
+   "count": 55300,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building constructed as a stable for horses",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "collapsed",
+   "count": 45588,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:demolished:building or tag:building=ruins or delete object instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "transportation",
+   "count": 44542,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building related to the public transportation.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "slurry_tank",
+   "count": 40617,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A cylindrical concrete structure holding liquid manure.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "government",
+   "count": 37326,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building built to house government offices.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fire_station",
+   "count": 36740,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building constructed to house fire fighting equipment.",
+   "icon": "fire-station",
+   "match": "name"
+  },
+  {
+   "value": "cowshed",
+   "count": 36214,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A building for housing cows.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "temple",
+   "count": 34051,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a temple",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "agricultural",
+   "count": 31873,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building built for agricultural purposes",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "toilets",
+   "count": 30908,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building designed for toilets.",
+   "icon": "toilet",
+   "match": "alias"
+  },
+  {
+   "value": "parking",
+   "count": 29536,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Structure purpose-built for parking cars.",
+   "icon": "parking",
+   "match": "name"
+  },
+  {
+   "value": "grandstand",
+   "count": 29318,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A grandstand at racecourse or sports ground.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sty",
+   "count": 29142,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building for raising domestic pigs.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kiosk",
+   "count": 24353,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as kiosk - a small one room retail building, with clients not entering the building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commercial;residential",
+   "count": 22467,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stilt_house",
+   "count": 21087,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A house raised on piles over the surface of the soil or a body of water.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sports_centre",
+   "count": 20153,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a sports centre",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "container",
+   "count": 18911,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A container used as a permanent building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tent",
+   "count": 18857,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A permanently or seasonally stationary building mainly consisting of sheets of fabric or similar.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pavilion",
+   "count": 18752,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a facility for users of sports grounds.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "houseboat",
+   "count": 17743,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A boat (re)constructed as a floating home, staying at a single permanent location.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sports_hall",
+   "count": 16928,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a sports hall.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "supermarket",
+   "count": 16766,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building built as a supermarket",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trullo",
+   "count": 13538,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A stone hut with a conical roof, built without mortar",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 12775,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stadium",
+   "count": 12662,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which was originally built as a stadium.",
+   "icon": "stadium",
+   "match": "name"
+  },
+  {
+   "value": "digester",
+   "count": 12138,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a digester, a bioreactor for the production of biogas from biomass.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "conservatory",
+   "count": 11138,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Conservatory - a building or room having glass or tarpaulin roofing and walls used as an indoor garden or a sunroom (winter garden).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tomb",
+   "count": 10956,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "guardhouse",
+   "count": 10635,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small building constructed to house guard(s).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "religious",
+   "count": 10169,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a religious building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kitchen",
+   "count": 9363,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bridge",
+   "count": 9337,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building used as a bridge.",
+   "icon": "bridge",
+   "match": "name"
+  },
+  {
+   "value": "livestock",
+   "count": 9238,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building or part of a building that was built for housing livestock.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "duplex",
+   "count": 9157,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shelter",
+   "count": 8704,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "tower",
+   "count": 8368,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A tower which is a building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cottage",
+   "count": 8128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "abandoned",
+   "count": 7923,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:building + tag:abandoned=yes instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "beach_hut",
+   "count": 7707,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small, usually wooden, and often brightly coloured building on bathing beaches used to change clothes, store belongings and shelter from the weather.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pajaru",
+   "count": 7537,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wayside_shrine",
+   "count": 7128,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wayside shrine that meets the criteria of a building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "military",
+   "count": 7070,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An unspecific building constructed for military purposes.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shrine",
+   "count": 6916,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a shrine",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chalet",
+   "count": 6073,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a chalet (holiday cottage, holiday home or vacation home).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "granary",
+   "count": 5919,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a granary, a storage building for grain.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "presbytery",
+   "count": 5539,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a presbytery (where priests live and work).",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mobile_home",
+   "count": 5469,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A mobile home, permanently located at the same location.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dam",
+   "count": 5306,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "dam",
+   "match": "name"
+  },
+  {
+   "value": "clinic",
+   "count": 5203,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which forms part of a clinic.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;residential",
+   "count": 5155,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "canopy",
+   "count": 4962,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dwelling_house",
+   "count": 4839,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "damaged",
+   "count": 4819,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hayrack",
+   "count": 4773,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A traditional Slovenian wooden farm building used for drying and storing hay and other crops.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "factory",
+   "count": 4736,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a factory.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "monastery",
+   "count": 4493,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as monastery",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "castle",
+   "count": 3996,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a castle.",
+   "icon": "castle",
+   "match": "name"
+  },
+  {
+   "value": "gatehouse",
+   "count": 3910,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An entry control point building, spanning over a highway that enters a city or compound.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "veranda",
+   "count": 3860,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ail",
+   "count": 3803,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "restaurant",
+   "count": 3795,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "restaurant",
+   "match": "name"
+  },
+  {
+   "value": "riding_hall",
+   "count": 3617,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a riding hall or indoor arena.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "government_office",
+   "count": 3615,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building built to house a government office.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semi",
+   "count": 3533,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A semi-detached house, synonym for the more widespread tag:building=semidetached_house.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cathedral",
+   "count": 3459,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a cathedral.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 3398,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tank",
+   "count": 3366,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shop",
+   "count": 3363,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "name"
+  },
+  {
+   "value": "pub",
+   "count": 3080,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a pub.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage",
+   "count": 3050,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "foundation",
+   "count": 2957,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bank",
+   "count": 2656,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "education",
+   "count": 2591,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gazebo",
+   "count": 2556,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a gazebo.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "museum",
+   "count": 2501,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which was designed as a museum.",
+   "icon": "museum",
+   "match": "name"
+  },
+  {
+   "value": "annexe",
+   "count": 2465,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small self contained apartment on the same property as the main residential unit.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chicken_coop",
+   "count": 2361,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building originally built to house chickens for small-scale keeping.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "summer_cottage",
+   "count": 2321,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "power",
+   "count": 2307,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "barracks",
+   "count": 2216,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building built to house military personnel or laborers.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mixed_use",
+   "count": 2191,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "water_tower",
+   "count": 2111,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A watertower",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "community_group_office",
+   "count": 2095,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "other",
+   "count": 2093,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "prison",
+   "count": 2062,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a prison.",
+   "icon": "prison",
+   "match": "name"
+  },
+  {
+   "value": "store",
+   "count": 2020,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bakehouse",
+   "count": 1992,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Building for baking bread.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "synagogue",
+   "count": 1981,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a synagogue.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "police",
+   "count": 1954,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed for use by the police.",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "power_substation",
+   "count": 1934,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "balcony",
+   "count": 1918,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "utility",
+   "count": 1914,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A relatively small building, constructed for utilitarian purposes.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "administrative",
+   "count": 1902,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "poultry_house",
+   "count": 1879,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as poultry house used for the large-scale farming of broilers, laying hens or other poultry.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;residential",
+   "count": 1819,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "maybe",
+   "count": 1760,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Possible building, but unsure",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tech_cab",
+   "count": 1743,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Small prefabricated cabin structures for the (often air-conditioned) accommodation of different technology.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ruin",
+   "count": 1687,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "flats",
+   "count": 1673,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semi_detached",
+   "count": 1655,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "townhouse",
+   "count": 1612,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wall",
+   "count": 1576,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "electricity",
+   "count": 1560,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gasometer",
+   "count": 1558,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "glasshouse",
+   "count": 1463,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A glass building in which plants are grown. Note far more popular tag:building=greenhouse.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "deck",
+   "count": 1448,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "historic",
+   "count": 1440,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "historic",
+   "match": "name"
+  },
+  {
+   "value": "clubhouse",
+   "count": 1439,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building of a clubhouse.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "elevator",
+   "count": 1424,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "elevator",
+   "match": "name"
+  },
+  {
+   "value": "substation",
+   "count": 1412,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tulou",
+   "count": 1408,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semidetached",
+   "count": 1378,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shophouse",
+   "count": 1348,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a shophouse.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "demolished",
+   "count": 1338,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Use of this tag is discouraged. Please use key:demolished:building=* instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hall",
+   "count": 1335,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "data_center",
+   "count": 1332,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which was built as a data center",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "marketplace",
+   "count": 1306,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a marketplace.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "parking_entrance",
+   "count": 1281,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bell_tower",
+   "count": 1272,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Building that was originally constructed as a bell tower.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "community_centre",
+   "count": 1272,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "terraced_house",
+   "count": 1271,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Individual house in a terrace. Preferred over mapping the whole terrace as one building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "maisonette",
+   "count": 1260,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "townhall",
+   "count": 1227,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A townhall building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "library",
+   "count": 1188,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a library.",
+   "icon": "library",
+   "match": "name"
+  },
+  {
+   "value": "sport",
+   "count": 1165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "entrance",
+   "count": 1158,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:entrance instead.",
+   "icon": "entrance",
+   "match": "name"
+  },
+  {
+   "value": "funeral_hall",
+   "count": 1105,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building originally built as a funeral hall for holding a funeral ceremony, other than a place of worship",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "windmill",
+   "count": 1089,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a traditional windmill, historically used to mill grain with wind power.",
+   "icon": "windmill",
+   "match": "name"
+  },
+  {
+   "value": "transformer",
+   "count": 989,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "healthcare",
+   "count": 987,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "motel",
+   "count": 987,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a motel.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "depot",
+   "count": 951,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ship",
+   "count": 941,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A decommissioned ship/submarine which stays in one place.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "villa",
+   "count": 934,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garbage_shed",
+   "count": 932,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small building used to store waste bins.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "summer_house",
+   "count": 932,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "village_office",
+   "count": 930,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "portable_classroom",
+   "count": 924,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yurt",
+   "count": 924,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "convent",
+   "count": 912,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a convent.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bunglows",
+   "count": 880,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 871,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "ucap",
+   "count": 785,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "car_repair",
+   "count": 771,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "car-repair",
+   "match": "name"
+  },
+  {
+   "value": "annex",
+   "count": 770,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "demountable",
+   "count": 747,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A demountable, prefabricated building",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "destroyed",
+   "count": 745,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "window",
+   "count": 741,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;house",
+   "count": 726,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kiln",
+   "count": 724,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "quonset_hut",
+   "count": 716,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A lightweight prefabricated structure in the shape of a semicylinder.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pagoda",
+   "count": 702,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a pagoda.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "railway",
+   "count": 696,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Unspecified railway building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "theatre",
+   "count": 696,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a theatre.",
+   "icon": "theatre",
+   "match": "name"
+  },
+  {
+   "value": "dovecote",
+   "count": 689,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a dovecote.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chicken shed",
+   "count": 676,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mall",
+   "count": 669,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a mall.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chicken_shed",
+   "count": 639,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wayside_chapel",
+   "count": 624,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kingdom_hall",
+   "count": 623,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was built as a meeting place for Jehovah's Witnesses.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "workshop",
+   "count": 608,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Building of the workshop or repair shop.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chimney",
+   "count": 601,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage_tunnel",
+   "count": 591,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "terraced",
+   "count": 584,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "greenhouse_horticulture",
+   "count": 578,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "station",
+   "count": 557,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "post_office",
+   "count": 554,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "brewery",
+   "count": 551,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally constructed as a brewery building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wine_cellar",
+   "count": 548,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wine cellar, a storage room for wine in bottles or barrels.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lighthouse",
+   "count": 541,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A lighthouse building - note that it is distinct from marking active light.",
+   "icon": "lighthouse",
+   "match": "name"
+  },
+  {
+   "value": "porch",
+   "count": 541,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A porch is a covered area adjoining an entrance to a building and usually having a separate roof.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cinema",
+   "count": 516,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a cinema.",
+   "icon": "cinema",
+   "match": "name"
+  },
+  {
+   "value": "signal_box",
+   "count": 515,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "watermill",
+   "count": 512,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "watermill",
+   "match": "name"
+  },
+  {
+   "value": "barrack",
+   "count": 510,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wine_press_house",
+   "count": 505,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "palace",
+   "count": 493,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a palace.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "social_facility",
+   "count": 486,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sauna",
+   "count": 485,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a sauna.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farmhouse",
+   "count": 483,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gate",
+   "count": 474,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "gate",
+   "match": "name"
+  },
+  {
+   "value": "security_booth",
+   "count": 470,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pumping_station",
+   "count": 464,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "guest_house",
+   "count": 463,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a guest house.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "policlinic",
+   "count": 459,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "unit",
+   "count": 456,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "path",
+   "count": 438,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "patio",
+   "count": 438,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential;house",
+   "count": 436,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "horsewalker",
+   "count": 434,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bathroom",
+   "count": 427,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "basilica",
+   "count": 423,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stupa",
+   "count": 423,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "poolhouse",
+   "count": 406,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mixed",
+   "count": 399,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "block",
+   "count": 397,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "column",
+   "count": 396,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gymnasium",
+   "count": 396,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "recreation",
+   "count": 393,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "marquee",
+   "count": 388,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A marquee is a tent or easily demountable tent-like building.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mink_shed",
+   "count": 378,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building for housing mink.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pharmacy",
+   "count": 368,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "pharmacy",
+   "match": "name"
+  },
+  {
+   "value": "public_building",
+   "count": 357,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "alias"
+  },
+  {
+   "value": "dugout",
+   "count": 356,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dugout.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "prefabricated",
+   "count": 351,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;commercial",
+   "count": 337,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "caravan",
+   "count": 335,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bus_station",
+   "count": 327,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a bus station.",
+   "icon": "bus",
+   "match": "alias"
+  },
+  {
+   "value": "cellar",
+   "count": 321,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a cellar.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "leisure",
+   "count": 321,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fire_lookout",
+   "count": 311,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building originally built for fire spotting.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "water_tank",
+   "count": 311,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "palapa",
+   "count": 310,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hostel",
+   "count": 309,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that has been constructed as a hostel.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "childcare",
+   "count": 307,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "social_care",
+   "count": 305,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trailer",
+   "count": 304,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residence",
+   "count": 303,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hay_barn",
+   "count": 298,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semi-permanent",
+   "count": 296,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "disused",
+   "count": 295,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:building + tag:disused=yes instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "airport",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "name"
+  },
+  {
+   "value": "roof;yes",
+   "count": 291,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "corridor",
+   "count": 290,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tree_house",
+   "count": 289,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed around, next to or among the trunk or branches of one or more mature trees while above ground level.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "watchtower",
+   "count": 287,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cafe",
+   "count": 283,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "cafe",
+   "match": "name"
+  },
+  {
+   "value": "columbarium",
+   "count": 281,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lodge",
+   "count": 281,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "aviary",
+   "count": 276,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mechanical_lifts",
+   "count": 276,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garden_house",
+   "count": 274,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hall_of_residence",
+   "count": 273,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "College or university dormitory for shared living of its students.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "air_shaft",
+   "count": 267,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "staircase",
+   "count": 267,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "townhome",
+   "count": 262,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pillar",
+   "count": 260,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "works",
+   "count": 260,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "parish_hall",
+   "count": 259,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mausoleum",
+   "count": 258,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "amenity",
+   "count": 255,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "airport_terminal",
+   "count": 253,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stall",
+   "count": 253,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commercial;yes",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "place_of_worship",
+   "count": 248,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "name"
+  },
+  {
+   "value": "house;yes",
+   "count": 245,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sheepfold",
+   "count": 240,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built for housing sheep.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "manor",
+   "count": 237,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building that was originally built as a manor, mansion or as the home of gentry/landowners.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "nursing_home",
+   "count": 233,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "detached_house",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tiny_house",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;roof",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stables",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stands",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lieudeculte",
+   "count": 226,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "razed",
+   "count": 225,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;detached",
+   "count": 225,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;apartments",
+   "count": 224,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;commercial",
+   "count": 222,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "educational",
+   "count": 220,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fuel",
+   "count": 219,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "vacant",
+   "count": 219,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gym",
+   "count": 216,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "non-permanent",
+   "count": 216,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "static_tent",
+   "count": 214,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A covered tent permanently left on a single site.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tipi",
+   "count": 212,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "rhu",
+   "count": 211,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bath",
+   "count": 210,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which was constructed as a bath.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bathroom;toilets",
+   "count": 209,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "swimming_pool",
+   "count": 208,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building which hosts swimming pool.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "unclassified",
+   "count": 206,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged. If it is not possible to determine a more specific value, use tag:building=yes instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "boat",
+   "count": 204,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "building_concrete",
+   "count": 201,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "rectory",
+   "count": 201,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bandstand",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "business",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "minor",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "goat_shed",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building for housing goats.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "industrial;yes",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "steps",
+   "count": 191,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "subdistrict_office",
+   "count": 187,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "condominium",
+   "count": 186,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gabled",
+   "count": 186,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stairs",
+   "count": 185,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "embassy",
+   "count": 184,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "embassy",
+   "match": "name"
+  },
+  {
+   "value": "building",
+   "count": 183,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "name"
+  },
+  {
+   "value": "houses",
+   "count": 182,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "musalla",
+   "count": 175,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fort",
+   "count": 170,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed as a fort.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mansion",
+   "count": 169,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cultural",
+   "count": 167,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "courthouse",
+   "count": 166,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard_tower",
+   "count": 166,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shack",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "henhouse",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "flat",
+   "count": 161,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trabucco",
+   "count": 161,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "parish",
+   "count": 159,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garage;house",
+   "count": 156,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cot",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "market",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bleachers",
+   "count": 154,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "club_house",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sanitary",
+   "count": 151,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building for toilets and showers.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential;commercial",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tata",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "club",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "font",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "The construction, built as a baptismal font.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "serre",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "occupied",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ground_station",
+   "count": 137,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building containing receiving devices to record information from satellites.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;garage",
+   "count": 136,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sport_hall",
+   "count": 135,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lavoir",
+   "count": 133,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sanatorium",
+   "count": 133,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "derelict",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "niches",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "services",
+   "count": 130,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "booth",
+   "count": 126,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mortuary",
+   "count": 122,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building originally built as mortuary.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "air-supported",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "viaduct",
+   "count": 120,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "transformer_kiosk",
+   "count": 114,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "valley",
+   "count": 114,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ventilation_shaft",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dome",
+   "count": 112,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential;yes",
+   "count": 112,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "double_house",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "convenience",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "convenience",
+   "match": "name"
+  },
+  {
+   "value": "demand",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "strip_mall",
+   "count": 106,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartments;retail",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;detached",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "accommodation",
+   "count": 103,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "central_office",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A telephone exchange.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "old_telephone_booth",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "toilets;shower",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sheds",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "roundhouse",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A characteristic semi-circular or circular building constructed for the maintenance of locomotives.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "changing_rooms",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building designated for changing clothes.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage_rental",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "terminal",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "terminal",
+   "match": "name"
+  },
+  {
+   "value": "medical",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "incomplete",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "smithy",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Used for a building purpose-built to serve as a smithy or forge.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tribune",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;church",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "petrol_station",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "private",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "weir",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartments;yes",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "basement",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "school;yes",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "attached",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "outline",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "triumphal_arch",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A free-standing monumental structure in the shape of an archway with one or more arched passageways.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wholesale",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "control_tower",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "health_post",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "observatory",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "officetel",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "summerhouse",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "religious building",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "arbor",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "exhibition_hall",
+   "count": 84,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cafo",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cover",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "laboratory",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "romney",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "car_wash",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "doctors",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "doctor",
+   "match": "alias"
+  },
+  {
+   "value": "arch",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "allotment",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "rural",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;apartments",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "transformer_house",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bicycle_shed",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mill",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ambulance_station",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "coachhouse",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "street_cabinet",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "foundaction",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bus_shelter",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "retail;yes",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "riverboat",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tourism",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;public",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fence",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "name"
+  },
+  {
+   "value": "reception",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "detached;yes",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "parish_church",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "portable",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sanctuary",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;retail",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "research",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage_tanko",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "support",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;government",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "baishin",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "checkpoint",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farm_auxilliary",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "public_transport",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semidetached_bungalow",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "animal_boarding",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sheltered_housing",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stage",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "waste_disposal",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "general_service;private",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lych_gate",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pyramid",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential;retail",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "police_station",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "police",
+   "match": "alias"
+  },
+  {
+   "value": "polytunnel",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gauge_house",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small building housing a water level monitoring station.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "carriage_shed",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "miniature",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small-scale replica or model of a building, typically found in miniature parks.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;school",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "city_gate",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cloister",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "monument",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "name"
+  },
+  {
+   "value": "yesq",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "agricutural",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "church_hall",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commercial;house",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "maison_mitoyennemaison_jumelée",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "porta_potties",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "سكني تجاري",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "back_to_back",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "barchessa",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "containers",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "costruction",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "grave_yard",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "mews",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tunnel",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "tunnel",
+   "match": "name"
+  },
+  {
+   "value": "cooling_tower",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "country_store",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "heritage",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "self_storage",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "н",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "building_sheet_metal",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "h",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "huts",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pier",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shelter_entrance",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "civil",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "clock_tower",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Very high tower, visible from its surroundings, usually in central parts of town and squares, housing a turret clock with one or more clock faces. It is a freestanding structure, but can also be adjoined or located on top of another buildin",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lock",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "picnic_shelter",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "company",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "elevator_housing",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "folly",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building constructed primarily as a decoration.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "health",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "link-detached",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "passage",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trade_pavilion",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "office_building",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "beehive",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dock",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "drying_shed",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "under_construction",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "platform",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "show_house",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A house on display to advertise homebuilding options in a new residential development.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trash_shed",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "planned",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "railway_station",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yesbuilding=house",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartments;commercial",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "car_port",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dom",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "gas_station",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kennel",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "detached;house",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "heat_station",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "holiday_home",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ramp",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;construction;apartments",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pedestal",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sports",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bicycle_parking",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "building_wood",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sile",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "skywalk",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bakery",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bakery",
+   "match": "name"
+  },
+  {
+   "value": "housing colony",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "park_home",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "security",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "taller C",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ventilation_kiosk",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;hospital",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;industrial",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "auditorium",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "residential;garage",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shopping",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "undefined",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged. If it is not possible to determine a more specific value, use tag:building=yes instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dwelling",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "forestry",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "jail",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "official",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "storage_locker",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sub_station",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "unknown",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged. If it is not possible to determine a more specific value, use tag:building=yes instead.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "basin",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "doghouse",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "parking_garage",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "parking-garage",
+   "match": "name"
+  },
+  {
+   "value": "saloon",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kraal",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "recreational",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "amphitheatre",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bar",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bar",
+   "match": "name"
+  },
+  {
+   "value": "church;yes",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "playhouse",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartments;residential",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "colony",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "constructions",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "alias"
+  },
+  {
+   "value": "crematorium",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kennels",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "religious building(pagoda)",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "rescue_station",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "walkway",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "grass",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "offices",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ossuary",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pergola",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "portal",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pump_house",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "reservoir",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "beach_cabin",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bus_garage",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "caboose",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "events_venue",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "garden_hut",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "resort",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shieling_hut",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "telephone_exchange",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "toll_booth",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tower_block",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tridetached_house",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yesmoataz_alali",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "multipurpose",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stairwell",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "student_housing",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "И",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "animal_house",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "city_wall",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "damage",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "floating_home",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "inn",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "memorial",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "retail;residential",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "semidetached_house;yes",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "static_caravan;residential",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "student_union",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "xitai",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "canteen",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "classroom",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "coo",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "nursery",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "power_plant",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "prasat",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "rondavel",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "studio",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "underground",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;religious",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lock_wall",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "permanent",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ruined",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shepherd_shelter",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A building for shepherds in cattle ranges.",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "university;yes",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "*",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "aerohangar",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "alpine_hut",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "arcade",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "beach_huts",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cage",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "chickenhouse",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "city_hall",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commerce",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "food_truck",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "glamping_pod",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;roof",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "passageway",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "retail_outlet",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "water_storage",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "apartment",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "carriage_house",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "government;yes",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hosue",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ret",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "retirement_home",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "tumulus",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "appartments",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cabanon",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "care_home",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "diaolou",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farmyard",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "house;static_caravan",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "pill_box",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "room",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "sedimentation_tank",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "terrace_house",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "train",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "castle_wall",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "conference_centre",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farm_house",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fortress",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kayu",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ranch",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "skybridge",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stream",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "Stupa",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "subdivided house",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;terrace",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "agriculture",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "arts_centre",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bin_store",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "church_building",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "fermenter",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "funeral_home",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "institutional",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "out",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "scout_hut",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "turf_house",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "vault",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "wilderness_hut",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "batiment",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "campanile",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cemetery",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "cemetery",
+   "match": "name"
+  },
+  {
+   "value": "community_center",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "general_service;public",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ger_concrete_plot",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "health_centre",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "key",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "log_cabin",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "primary",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "radome",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "railway_car",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "stilt house",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "training",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "Yes",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;office",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "addition",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "bird_hide",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "cave",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "commercial;shed",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "G",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "hide",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "indoor_swimming_pool",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "industrial;commercial",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "isolated_dwelling",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "modular",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "power_station",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "railway_carriage",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "shed_house",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "trolley_bay",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "309",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "administration",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "arena",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "dentist",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "dentist",
+   "match": "name"
+  },
+  {
+   "value": "estate",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "farm_auxilary",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "I",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "ice_house",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "kabane",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "logistics",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "lychgate",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "permanent dwelling unit",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;cabin",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  },
+  {
+   "value": "yes;university",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "group"
+  }
+ ]
+}

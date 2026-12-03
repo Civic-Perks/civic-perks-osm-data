@@ -1,0 +1,479 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "religion",
+ "total": 1369,
+ "returned": 52,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "place-of-worship",
+ "values": [
+  {
+   "value": "christian",
+   "count": 1408255,
+   "fraction": 0.6784,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. church) as Christian",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "muslim",
+   "count": 345109,
+   "fraction": 0.1662,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. a mosque) as Islamic",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "buddhist",
+   "count": 140136,
+   "fraction": 0.0675,
+   "inWiki": true,
+   "description": "Describes that a feature is related to buddhism",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "hindu",
+   "count": 61518,
+   "fraction": 0.0296,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. temple) as Hindu",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "shinto",
+   "count": 54163,
+   "fraction": 0.0261,
+   "inWiki": true,
+   "description": "Describes that a feature is related to Shinto.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "none",
+   "count": 22209,
+   "fraction": 0.0107,
+   "inWiki": true,
+   "description": "A place with no religious ethos.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "jewish",
+   "count": 15513,
+   "fraction": 0.0075,
+   "inWiki": true,
+   "description": "Classify a feature (e.g. synagogue) as Jewish.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "taoist",
+   "count": 9747,
+   "fraction": 0.0047,
+   "inWiki": true,
+   "description": "Classify a feature (e.g. temple) as taoist.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "chinese_folk",
+   "count": 2225,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "sikh",
+   "count": 2199,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. temple) as Sikhism.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "multifaith",
+   "count": 1806,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place dedicated to religion but not to any specific one.",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 1630,
+   "fraction": 0.0008,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "confucian",
+   "count": 1216,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Describes that a feature is related to confucian",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "vietnamese_folk",
+   "count": 1186,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "spiritualist",
+   "count": 788,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "jain",
+   "count": 778,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. temple) as Jain",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "unitarian_universalist",
+   "count": 678,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "tenrikyo",
+   "count": 538,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "place_of_worship",
+   "count": 388,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "name"
+  },
+  {
+   "value": "voodoo",
+   "count": 328,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "pagan",
+   "count": 326,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. temple) as pagan",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "bahai",
+   "count": 259,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "caodaism",
+   "count": 252,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "benzhu",
+   "count": 248,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "animist",
+   "count": 232,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "all",
+   "count": 226,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "islamic",
+   "count": 190,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "ancestor",
+   "count": 146,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "scientologist",
+   "count": 107,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "konkokyo",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "zoroastrian",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Classify a religious feature (e.g. temple) as Zoroastrian",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "matriz_africana",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "christian;muslim",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "roman_catholic",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "shamanic",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "For defining object as of Shamanism",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "catholic",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "umbanda",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "catolica",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "yazidi",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "yiguandao",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "antoinist",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "folk",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "candomblé",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "evangelica",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "islam",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "católica",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "other",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "*",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "non-denominational",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "druze",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  },
+  {
+   "value": "yarsan",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "group"
+  }
+ ]
+}

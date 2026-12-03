@@ -1,0 +1,191 @@
+{
+ "schema": "civic-perks.osm-icons/1",
+ "generated": "2026-12-03T21:58:27.467Z",
+ "source": "OpenStreetMap tag census (Taginfo) and Mapbox Maki",
+ "license": "ODbL-1.0 for the tag data, CC0-1.0 for the icons",
+ "attribution": "© OpenStreetMap contributors · Maki icons, Mapbox, CC0 1.0",
+ "minimumCount": 25,
+ "counts": {
+  "kinds": 25,
+  "values": 5365,
+  "named": 389,
+  "vocabulary": 215
+ },
+ "kinds": [
+  {
+   "key": "amenity",
+   "total": 9512,
+   "values": 619,
+   "named": 66,
+   "file": "groups/amenity.json"
+  },
+  {
+   "key": "shop",
+   "total": 11279,
+   "values": 477,
+   "named": 40,
+   "file": "groups/shop.json"
+  },
+  {
+   "key": "tourism",
+   "total": 1387,
+   "values": 61,
+   "named": 10,
+   "file": "groups/tourism.json"
+  },
+  {
+   "key": "leisure",
+   "total": 1803,
+   "values": 145,
+   "named": 19,
+   "file": "groups/leisure.json"
+  },
+  {
+   "key": "office",
+   "total": 5380,
+   "values": 183,
+   "named": 10,
+   "file": "groups/office.json"
+  },
+  {
+   "key": "healthcare",
+   "total": 1564,
+   "values": 65,
+   "named": 7,
+   "file": "groups/healthcare.json"
+  },
+  {
+   "key": "craft",
+   "total": 3259,
+   "values": 155,
+   "named": 9,
+   "file": "groups/craft.json"
+  },
+  {
+   "key": "historic",
+   "total": 4163,
+   "values": 290,
+   "named": 36,
+   "file": "groups/historic.json"
+  },
+  {
+   "key": "man_made",
+   "total": 3753,
+   "values": 525,
+   "named": 24,
+   "file": "groups/man_made.json"
+  },
+  {
+   "key": "barrier",
+   "total": 2580,
+   "values": 231,
+   "named": 13,
+   "file": "groups/barrier.json"
+  },
+  {
+   "key": "highway",
+   "total": 699,
+   "values": 107,
+   "named": 2,
+   "file": "groups/highway.json"
+  },
+  {
+   "key": "railway",
+   "total": 629,
+   "values": 134,
+   "named": 6,
+   "file": "groups/railway.json"
+  },
+  {
+   "key": "aeroway",
+   "total": 254,
+   "values": 56,
+   "named": 7,
+   "file": "groups/aeroway.json"
+  },
+  {
+   "key": "public_transport",
+   "total": 208,
+   "values": 46,
+   "named": 5,
+   "file": "groups/public_transport.json"
+  },
+  {
+   "key": "natural",
+   "total": 1228,
+   "values": 195,
+   "named": 10,
+   "file": "groups/natural.json"
+  },
+  {
+   "key": "landuse",
+   "total": 2175,
+   "values": 214,
+   "named": 22,
+   "file": "groups/landuse.json"
+  },
+  {
+   "key": "place",
+   "total": 766,
+   "values": 57,
+   "named": 6,
+   "file": "groups/place.json"
+  },
+  {
+   "key": "building",
+   "total": 9542,
+   "values": 720,
+   "named": 55,
+   "file": "groups/building.json"
+  },
+  {
+   "key": "emergency",
+   "total": 558,
+   "values": 86,
+   "named": 6,
+   "file": "groups/emergency.json"
+  },
+  {
+   "key": "power",
+   "total": 752,
+   "values": 97,
+   "named": 2,
+   "file": "groups/power.json"
+  },
+  {
+   "key": "waterway",
+   "total": 598,
+   "values": 105,
+   "named": 5,
+   "file": "groups/waterway.json"
+  },
+  {
+   "key": "military",
+   "total": 378,
+   "values": 50,
+   "named": 6,
+   "file": "groups/military.json"
+  },
+  {
+   "key": "sport",
+   "total": 24922,
+   "values": 615,
+   "named": 14,
+   "file": "groups/sport.json"
+  },
+  {
+   "key": "religion",
+   "total": 1369,
+   "values": 52,
+   "named": 1,
+   "file": "groups/religion.json"
+  },
+  {
+   "key": "club",
+   "total": 1233,
+   "values": 80,
+   "named": 8,
+   "file": "groups/club.json"
+  }
+ ]
+}

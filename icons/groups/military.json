@@ -1,0 +1,461 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "military",
+ "total": 378,
+ "returned": 50,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "danger",
+ "values": [
+  {
+   "value": "bunker",
+   "count": 110901,
+   "fraction": 0.5141,
+   "inWiki": true,
+   "description": "A military installation capable of withstanding an attack, which is currently used as a bunker.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "trench",
+   "count": 35177,
+   "fraction": 0.1631,
+   "inWiki": true,
+   "description": "A military trench is an excavation in the ground that is generally deeper than it is wide, dug into the ground as a barrier for military purposes (e.g. trench warfare).",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "barracks",
+   "count": 16487,
+   "fraction": 0.0764,
+   "inWiki": true,
+   "description": "Buildings where military personnel live and sleep.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "office",
+   "count": 9269,
+   "fraction": 0.043,
+   "inWiki": true,
+   "description": "Military offices, e.g. general staff office, military recruitment office etc",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "checkpoint",
+   "count": 8319,
+   "fraction": 0.0386,
+   "inWiki": true,
+   "description": "Place where civilian visitors and vehicles will be checked by a military authority.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "range",
+   "count": 5532,
+   "fraction": 0.0256,
+   "inWiki": true,
+   "description": "An area of land where military personnel practise with their weapons (firing, bombing, artillery, etc.).",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "base",
+   "count": 5125,
+   "fraction": 0.0238,
+   "inWiki": true,
+   "description": "A facility where military personnel and equipment are based.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 3384,
+   "fraction": 0.0157,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "training_area",
+   "count": 3287,
+   "fraction": 0.0152,
+   "inWiki": true,
+   "description": "A military training area/proving ground",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "danger_area",
+   "count": 2934,
+   "fraction": 0.0136,
+   "inWiki": true,
+   "description": "A danger area is a restricted area posing a threat to life or property.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "nuclear_explosion_site",
+   "count": 2806,
+   "fraction": 0.013,
+   "inWiki": true,
+   "description": "Nuclear weapons test site",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "airfield",
+   "count": 2401,
+   "fraction": 0.0111,
+   "inWiki": true,
+   "description": "A place where military planes take off and land.",
+   "icon": "airfield",
+   "match": "name"
+  },
+  {
+   "value": "obstacle_course",
+   "count": 1102,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "A military obstacle course: a series of challenging physical obstructions an individual or team must navigate usually while being timed.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "embrasure",
+   "count": 1034,
+   "fraction": 0.0048,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "radar",
+   "count": 873,
+   "fraction": 0.004,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "police",
+   "count": 678,
+   "fraction": 0.0031,
+   "inWiki": false,
+   "description": "",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "road",
+   "count": 597,
+   "fraction": 0.0028,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "shelter",
+   "count": 524,
+   "fraction": 0.0024,
+   "inWiki": false,
+   "description": "",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "cannon",
+   "count": 516,
+   "fraction": 0.0024,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "naval_base",
+   "count": 505,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:military=base and tag:military_service=navy instead.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "ammunition",
+   "count": 453,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "Military ammunition storage area.",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "abandoned",
+   "count": 254,
+   "fraction": 0.0012,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "launchpad",
+   "count": 242,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "Launchpad used for military purposes",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "cordon",
+   "count": 220,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "depot",
+   "count": 213,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A military storage facility, often for fuel or equipment",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "parade_ground",
+   "count": 186,
+   "fraction": 0.0009,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "casemate",
+   "count": 164,
+   "fraction": 0.0008,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "gun position",
+   "count": 142,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "observation_post",
+   "count": 125,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "academy",
+   "count": 117,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A training establishment for military service members",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "turret",
+   "count": 114,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "bombcrater",
+   "count": 103,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "range_marker",
+   "count": 95,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "gun_emplacement",
+   "count": 92,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "hangar",
+   "count": 74,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "cupola",
+   "count": 67,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "bomb_crater",
+   "count": 60,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "UNMIS Yei Camp",
+   "count": 60,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "field_telephone",
+   "count": 59,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "school",
+   "count": 59,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A school for children run as part of a country's military",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "tank",
+   "count": 50,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "armory",
+   "count": 48,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "rampart",
+   "count": 41,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "service",
+   "count": 36,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "detachment",
+   "count": 34,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "shooting_range",
+   "count": 34,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 32,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "hospital",
+   "count": 26,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "obstacle",
+   "count": 25,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  },
+  {
+   "value": "tank_trap",
+   "count": 25,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "danger",
+   "match": "group"
+  }
+ ]
+}

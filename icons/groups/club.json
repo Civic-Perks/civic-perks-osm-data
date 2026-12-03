@@ -1,0 +1,731 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "club",
+ "total": 1233,
+ "returned": 80,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "marker",
+ "values": [
+  {
+   "value": "sport",
+   "count": 40302,
+   "fraction": 0.4956,
+   "inWiki": true,
+   "description": "A club for the purpose of playing or supporting one or more sports",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "yes",
+   "count": 12815,
+   "fraction": 0.1576,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scout",
+   "count": 6369,
+   "fraction": 0.0783,
+   "inWiki": true,
+   "description": "Meeting place of a local scout group.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "social",
+   "count": 3656,
+   "fraction": 0.045,
+   "inWiki": true,
+   "description": "A social club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "freemasonry",
+   "count": 1406,
+   "fraction": 0.0173,
+   "inWiki": true,
+   "description": "A Masonic Lodge",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "music",
+   "count": 1192,
+   "fraction": 0.0147,
+   "inWiki": true,
+   "description": "A music club",
+   "icon": "music",
+   "match": "name"
+  },
+  {
+   "value": "culture",
+   "count": 968,
+   "fraction": 0.0119,
+   "inWiki": true,
+   "description": "A club dedicated to culture.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sailing",
+   "count": 626,
+   "fraction": 0.0077,
+   "inWiki": true,
+   "description": "A sailing club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "veterans",
+   "count": 584,
+   "fraction": 0.0072,
+   "inWiki": true,
+   "description": "A veterans club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fishing",
+   "count": 547,
+   "fraction": 0.0067,
+   "inWiki": true,
+   "description": "A fishing club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "allotments",
+   "count": 546,
+   "fraction": 0.0067,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorcycle",
+   "count": 519,
+   "fraction": 0.0064,
+   "inWiki": true,
+   "description": "A motorcycle club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "automobile",
+   "count": 460,
+   "fraction": 0.0057,
+   "inWiki": true,
+   "description": "A club of car enthusiasts.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "computer",
+   "count": 451,
+   "fraction": 0.0055,
+   "inWiki": true,
+   "description": "A computer club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dog",
+   "count": 440,
+   "fraction": 0.0054,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "youth",
+   "count": 418,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "A club where young people can go to meet each other, possibly take part in various leisure activities.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "youth_movement",
+   "count": 378,
+   "fraction": 0.0046,
+   "inWiki": true,
+   "description": "The local group of an organised youth movement",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "gardening",
+   "count": 356,
+   "fraction": 0.0044,
+   "inWiki": true,
+   "description": "A gardening club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cadet",
+   "count": 351,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "A facility where youth Cadet groups meet.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "charity",
+   "count": 348,
+   "fraction": 0.0043,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "student",
+   "count": 331,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A club of students.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "board_games",
+   "count": 307,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A board games club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hunting",
+   "count": 300,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "A hunting club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "religion",
+   "count": 298,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "A religious club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "game",
+   "count": 287,
+   "fraction": 0.0035,
+   "inWiki": true,
+   "description": "A gaming club (computer, console, board and/or card games).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "history",
+   "count": 285,
+   "fraction": 0.0035,
+   "inWiki": true,
+   "description": "A history club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nature",
+   "count": 262,
+   "fraction": 0.0032,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "amateur_radio",
+   "count": 242,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "A club for radio amateurs.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "art",
+   "count": 223,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "A arts club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "surf_life_saving",
+   "count": 221,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "A surf life saving club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shooting",
+   "count": 220,
+   "fraction": 0.0027,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ethnic",
+   "count": 209,
+   "fraction": 0.0026,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tourism",
+   "count": 193,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A tourist club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chess",
+   "count": 174,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "A chess club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "aviation",
+   "count": 166,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A club dedicated to leisure flying.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "yachting",
+   "count": 146,
+   "fraction": 0.0018,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "model_railway",
+   "count": 140,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A club for railway modellers.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "theatre",
+   "count": 123,
+   "fraction": 0.0015,
+   "inWiki": false,
+   "description": "",
+   "icon": "theatre",
+   "match": "name"
+  },
+  {
+   "value": "sports",
+   "count": 118,
+   "fraction": 0.0015,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fraternity",
+   "count": 105,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A fraternity.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "doityourself",
+   "count": 90,
+   "fraction": 0.0011,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle",
+   "count": 89,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A bicycle club.",
+   "icon": "bicycle",
+   "match": "name"
+  },
+  {
+   "value": "tennis",
+   "count": 86,
+   "fraction": 0.0011,
+   "inWiki": false,
+   "description": "",
+   "icon": "tennis",
+   "match": "name"
+  },
+  {
+   "value": "carnival",
+   "count": 82,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "linux",
+   "count": 82,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A Linux User Group (LUG)",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "politics",
+   "count": 81,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scuba_diving",
+   "count": 77,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A scuba diving club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "card_games",
+   "count": 76,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A club for playing in card games",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "social_club",
+   "count": 67,
+   "fraction": 0.0008,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "equestrian",
+   "count": 61,
+   "fraction": 0.0008,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_breeding",
+   "count": 59,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "jazz",
+   "count": 58,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "aeronautical",
+   "count": 57,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cinema",
+   "count": 56,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "cinema",
+   "match": "name"
+  },
+  {
+   "value": "photography",
+   "count": 56,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "baduk",
+   "count": 54,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A baduk/go/weiqi club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "local_food",
+   "count": 53,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "environment_protection",
+   "count": 51,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "school",
+   "count": 50,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "yacht",
+   "count": 50,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fixme",
+   "count": 49,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "astronomy",
+   "count": 48,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fan",
+   "count": 48,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A fan club is a group that is dedicated to a well-known person, group, idea...",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nudism",
+   "count": 47,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A nudist club",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hiking",
+   "count": 45,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "girl_guides",
+   "count": 43,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rowing",
+   "count": 35,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cannabis",
+   "count": 32,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A club for collective cultivation of cannabis for personal use",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dance",
+   "count": 32,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "peña",
+   "count": 31,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "soccer",
+   "count": 31,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "soccer",
+   "match": "name"
+  },
+  {
+   "value": "elderly",
+   "count": 30,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "football",
+   "count": 29,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boat",
+   "count": 28,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cooking",
+   "count": 26,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dog_training",
+   "count": 26,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "flying",
+   "count": 26,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sorority",
+   "count": 26,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animals",
+   "count": 25,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "golf",
+   "count": 25,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A golf club",
+   "icon": "golf",
+   "match": "name"
+  }
+ ]
+}

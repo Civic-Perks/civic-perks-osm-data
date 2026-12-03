@@ -1,0 +1,4736 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "man_made",
+ "total": 3753,
+ "returned": 525,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "triangle-stroked",
+ "values": [
+  {
+   "value": "storage_tank",
+   "count": 902006,
+   "fraction": 0.087,
+   "inWiki": true,
+   "description": "A container that holds liquids or compressed gases.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pier",
+   "count": 759810,
+   "fraction": 0.0733,
+   "inWiki": true,
+   "description": "Raised walkway over water supported by pillars or floating and secured.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cutline",
+   "count": 627428,
+   "fraction": 0.0605,
+   "inWiki": true,
+   "description": "A straight line cut in a forest.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "surveillance",
+   "count": 600123,
+   "fraction": 0.0579,
+   "inWiki": true,
+   "description": "A surveillance camera or other type of surveillance equipment.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "manhole",
+   "count": 538362,
+   "fraction": 0.0519,
+   "inWiki": true,
+   "description": "Hole with a cover that allows access to an underground service location, just large enough for a human to climb through",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mast",
+   "count": 536936,
+   "fraction": 0.0518,
+   "inWiki": true,
+   "description": "A mast is a vertical structure built to hold, for example, antennas.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tower",
+   "count": 465401,
+   "fraction": 0.0449,
+   "inWiki": true,
+   "description": "A tower is a large free-standing structure which is higher than it is wide.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "utility_pole",
+   "count": 460133,
+   "fraction": 0.0444,
+   "inWiki": true,
+   "description": "A single pole supporting elevation of any of various and unspecified public utilities, such as power transmission, lighting or telephony.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "survey_point",
+   "count": 393492,
+   "fraction": 0.0379,
+   "inWiki": true,
+   "description": "A triangulation pillar, geodetic vertex, or other piece of fixed equipment used by topographers.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pipeline",
+   "count": 387522,
+   "fraction": 0.0374,
+   "inWiki": true,
+   "description": "A major pipeline carrying gas, water, oil, etc.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "silo",
+   "count": 375265,
+   "fraction": 0.0362,
+   "inWiki": true,
+   "description": "A storage container for bulk material, often grains such as corn or wheat.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_well",
+   "count": 373463,
+   "fraction": 0.036,
+   "inWiki": true,
+   "description": "A structural facility to access ground water, created by digging or drilling.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "embankment",
+   "count": 368827,
+   "fraction": 0.0356,
+   "inWiki": true,
+   "description": "An artificial steep slope. Lower side to right (arrows side).",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "petroleum_well",
+   "count": 344064,
+   "fraction": 0.0332,
+   "inWiki": true,
+   "description": "A hole bored in the earth, designed to bring petroleum oil or gas to the surface",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bridge",
+   "count": 343322,
+   "fraction": 0.0331,
+   "inWiki": true,
+   "description": "The outline of a bridge, grouping together all features for that bridge.",
+   "icon": "bridge",
+   "match": "name"
+  },
+  {
+   "value": "street_cabinet",
+   "count": 337999,
+   "fraction": 0.0326,
+   "inWiki": true,
+   "description": "A cabinet located in the street and hosting technical equipment to operate facilities such as electricity or street lights.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "works",
+   "count": 244511,
+   "fraction": 0.0236,
+   "inWiki": true,
+   "description": "A factory or industrial production plant.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "flagpole",
+   "count": 214491,
+   "fraction": 0.0207,
+   "inWiki": true,
+   "description": "A long pole built to hold a flag",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_tower",
+   "count": 170462,
+   "fraction": 0.0164,
+   "inWiki": true,
+   "description": "Structure with a water tank at an altitude to increase pressure in water network",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "chimney",
+   "count": 119146,
+   "fraction": 0.0115,
+   "inWiki": true,
+   "description": "A tall distinctive vertical conduit for venting hot gases or smoke, normally found near power stations or large factories.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wastewater_plant",
+   "count": 93779,
+   "fraction": 0.009,
+   "inWiki": true,
+   "description": "A wastewater plant is a facility used to treat wastewater.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "clearcut",
+   "count": 85532,
+   "fraction": 0.0082,
+   "inWiki": true,
+   "description": "A clear-cut area where most of the trees have been felled.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_tap",
+   "count": 82405,
+   "fraction": 0.0079,
+   "inWiki": true,
+   "description": "Publicly usable water tap",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bunker_silo",
+   "count": 76128,
+   "fraction": 0.0073,
+   "inWiki": true,
+   "description": "An open-sided structure without a roof that can be used with vehicles to fill and empty them",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "breakwater",
+   "count": 66307,
+   "fraction": 0.0064,
+   "inWiki": true,
+   "description": "A man-made structure designed to protect a shore or harbour from the sea and waves.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "monitoring_station",
+   "count": 65331,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "A station that monitors something. Use key:monitoring:*=* to specify what it monitors.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "reservoir_covered",
+   "count": 65105,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "A covered reservoir is a large man-made tank for holding fresh water",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cairn",
+   "count": 64673,
+   "fraction": 0.0062,
+   "inWiki": true,
+   "description": "A mound of stones, usually conical or pyramidal, raised as a landmark or to designate a point of importance in surveying.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "beehive",
+   "count": 60776,
+   "fraction": 0.0059,
+   "inWiki": true,
+   "description": "An enclosed structure which houses honey bees.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "antenna",
+   "count": 54339,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "An antenna to transmit and/or receive wireless signals.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "groyne",
+   "count": 52568,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "A rigid structure built from a shoreline or riverbank that interrupts water flow and limits the movement of sediment.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "planter",
+   "count": 52161,
+   "fraction": 0.005,
+   "inWiki": true,
+   "description": "A raised structure for planting flowers or other ornamental plants.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_works",
+   "count": 46928,
+   "fraction": 0.0045,
+   "inWiki": true,
+   "description": "A facility where water is treated to make it suitable for human consumption.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "charge_point",
+   "count": 46114,
+   "fraction": 0.0044,
+   "inWiki": true,
+   "description": "An individual device for charging electric vehicles at a charging station.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pumping_station",
+   "count": 39399,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "Pumping station: a facility including pumps and equipment for pumping fluids from one place to another",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cross",
+   "count": 39398,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "Cross, especially one with little historical value",
+   "icon": "cross",
+   "match": "name"
+  },
+  {
+   "value": "dyke",
+   "count": 38854,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "An embankment built to restrict the flow of water or other liquids",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gantry",
+   "count": 35427,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "An overhead structure across a major road usually for holding signs, often variable-message signs.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "kiln",
+   "count": 32187,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "A thermally insulated chamber used for processes such as burning, hardening, drying, or smelting.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "courtyard",
+   "count": 27216,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "An area that is usually enclosed by walls or buildings.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pond",
+   "count": 24548,
+   "fraction": 0.0024,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "goods_conveyor",
+   "count": 24218,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A conveyor system for transporting materials",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "adit",
+   "count": 23482,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "An artificial horizontal entrance to an underground facility, leading into an underground passage.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "crane",
+   "count": 23469,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A stationary, permanent crane.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gasometer",
+   "count": 19707,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A large container in which natural gas or town gas is stored near atmospheric pressure at ambient temperatures",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "advertising",
+   "count": 19444,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A generic advertising device.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mineshaft",
+   "count": 19077,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A vertical tunnel into a mine where minerals are extracted.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 16512,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "Use tag:anthropogenic=yes or key:man_made instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "lamp",
+   "count": 15885,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "Using this tag is discouraged; use key:light_source instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "avalanche_protection",
+   "count": 15650,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A feature to protect from avalanches or to keep them from going off.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "lighthouse",
+   "count": 15141,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "Tower that emits light to serve as a navigational aid at sea or on inland waterway",
+   "icon": "lighthouse",
+   "match": "name"
+  },
+  {
+   "value": "watermill",
+   "count": 14868,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A mill driven by water power, used for milling, grinding, rolling, or hammering.",
+   "icon": "watermill",
+   "match": "name"
+  },
+  {
+   "value": "ceremonial_gate",
+   "count": 14004,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "Traditional symbolic gates with cultural, ceremonial, or religious significance. Common in East Asia and other regions.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "windmill",
+   "count": 12651,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A traditional windmill, historically used to mill grain with wind power.",
+   "icon": "windmill",
+   "match": "name"
+  },
+  {
+   "value": "clarifier",
+   "count": 12308,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A clarifier of a wastewater treatment plant.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "snow_cannon",
+   "count": 12049,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A machine producing snow in winter.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "flare",
+   "count": 12006,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A tower constructed to burn off excess gas.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dolphin",
+   "count": 11546,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A marine structure for berthing and mooring of vessels.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "beacon",
+   "count": 11376,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A structure for signalling on land and sea",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "satellite_dish",
+   "count": 10854,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "a dish-shaped parabolic antenna designed to receive or transmit radio waves to or from a satellite",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tar_kiln",
+   "count": 10785,
+   "fraction": 0.001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tunnel",
+   "count": 9348,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Indicate the outline of a tunnel and group together all features for that tunnel",
+   "icon": "tunnel",
+   "match": "name"
+  },
+  {
+   "value": "quay",
+   "count": 8894,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A man-made structure alongside navigable water used for loading and unloading vessels.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cooling",
+   "count": 8453,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Industrial cooling facility.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stupa",
+   "count": 8038,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A Buddhist dome-shaped structure with a spire on top.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "marsh_terrace",
+   "count": 7673,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "geoglyph",
+   "count": 7551,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Large design or motif produced on the ground and typically formed by clastic rocks or similarly durable elements of the landscape.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "spoil_heap",
+   "count": 7487,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Spoil heap, piles of waste rock removed during mining.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "telephone_box",
+   "count": 7422,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A telephone box (also those which have another usage meanwhile) as themselves, no matter of their current function/usage or content.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "heap",
+   "count": 7164,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A large pile of material (vast majority of uses is for small piles of stone in Italy)",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "communications_tower",
+   "count": 7125,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A huge tower for transmitting radio applications",
+   "icon": "communications-tower",
+   "match": "name"
+  },
+  {
+   "value": "tailings_pond",
+   "count": 7023,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A body of liquid or slurry used to store byproducts of mining operations.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "snow_fence",
+   "count": 7003,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A fence-like structure built to redirect drifting snow.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bioswale",
+   "count": 6643,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A manufactured wetland to divert stormwater from roads.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oil_gas_separator",
+   "count": 6602,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Industrial equipment used to separate liquid and gaseous components (oil and gas) produced from a petroleum well.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "buoy",
+   "count": 6366,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "An device floating on the water anchored in place",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fuel_pump",
+   "count": 6226,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A fuel pump (petrol pump, gas pump).",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "carpet_hanger",
+   "count": 6128,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A construction to hang carpets for cleaning with the help of carpet beaters.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "waterway",
+   "count": 5942,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "column",
+   "count": 5675,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A column used to support a structure or for decoration.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "telescope",
+   "count": 5402,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Telescope: an instrument that aids in the observation of remote objects by collecting light or radio waves",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pole",
+   "count": 5176,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "windpump",
+   "count": 4846,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A device that pumps natural gas or water using the wind, typically mass produced.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ventilation_shaft",
+   "count": 4399,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Vertical space allowing air exchange",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "offshore_platform",
+   "count": 4140,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Offshore platform, oil platform or offshore drilling rig",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dovecote",
+   "count": 4078,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A man made place where doves are farmed or stored.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "summit_board",
+   "count": 4056,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A board indicating a hill or mountain's \"top (summit)\".",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "insect_hotel",
+   "count": 4051,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Man made structure intended to provide shelter for insects",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "beam",
+   "count": 3815,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "reinforced_slope",
+   "count": 3791,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A reinforced slope.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tank",
+   "count": 3774,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "excavation",
+   "count": 3565,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Man made hole in the ground.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "observatory",
+   "count": 3527,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A location used for observing terrestrial or celestial events.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mine",
+   "count": 3332,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cellar_entrance",
+   "count": 3320,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An entrance into an artificially created underground void, eg a cellar, vault, storage adit or cavern.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "obelisk",
+   "count": 3291,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Tall, narrow, four-sided, tapered monument which usually ends in a pyramid-like shape at the top.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "guy_wire",
+   "count": 2901,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A guy wire for supporting a mast.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "basin",
+   "count": 2887,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An area of land artificially graded to hold water.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stele",
+   "count": 2799,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A stele.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cooling_tower",
+   "count": 2635,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A cooling tower.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "frost_fan",
+   "count": 2585,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A device to stop frosts from damaging crops",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pumpjack",
+   "count": 2580,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "borehole",
+   "count": 2483,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A bore used for a purpose not covered by tag:man_made=petroleum_well or tag:man_made=water_well.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wildlife_crossing",
+   "count": 2468,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Structure that allow animals to cross human barriers safely.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pump",
+   "count": 2413,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A device in charge of moving or raising the level of liquids.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "threshing_floor",
+   "count": 2204,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An open air paved area created to thresh the grain harvest and then winnow it.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "spring_box",
+   "count": 2167,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A structure designed for protecting and catching groundwater from a natural spring.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "compressor",
+   "count": 2029,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Industrial equipment used to compress a gas by reducing its volume.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pumping_rig",
+   "count": 1915,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "chiller",
+   "count": 1876,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "industrial cooling construction with large diameter fans.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "video_wall",
+   "count": 1819,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A digital screen, typically constructed out of smaller LED panels.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "slurry_tank",
+   "count": 1805,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A cylindrical concrete structure holding liquid manure.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "foundation",
+   "count": 1773,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A foundation of a building, without building itself. Usually ruins, or from stopped construction.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mound",
+   "count": 1739,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "maypole",
+   "count": 1704,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Maypole",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "nesting_site",
+   "count": 1660,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A man made nesting aid that is mounted on a support device.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "milk_churn_stand",
+   "count": 1632,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A current or former collection point for milk churns.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "canopy",
+   "count": 1558,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "handpump",
+   "count": 1556,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "shaft",
+   "count": 1523,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gas_well",
+   "count": 1507,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=petroleum_well + tag:substance=gas instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "village_sign",
+   "count": 1493,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 1444,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sign displaying a message.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "telephone_office",
+   "count": 1400,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "guard_stone",
+   "count": 1393,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A guard stone: a stone built onto or into the corner of a building or wall to prevent carriages from damaging the structure, often found on either side of an entrance to a laneway, or alongside a wall to protect it.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oxidation_ditch",
+   "count": 1360,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An oxidation ditch of a wastewater treatment plant.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tomb",
+   "count": 1320,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A tomb, regardless of its historical value.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oil_well",
+   "count": 1279,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pit",
+   "count": 1262,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fish_flake",
+   "count": 1257,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "reservoir",
+   "count": 1231,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "expansion_joint",
+   "count": 1196,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mussel_raft",
+   "count": 1195,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "outfall",
+   "count": 1100,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A discharge point of a drain, sewer, or other stream into a watercourse or other body of water.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_tank",
+   "count": 1066,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=storage_tank + tag:content=water instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "drinking_fountain",
+   "count": 1064,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Provides a small jet of drinking water.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sheepfold",
+   "count": 1055,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An open enclosure for housing sheep.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_canal",
+   "count": 1050,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "logway",
+   "count": 1000,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "heat_exchange_station",
+   "count": 993,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "slurry_basin",
+   "count": 992,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A slurry basin.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "soccer_goal",
+   "count": 984,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "The goals on a soccer field.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "unprotected_well",
+   "count": 970,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "paint",
+   "count": 960,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "paint",
+   "match": "name"
+  },
+  {
+   "value": "compass_rose",
+   "count": 928,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A compass rose or wind rose.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "birdhouse",
+   "count": 899,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A small man-made shelter (usually a box or hollow log) for birds to nest in.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "protected_well",
+   "count": 893,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gully",
+   "count": 889,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "protected_spring",
+   "count": 865,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "MDF",
+   "count": 860,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_pump",
+   "count": 832,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "guy_wire_anchor",
+   "count": 829,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An anchor point for a man_made=guy_wire line",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "clear_cut",
+   "count": 782,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "collecting_chute",
+   "count": 753,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "forester's_lodge",
+   "count": 733,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storage",
+   "count": 722,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pillar",
+   "count": 718,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tap",
+   "count": 702,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "species_protection_tower",
+   "count": 686,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wildlife_opening",
+   "count": 677,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Man made clearing for wildlife.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "standpipe",
+   "count": 672,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wire",
+   "count": 641,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cistern",
+   "count": 635,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "shade",
+   "count": 628,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sewer_vent",
+   "count": 627,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sewer ventilation shaft",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "campanile",
+   "count": 608,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=tower + tag:tower:type=bell_tower. The subtype of the bell tower (campanile, klockstapel, etc.) should be tagged with key:bell_tower.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "culvert",
+   "count": 605,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A tag used to map the outline of culverts.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "billboard",
+   "count": 589,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "crane_rail",
+   "count": 584,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A rail of the crane.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "platform",
+   "count": 521,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A raised level surface on which people or things can stand.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_wello",
+   "count": 499,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tombstone",
+   "count": 480,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ski_jump",
+   "count": 472,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "The outline of the man-made, above-ground structure of a ski jumping hill, usually an in-run tower.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "peat_heap",
+   "count": 464,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "covered_reservoir",
+   "count": 438,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "air_vent",
+   "count": 437,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "graduation_tower",
+   "count": 436,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Graduation tower.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oil_tank",
+   "count": 432,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grave",
+   "count": 422,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place dug into the ground for the burial of a corpse, often marked with a gravestone.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "chinese_fishing_net",
+   "count": 421,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "flowerbed",
+   "count": 416,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An individual flowerbed (as opposed to mapping land used for flowerbeds).",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "man_made",
+   "count": 414,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ice_house",
+   "count": 380,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dug or built structure to hold ice.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tensoring_cable",
+   "count": 377,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cutting",
+   "count": 362,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "well",
+   "count": 355,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=water_well or tag:man_made=petroleum_well instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bore_hole",
+   "count": 336,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "corral",
+   "count": 332,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "container_terminal",
+   "count": 307,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "communications_dish",
+   "count": 306,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trace_control_strip",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dam",
+   "count": 279,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "dam",
+   "match": "name"
+  },
+  {
+   "value": "wastewater_tank",
+   "count": 279,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "coal_pile",
+   "count": 275,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stone",
+   "count": 265,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "arch",
+   "count": 264,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "communications_transponder",
+   "count": 257,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "variable_message_sign",
+   "count": 254,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "apiary",
+   "count": 253,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "catch_basin",
+   "count": 253,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "Yes",
+   "count": 248,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "footwear_decontamination",
+   "count": 242,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A facility to decontaminate footwear for hikers.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storm_drain",
+   "count": 240,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "building",
+   "count": 238,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "name"
+  },
+  {
+   "value": "bird_feeder",
+   "count": 234,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A bird feeder.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "torii",
+   "count": 231,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cattle_chute",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "conveyor",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fuel_storage_tank",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "street_lamp",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wayside_cross",
+   "count": 225,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "nozzle",
+   "count": 224,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "motorized_borehole",
+   "count": 220,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "portal",
+   "count": 220,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "environmental_hazard",
+   "count": 219,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "composting_plant",
+   "count": 214,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Composting plants",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "guy_anchor",
+   "count": 214,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "marker",
+   "count": 211,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "name"
+  },
+  {
+   "value": "shooting_butt",
+   "count": 207,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "piste:halfpipe",
+   "count": 203,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mounting_eye",
+   "count": 198,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "submarine_cable",
+   "count": 196,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "patio",
+   "count": 193,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "loudspeaker",
+   "count": 187,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A device designed to sound transmission through air for the benefit of the community.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "clothes_line",
+   "count": 186,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A device for drying your clothes.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 182,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "fire_break",
+   "count": 180,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "snow_net",
+   "count": 180,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A netting fence built across steep slopes to reduce risk and severity of (snow) avalanches",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trickling_filter",
+   "count": 179,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "prospect",
+   "count": 177,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fishing_peg",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "solar_panel",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "public_borehole",
+   "count": 175,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pipeline_marker",
+   "count": 173,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tell",
+   "count": 172,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Man made mount created by years of inhabitation. A common archaeological feature of the Near & Middle East.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water",
+   "count": 171,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "name"
+  },
+  {
+   "value": "wastewater_basin",
+   "count": 170,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "raccard",
+   "count": 164,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "partly_ruinous",
+   "count": 161,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dew_pond",
+   "count": 159,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "city_wall",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grouse_butt",
+   "count": 148,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "utility",
+   "count": 147,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "artwork",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "peat_edge",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "spillway",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bird_perch",
+   "count": 142,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A man made bird perch intended for birds of prey that is mounted on a support device.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mill",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "traffic_signals",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oven",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "kraal",
+   "count": 138,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "nest_box",
+   "count": 135,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "post",
+   "count": 135,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "post",
+   "match": "name"
+  },
+  {
+   "value": "wall",
+   "count": 134,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 132,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "foundations",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "inlet",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "latrines",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sprinkler",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "conveyor_belt",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_filter",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pagoda",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "buttress",
+   "count": 117,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fuel_column",
+   "count": 116,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Fuel column",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "scoreboard",
+   "count": 115,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "Sohlrampe",
+   "count": 115,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cave_entrance",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "crop_marking",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "levee",
+   "count": 111,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bell",
+   "count": 110,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A bell.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "drill_hole",
+   "count": 110,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "feedlot",
+   "count": 110,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "septic_tank",
+   "count": 110,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A septic tank.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "drain",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "rainwater",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "service_area_interface",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bore",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mounting_block",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An aid to mounting a horse, usually with steps",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "weir",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "flower_bed",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sport_feature",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bladder",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cabinet",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "chute_block",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Individual chute block in baffle chute (block of material such as concrete below dam or weir, put there to reduce power of water flow)",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dome",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ventilation",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gas_cavern",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "livestock_dip",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_pumping",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "container",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pedestal",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "altar",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "crossing_buffer",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "house",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "scree",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ladder",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "factory",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hole",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "urine_deflector",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Sloped structures found in corners or along walls to prevent people urinating.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "animal_trap",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A device used by hunters to remotely catch an animal.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "telephone_exchange",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bathouse",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "block",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "boundary_stone",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "boundary_marker",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pot",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gantry_crane",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "poly_tunnel",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "steps",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "aircraft",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A decommissioned aircraft which generally remains in one place.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ditch",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "light",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storage_tank;tower",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "marker_post",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pavement_light",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Grids of glass prisms in the pavement to light up basements or other underground structures.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pontoon",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sedimentation_tank",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "digester",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grain_bin",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mooring",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "petroleum",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "protect_well",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sewage",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sewage pond.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "support_pillar",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "falling_stones_protection",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "standing_stone",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stone_circle",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_wheel",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bouy",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "vent",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "air_shaft",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "island",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "anchor",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cut_line",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hatchery",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trapping_pit",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "winery",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "blower",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "derrick",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "filter_bed",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gas_station",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "riverbank",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "solar_dryer",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "telephone",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "telephone",
+   "match": "name"
+  },
+  {
+   "value": "grain_dryer",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "structure",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "revetment",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storage_dome",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pipe",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "totem_pole",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Type of monumental carving by indigenous peoples of the Pacific Northwest.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bell_cage",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "communal_tap",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "desander",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "lookout_tower",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cable",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "harbour",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wharf",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "architecture_line",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Accented by architect lines of views, architecture lines over some areas, where there is no other lines.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bee_mating_station",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bunker",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A underground structure with rooms.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "charging_point",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "coastal_protection",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "place of worship",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "place-of-worship",
+   "match": "name"
+  },
+  {
+   "value": "storage_pad",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fuel_tank",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "highway_boundary",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oil_water_separator",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wayside_shrine",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_kiosk",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "charcoal_pile",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hydraulic_fill_bottom",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hydraulic_fill_top",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "floating_storage",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "outlet",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gate",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "gate",
+   "match": "name"
+  },
+  {
+   "value": "warehouse",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A warehouse used to store or distribute goods. May be online grocer or dark store",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "meridian_marker",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Marker of latitude/longitude. May be a minor tourism attraction or local curiosity",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "monument",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "name"
+  },
+  {
+   "value": "place of work ship",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gangway",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gate_post",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "This tag is deprecated, use tag:anthropogenic=no instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "olive_oil_mill",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pylon",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trough",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "guy",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rope used for tighting a structure, like a mast.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "deck",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A flat structure made from concrete or other hard material.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "diving_board",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A diving board.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fodder_rack",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grain_elevator",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hide_bar",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "road_marking",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "aqueduct",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "birds_nest",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "calibration",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "carousel",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cave",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "place of warship",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storage_area",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "spire",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stack",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bird_scarer",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "catlle_chute",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "duck_decoy",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A duck decoy is a structure for catching ducks and other waterfowl.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grandstand",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grate",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "grotto",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hydrant",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "summit_cross",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=cross instead.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "drying_area",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hut",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pergola",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "wastewater",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "rail",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "rail",
+   "match": "name"
+  },
+  {
+   "value": "snow_water_plug",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bank",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "bsin",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "light_post",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "Nairobi water and sewerage company",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "radar",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tetraeder",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fountain",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hillside_sign",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "qanat",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sluice_gate",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cellar",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A cellar.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dike",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "logging",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "logging",
+   "match": "name"
+  },
+  {
+   "value": "ship",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "siren",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stockfish",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storage_tankÉmile",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "street_cabin",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tree",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "air vent",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "compost",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "diving_platform",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "oil_mill",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ruins",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sham ruins.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "small_fauna_habitat",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "storks_nest",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "chamber",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "kerb",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "particle_accelerator",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_sampling_station",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "artificial_nest",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "Bathing hut",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "boat",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cliff",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "coffee_patio",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "crater",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "drain_well",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "nestbox",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ramp",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "treehouse",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dryer",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "erosion_barrier",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "fermenter",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gatepost",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gin",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ice_breaker",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "retaining_wall",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "utility_line",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "bassin",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "decontamination",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "serving_area_interface",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "settling",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "tunnel_entrance",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "air_purifier",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "broadcast_station",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gazex",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "lighting",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "private_borehole",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trickle_filter",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gas_reductor",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "goal",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "machine",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "piling",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "cereal_bank",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "filter_beds",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "river",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "rock_ramp",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "school_sentry",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Small statues of children in school clothing to increase driver awareness",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "archimedes_screw",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An Archimedes screw historically used for transferring water from a low-lying body of water into irrigation ditches.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "archway",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ground_flag",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "mine_adit",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "slab",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "table",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "Water Stream",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "aerator",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "desalination_plant",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A plant for obtaining drinking water or process water from salt water (seawater) by reducing the salt content.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "game_feeder",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "hill",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_meter",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_pipe",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "barn",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "charcoal_platform",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "dock",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ford",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "ground_control_point",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "lamppost",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "memorial",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "outdoor_dslam",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "pumping rig",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "route_marker",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "standpie",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sundial",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "trellis",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "water_collector",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "address_nameboard",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "air_conditioning",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "border_post",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "distribution_station",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "gas_dehydrator",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Industrial equipment used to remove water from a natural gas well stream.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "in_flow",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "landmark",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "landmark",
+   "match": "name"
+  },
+  {
+   "value": "lift_net",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "monitoring",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "process_tank",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A tank for processing substances.",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "quai",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "sewage_treatment",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "stage",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  },
+  {
+   "value": "village_pump",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "triangle-stroked",
+   "match": "group"
+  }
+ ]
+}

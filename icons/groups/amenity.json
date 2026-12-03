@@ -1,0 +1,5582 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "amenity",
+ "total": 9512,
+ "returned": 619,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "marker",
+ "values": [
+  {
+   "value": "parking",
+   "count": 6987713,
+   "fraction": 0.1968,
+   "inWiki": true,
+   "description": "A place for parking cars.",
+   "icon": "parking",
+   "match": "name"
+  },
+  {
+   "value": "parking_space",
+   "count": 5194026,
+   "fraction": 0.1463,
+   "inWiki": true,
+   "description": "A single parking space on a parking lot.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bench",
+   "count": 3488292,
+   "fraction": 0.0982,
+   "inWiki": true,
+   "description": "A place for people to sit, allowing room for one or more people.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "restaurant",
+   "count": 1637163,
+   "fraction": 0.0461,
+   "inWiki": true,
+   "description": "A restaurant sells full sit-down meals with servers, and may sell alcohol.",
+   "icon": "restaurant",
+   "match": "name"
+  },
+  {
+   "value": "place_of_worship",
+   "count": 1636993,
+   "fraction": 0.0461,
+   "inWiki": true,
+   "description": "A place where religious services are conducted.",
+   "icon": "place-of-worship",
+   "match": "name"
+  },
+  {
+   "value": "school",
+   "count": 1456099,
+   "fraction": 0.041,
+   "inWiki": true,
+   "description": "A primary or secondary school (pupils typically aged 6 to 18).",
+   "icon": "school",
+   "match": "name"
+  },
+  {
+   "value": "waste_basket",
+   "count": 1285445,
+   "fraction": 0.0362,
+   "inWiki": true,
+   "description": "A single small container for depositing garbage that is easily accessible for pedestrians.",
+   "icon": "waste-basket",
+   "match": "name"
+  },
+  {
+   "value": "bicycle_parking",
+   "count": 964985,
+   "fraction": 0.0272,
+   "inWiki": true,
+   "description": "A parking space designed for bicycles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shelter",
+   "count": 703159,
+   "fraction": 0.0198,
+   "inWiki": true,
+   "description": "A small structure for protection against bad weather conditions",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "fast_food",
+   "count": 674112,
+   "fraction": 0.019,
+   "inWiki": true,
+   "description": "A place which offers self-service and take-away food.",
+   "icon": "fast-food",
+   "match": "name"
+  },
+  {
+   "value": "cafe",
+   "count": 659838,
+   "fraction": 0.0186,
+   "inWiki": true,
+   "description": "A generally informal place with sit-down facilities selling beverages and light meals and/or snacks.",
+   "icon": "cafe",
+   "match": "name"
+  },
+  {
+   "value": "recycling",
+   "count": 597110,
+   "fraction": 0.0168,
+   "inWiki": true,
+   "description": "A container or centre that accepts waste material for reuse or recycling.",
+   "icon": "recycling",
+   "match": "name"
+  },
+  {
+   "value": "fuel",
+   "count": 571818,
+   "fraction": 0.0161,
+   "inWiki": true,
+   "description": "A retail facility for refueling motor vehicles",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "toilets",
+   "count": 530505,
+   "fraction": 0.0149,
+   "inWiki": true,
+   "description": "Indicates publicly accessible toilets.",
+   "icon": "toilet",
+   "match": "alias"
+  },
+  {
+   "value": "pharmacy",
+   "count": 445440,
+   "fraction": 0.0125,
+   "inWiki": true,
+   "description": "A shop where a pharmacist sells medications.",
+   "icon": "pharmacy",
+   "match": "name"
+  },
+  {
+   "value": "post_box",
+   "count": 416243,
+   "fraction": 0.0117,
+   "inWiki": true,
+   "description": "A box to deposit outgoing postal items.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bank",
+   "count": 413946,
+   "fraction": 0.0117,
+   "inWiki": true,
+   "description": "A financial establishment where customers can, among other services, deposit money and take loans.",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "vending_machine",
+   "count": 377232,
+   "fraction": 0.0106,
+   "inWiki": true,
+   "description": "A vending machine sells food, drinks, tickets or other goods automatically.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "drinking_water",
+   "count": 372781,
+   "fraction": 0.0105,
+   "inWiki": true,
+   "description": "A drinking water source which provides potable water for consumption.",
+   "icon": "drinking-water",
+   "match": "name"
+  },
+  {
+   "value": "kindergarten",
+   "count": 342016,
+   "fraction": 0.0096,
+   "inWiki": true,
+   "description": "A place for looking after preschool children and (typically) giving early education.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_disposal",
+   "count": 326047,
+   "fraction": 0.0092,
+   "inWiki": true,
+   "description": "A place where waste bins are permanently located.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hunting_stand",
+   "count": 313762,
+   "fraction": 0.0088,
+   "inWiki": true,
+   "description": "An open or enclosed platform used by hunters to place themselves, usually at an elevated height above the terrain.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking_entrance",
+   "count": 289355,
+   "fraction": 0.0081,
+   "inWiki": true,
+   "description": "An entrance to an underground or multi storey parking facility.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bar",
+   "count": 247586,
+   "fraction": 0.007,
+   "inWiki": true,
+   "description": "An establishment in a modern style serving alcoholic drinks, mainly to customers standing around the bar.",
+   "icon": "bar",
+   "match": "name"
+  },
+  {
+   "value": "atm",
+   "count": 244947,
+   "fraction": 0.0069,
+   "inWiki": true,
+   "description": "A device that provides the clients of a financial institution with access to financial transactions.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "community_centre",
+   "count": 225298,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "A place mostly used for local events, festivities and group activities.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clinic",
+   "count": 223482,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "A clinic is a medical centre, with more staff than a doctor's office, that does not admit inpatients.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "post_office",
+   "count": 219232,
+   "fraction": 0.0062,
+   "inWiki": true,
+   "description": "A place where letters and parcels may be sent or collected.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hospital",
+   "count": 218125,
+   "fraction": 0.0061,
+   "inWiki": true,
+   "description": "A hospital providing in-patient medical treatment.",
+   "icon": "hospital",
+   "match": "name"
+  },
+  {
+   "value": "charging_station",
+   "count": 212592,
+   "fraction": 0.006,
+   "inWiki": true,
+   "description": "A location where battery electric vehicles can be charged.",
+   "icon": "charging-station",
+   "match": "name"
+  },
+  {
+   "value": "doctors",
+   "count": 211784,
+   "fraction": 0.006,
+   "inWiki": true,
+   "description": "A doctor's office, a place to get medical attention or a check up from a physician.",
+   "icon": "doctor",
+   "match": "alias"
+  },
+  {
+   "value": "fountain",
+   "count": 204806,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "A fountain that can have cultural, decorational or historical significance or which serves a recreational purpose.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pub",
+   "count": 201013,
+   "fraction": 0.0057,
+   "inWiki": true,
+   "description": "An establishment in a traditional style that serves alcoholic drinks and food, mainly to customers sitting at the tables.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "social_facility",
+   "count": 183462,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "A facility that provides social services.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "townhall",
+   "count": 179217,
+   "fraction": 0.005,
+   "inWiki": true,
+   "description": "A townhall is used as an community administrative center or place of meeting.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "police",
+   "count": 164075,
+   "fraction": 0.0046,
+   "inWiki": true,
+   "description": "A police station is a facility where police officers patrol from and that is a first point of contact for civilians.",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "dentist",
+   "count": 163716,
+   "fraction": 0.0046,
+   "inWiki": true,
+   "description": "A dentist practice / surgery.",
+   "icon": "dentist",
+   "match": "name"
+  },
+  {
+   "value": "grave_yard",
+   "count": 160527,
+   "fraction": 0.0045,
+   "inWiki": true,
+   "description": "A place where people (or sometimes animals) are buried, usually close to a place of worship.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fire_station",
+   "count": 149329,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "A station from which a fire brigade operates.",
+   "icon": "fire-station",
+   "match": "name"
+  },
+  {
+   "value": "car_wash",
+   "count": 127137,
+   "fraction": 0.0036,
+   "inWiki": true,
+   "description": "A facility used to clean the exterior of motor vehicles",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "library",
+   "count": 114067,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "A place to read and/or borrow books.",
+   "icon": "library",
+   "match": "name"
+  },
+  {
+   "value": "parcel_locker",
+   "count": 105882,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "Machine for picking up and sending parcels.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "marketplace",
+   "count": 101329,
+   "fraction": 0.0029,
+   "inWiki": true,
+   "description": "A marketplace where goods and services are traded daily or weekly.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle_rental",
+   "count": 94999,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "A place, often unattended, where you can pick up and drop off rented bikes.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "childcare",
+   "count": 77277,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A place where children are looked after which is not a kindergarten.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "telephone",
+   "count": 74266,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "A public telephone.",
+   "icon": "telephone",
+   "match": "name"
+  },
+  {
+   "value": "college",
+   "count": 72309,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A place for further education, a post-secondary education institution which is not a University",
+   "icon": "college",
+   "match": "name"
+  },
+  {
+   "value": "ice_cream",
+   "count": 68007,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A place that sells ice cream and/or frozen yoghurt over the counter.",
+   "icon": "ice-cream",
+   "match": "name"
+  },
+  {
+   "value": "bus_station",
+   "count": 67912,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A bus station would usually be a terminus where many routes stop / start, and where you can change between routes, etc.",
+   "icon": "bus",
+   "match": "alias"
+  },
+  {
+   "value": "veterinary",
+   "count": 66368,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A place that deals with the prevention, diagnosis and treatment of disease in animals.",
+   "icon": "veterinary",
+   "match": "name"
+  },
+  {
+   "value": "university",
+   "count": 58486,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "An educational institution designed for instruction, examination, or both, of students in many branches of advanced learning.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "theatre",
+   "count": 53873,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A place where live performances occur, such as plays, musicals and formal concerts.",
+   "icon": "theatre",
+   "match": "name"
+  },
+  {
+   "value": "taxi",
+   "count": 52594,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A place where taxis wait for passengers. Often near where many people congregate.",
+   "icon": "taxi",
+   "match": "name"
+  },
+  {
+   "value": "public_bookcase",
+   "count": 49249,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A street furniture containing books. Take one, leave one.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "letter_box",
+   "count": 49134,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "Private mailboxes where mailmen or other people deposit letters to specific addresses.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorcycle_parking",
+   "count": 48243,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A place which is designated for parking motorcycles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bbq",
+   "count": 48052,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A permanently built place for having a BBQ.",
+   "icon": "bbq",
+   "match": "name"
+  },
+  {
+   "value": "water_point",
+   "count": 42965,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A place where you can get large amounts of drinking water for refilling fresh water holding tanks.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "loading_dock",
+   "count": 42627,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A loading dock is an entrance to a building used for loading and unloading goods vehicles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "grit_bin",
+   "count": 42046,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A container that holds sand, salt and gravel to spread on roads for winter safety.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shower",
+   "count": 38287,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "Public showers, where people can bathe under water sprays",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ferry_terminal",
+   "count": 37665,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A place where people, cars etc. can board and leave a ferry.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "events_venue",
+   "count": 37553,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A place that provides facilities for events such as banquets, weddings etc.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clock",
+   "count": 36269,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A publicly visible clock",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "driving_school",
+   "count": 35964,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A school to learn to drive a motor vehicle.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "car_rental",
+   "count": 33322,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place from which cars can be rented.",
+   "icon": "car-rental",
+   "match": "name"
+  },
+  {
+   "value": "public_building",
+   "count": 33154,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:building=public or tag:building=civic or a feature tag like tag:office=government, tag:amenity=townhall instead.",
+   "icon": "building",
+   "match": "alias"
+  },
+  {
+   "value": "courthouse",
+   "count": 31857,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A building which is home to a court of law, which administers justice according to the rule of law.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cinema",
+   "count": 31702,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A movie theater, a place showing movies.",
+   "icon": "cinema",
+   "match": "name"
+  },
+  {
+   "value": "watering_place",
+   "count": 30917,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place where water is contained and animals such as horses can drink.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "arts_centre",
+   "count": 28860,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "An arts centre. A venue where a variety of arts are performed or conducted",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trolley_bay",
+   "count": 27965,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A trolley bay (aka cart corral) is the place where trolleys are \"parked\".",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nightclub",
+   "count": 24433,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A place to dance and drink at night. Also known as a disco.",
+   "icon": "nightclub",
+   "match": "name"
+  },
+  {
+   "value": "bicycle_repair_station",
+   "count": 24091,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A public tool for self-repair of bicycles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bureau_de_change",
+   "count": 21263,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "An office that exchanges foreign currency and travellers cheques.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lounger",
+   "count": 19139,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An object for people to lie down.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "studio",
+   "count": 18461,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A studio used for creating radio or television programmes and broadcasting them. It can also be used to mark a music recording studio.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "food_court",
+   "count": 17830,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A place with sit-down facilities shared by multiple self-service food vendors.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "monastery",
+   "count": 16378,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An active monastery or convent, occupied by a community of monks or nuns living under religious vows.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "internet_cafe",
+   "count": 15687,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A place whose principal role is providing internet services.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "prison",
+   "count": 15635,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A prison or jail where people are incarcerated before trial or after conviction",
+   "icon": "prison",
+   "match": "name"
+  },
+  {
+   "value": "social_centre",
+   "count": 15523,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A centre of fraternities, sororities, professional societies, union halls and other nonprofit organizations.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ticket_validator",
+   "count": 15508,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "An analog device which validates public transport tickets, or devices which are integrated in systems to gain access to an area or service like public transport or parking garages.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "music_school",
+   "count": 14115,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Music school, an educational institution specialized in the study, training, and research of music",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vehicle_inspection",
+   "count": 13912,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A place where legally-required vehicle inspection may be performed",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "payment_terminal",
+   "count": 13900,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Self-service payment kiosk/terminal.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "compressed_air",
+   "count": 13785,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A device to inflate tyres, mostly of motor vehicles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_breeding",
+   "count": 13595,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A facility where animals are bred, usually to sell them.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "prep_school",
+   "count": 13380,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Tutor or test prep centre.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public_bath",
+   "count": 13240,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A facility for communal bathing that is open to the public.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "weighbridge",
+   "count": 12720,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A large weight scale to weigh vehicles and goods.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "car_sharing",
+   "count": 12702,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Carsharing station, where you get your booked car, often separate areas on parking places.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lavoir",
+   "count": 12560,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A public place where people come to wash their clothes manually",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nursing_home",
+   "count": 12055,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A home for disabled/elderly persons who need permanent care.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sanitary_dump_station",
+   "count": 11662,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Place for depositing human waste from a toilet holding tank.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobile_money_agent",
+   "count": 11123,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A place where mobile money can be payed in and out.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "language_school",
+   "count": 10962,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An educational institution where one studies a foreign language.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "biergarten",
+   "count": 10338,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An open-air seating area where beer is served.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dojo",
+   "count": 9916,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A formal training place for any of the Japanese do arts.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vacuum_cleaner",
+   "count": 9609,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A device used to clean motor vehicles by vacuum.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "health_post",
+   "count": 9195,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A village or neighborhood health post, without a permanent physician.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "money_transfer",
+   "count": 8862,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place that offers money transfers, especially cash to cash.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_transfer_station",
+   "count": 8711,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A location that accepts, consolidates and transfers waste in bulk, usually from government or commercial collections.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_shelter",
+   "count": 8517,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shelter caring for stray, lost, or abandoned animals, or a recovery centre for wildlife.",
+   "icon": "animal-shelter",
+   "match": "name"
+  },
+  {
+   "value": "dressing_room",
+   "count": 7844,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place where people can change their clothes.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "casino",
+   "count": 7619,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A gambling venue with at least one table game.",
+   "icon": "casino",
+   "match": "name"
+  },
+  {
+   "value": "conference_centre",
+   "count": 7586,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A conference centre is a large building used to hold a convention",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "feeding_place",
+   "count": 7207,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place where animals are fed like a manger or an automated feeding station.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_dump_site",
+   "count": 7135,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place where trash was illegally dumped.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "research_institute",
+   "count": 6970,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A research institute is an establishment endowed for doing research.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boat_rental",
+   "count": 6897,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place where you can rent a boat.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boat_storage",
+   "count": 6585,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place to store boats out of the water.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "smoking_area",
+   "count": 6549,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "To identify a designated smoking area",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "post_depot",
+   "count": 6334,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A distribution centre or sorting office for letters and parcels.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_boarding",
+   "count": 6050,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A facility which cares for pets while the owners are away (e.g. on holiday).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "training",
+   "count": 6028,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Public place where you can get training.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "funeral_hall",
+   "count": 5814,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place for holding a funeral ceremony, other than a place of worship",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chair",
+   "count": 5687,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A chair which remains located in the same place.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "gambling",
+   "count": 5552,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A place for gambling, not being a bookmaker, lottery shop, casino, or adult gaming centre.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "love_hotel",
+   "count": 5308,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A love hotel is a type of short-stay hotel operated primarily for the purpose of allowing guests privacy for sexual activities.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "photo_booth",
+   "count": 5296,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A stand to create instant photos.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ranger_station",
+   "count": 5179,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An official park visitor facility with police, visitor information, permit services, etc.",
+   "icon": "ranger-station",
+   "match": "name"
+  },
+  {
+   "value": "game_feeding",
+   "count": 5136,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A game feeding place",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "driver_training",
+   "count": 4882,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place for driving training on a closed course.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dancing_school",
+   "count": 4507,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A dancing school or dance studio.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "reception_desk",
+   "count": 4487,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "First contact point of and information source for a POI for an outsider",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fixme",
+   "count": 3902,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Added by Every Door",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "table",
+   "count": 3731,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A public table.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crematorium",
+   "count": 3661,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A tag for crematorium, where bodies are burned.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "brothel",
+   "count": 3585,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An establishment specifically dedicated to prostitution.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "polling_station",
+   "count": 3222,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where one can cast a ballot.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "karaoke_box",
+   "count": 2966,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A venue specifically for people to enjoy singing along with karaoke, usually with private booths.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "kneipp_water_cure",
+   "count": 2765,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A foot bath is a shallow pool, often with handrail. Sometimes also arm and face bath.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "car_pooling",
+   "count": 2699,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Car pooling station or spot, where you meet to get in (or where you get dropped off) someone's car or to pick up (or drop off) someone.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hookah_lounge",
+   "count": 2686,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where guests can smoke hookah (aka waterpipe, nargile, shisha).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mortuary",
+   "count": 2605,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A morgue or funeral home, used for the storage of human corpses.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "payment_centre",
+   "count": 2600,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A non-bank place, where people can pay bills of public and private services and taxes.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stage",
+   "count": 2551,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A raised platform where performers perform.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_training",
+   "count": 2482,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A facility used for non-competitive animal training",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dive_centre",
+   "count": 2457,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "The base location where sports divers usually start scuba diving.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "student_accommodation",
+   "count": 2261,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A facility that provides residential accommodation specifically for students.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "coworking_space",
+   "count": 2244,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where people can go to work (typically requires a fee); not limited to a single employer.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "blood_bank",
+   "count": 2236,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A center where blood gathered as a result of blood donation is stored and preserved for later use in blood transfusion.",
+   "icon": "blood-bank",
+   "match": "name"
+  },
+  {
+   "value": "binoculars",
+   "count": 2223,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A pair of binoculars, fixed by a pole on a certain location for tourists to use",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "exhibition_centre",
+   "count": 2194,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An exhibition centre is a venue for showcasing products, hosting trade shows, conferences, and cultural events, promoting business and innovation.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "office",
+   "count": 2092,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "DO NOT USE! Please use instead key:office.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "luggage_locker",
+   "count": 2047,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A locker designed as storage for luggage.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dog_toilet",
+   "count": 1920,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A dog toilet is a facility designated for dogs to urinate and excrete.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "security_booth",
+   "count": 1881,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "The place where a guard is on duty.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "refugee_site",
+   "count": 1877,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A human settlement sheltering refugees and/or internally displaced persons.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "device_charging_station",
+   "count": 1796,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A designated place for charging a mobile device.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "traffic_park",
+   "count": 1695,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An area with scaled-down roads where children can learn the rules of the road.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stripclub",
+   "count": 1607,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place that offer striptease and lap dances.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "give_box",
+   "count": 1578,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small facility where people drop off and pick up various types of items in the sense of free sharing and reuse.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobility_hub",
+   "count": 1559,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A location for transitioning between public transport, bike sharing, car sharing, private bike parking and other modes of transport.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "house",
+   "count": 1498,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "kitchen",
+   "count": 1479,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A public kitchen to use by everyone or customers/guests.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobile_library",
+   "count": 1440,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A mobile library stop point.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clothes_dryer",
+   "count": 1438,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Permanently fixed facility to hang clothes for drying.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stables",
+   "count": 1414,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Riding stables, equestrian center",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "baking_oven",
+   "count": 1413,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A public place that can be used for baking bread.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "canteen",
+   "count": 1205,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A canteen which sells full sit-down meals.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "kick-scooter_parking",
+   "count": 1193,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place which is designated for parking kick-scooters.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "water",
+   "count": 1169,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged. Unclear meaning. There are different alternatives.",
+   "icon": "water",
+   "match": "name"
+  },
+  {
+   "value": "motorcycle_rental",
+   "count": 1157,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Marks a place from which motorcycles can be rented.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "power_supply",
+   "count": 1122,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A device that provides electrical power.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vehicle_ramp",
+   "count": 1110,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A ramp (or sometimes a pit) where vehicles can be inspected or repaired by their owners.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "library_dropoff",
+   "count": 1045,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A remote dropoff location for a library.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dormitory",
+   "count": 1038,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A type of communal accommodation.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "toy_library",
+   "count": 991,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to play with or lend games and toys.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "small_electric_vehicle_parking",
+   "count": 985,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Used to indicate a parking space for small electric vehicles such as e-scooters.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "planetarium",
+   "count": 955,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A theatre built for presenting educational and entertaining shows about astronomy and the night sky, or for training in celestial navigation",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shop",
+   "count": 919,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "name"
+  },
+  {
+   "value": "music_venue",
+   "count": 898,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An indoor place to hear live music which is not a theatre.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_basket;recycling",
+   "count": 873,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "food_sharing",
+   "count": 810,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A location - usually a publicly accessible shelf, box, cabinet, or fridge - where people drop off and pick up food to reduce food waste and/or food insecurity.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ski_rental",
+   "count": 792,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "social_club",
+   "count": 790,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A working mans' club, with a private members bar, and other facilities.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "archive",
+   "count": 785,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Archive.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Speed bump",
+   "count": 785,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "workshop",
+   "count": 784,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A room or building in which goods are manufactured or repaired.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "locker",
+   "count": 735,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A locker for small items.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "festival_grounds",
+   "count": 731,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place dedicated for festivals - like song and dance festivals",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "checkpoint",
+   "count": 722,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A checkpoint for access control.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "spa",
+   "count": 700,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=beauty + tag:beauty=spa or tag:amenity=public_bath + tag:bath:type=thermal instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "refugee_housing",
+   "count": 689,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:amenity=refugee_site or tag:amenity=social_facility + tag:social_facility=shelter + tag:social_facility:for=refugee instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shelf",
+   "count": 677,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Describes shelves of any kind.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "marae",
+   "count": 667,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A communal meeting area used in Polynesian societies",
+   "icon": "marae",
+   "match": "name"
+  },
+  {
+   "value": "place_of_mourning",
+   "count": 665,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A room or building where families and friends can come, before the funeral, and view the body of the person who has died.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nameplate",
+   "count": 650,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rescue_station",
+   "count": 632,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rescue station (no fire brigade) or the administrative building of a rescue service.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "camping",
+   "count": 621,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clubhouse",
+   "count": 608,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "The location that is almost exclusively used, and normally owned or operated, by a club.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "kick-scooter_rental",
+   "count": 607,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "place of a kick-scooter rental",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ski_school",
+   "count": 598,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A ski school is an establishment that teaches skiing, typically in a ski resort.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "building_yard",
+   "count": 593,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Place for devices, tools, utilities, dumps and deposit.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hydrant",
+   "count": 586,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Water sources similar to fire hydrants that are not meant for fire protection.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "place",
+   "count": 571,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sanatorium",
+   "count": 563,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "???",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "veterinary_pharmacy",
+   "count": 553,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop where veterinary medications are sold.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lounge",
+   "count": 524,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A comfortable lounge or waiting area, usually found in transport hubs (airports, train stations). Typically limited to members, or pay-per-use, or for certain ticket classes holders.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "healthcare",
+   "count": 514,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "yes",
+   "count": 512,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Generic amenity. Use a more specific tag when possible.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public_service",
+   "count": 510,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "construction",
+   "count": 482,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "customs",
+   "count": 480,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:office=government + tag:government=customs instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "washing_machine",
+   "count": 480,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A washing machine.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "outfitter",
+   "count": 473,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "commercial",
+   "count": 472,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "name"
+  },
+  {
+   "value": "swingerclub",
+   "count": 472,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "In a swingerclub adult people meet to have a party and group sex.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hou",
+   "count": 444,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "check_in",
+   "count": 442,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Place where passengers can check-in before their travel to receive the actual boarding pass (usually during air travel)",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bell",
+   "count": 440,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A bell.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "baby_hatch",
+   "count": 437,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where mothers can bring their newborn babies and leave them anonymously in a safe place to be found and cared for.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stadium_seating",
+   "count": 435,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle_wash",
+   "count": 430,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place designed for washing bicycles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "whirlpool",
+   "count": 429,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A large tub full of water used for hydrotherapy, relaxation or pleasure.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vacant",
+   "count": 414,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hitching_post",
+   "count": 403,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A post or rail for tethering a horse.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "street_lamp",
+   "count": 401,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fraternity",
+   "count": 396,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "foot_shower",
+   "count": 379,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A public foot shower device.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mist_spraying_cooler",
+   "count": 378,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where people can cool down by standing under nozzles spraying a fine mist of cool water.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "electricite",
+   "count": 371,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "piano",
+   "count": 361,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A piano that can be used by the public.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "retirement_home",
+   "count": 357,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A home for elderly persons.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "warehouse",
+   "count": 355,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A warehouse used to store or distribute goods. May be online grocer or dark store.",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "Comercio",
+   "count": 331,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "building",
+   "count": 322,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "name"
+  },
+  {
+   "value": "sacco",
+   "count": 315,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "surf_school",
+   "count": 300,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An establishment that teaches surfing.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "border_control",
+   "count": 297,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Regional tag",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "barefootpath",
+   "count": 295,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bts",
+   "count": 295,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cook_stove",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "security_control",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Security control checkpoint (e.g. in airports or on the roads)",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scout_hut",
+   "count": 287,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mounting_block",
+   "count": 281,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A raised platform, often with steps, to help mount and dismount a horse or vehicle.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "relay_box",
+   "count": 281,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Post box used by carriers for storing mail between deliveries.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waiting_room",
+   "count": 279,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residence",
+   "count": 277,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "convenience",
+   "count": 273,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "convenience",
+   "match": "name"
+  },
+  {
+   "value": "auditorium",
+   "count": 268,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "private_toilet",
+   "count": 260,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "court_yard",
+   "count": 256,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "first_aid",
+   "count": 256,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A first aid station.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "licensed_club",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "funeral_home",
+   "count": 249,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "printer",
+   "count": 246,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A single publicly accessible printer.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "coast_guard",
+   "count": 243,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A coast guard station, see also emergency=coast_guard",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waiting_area",
+   "count": 241,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "apartment",
+   "count": 239,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "greenhouse",
+   "count": 239,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "disused",
+   "count": 238,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "flight_school",
+   "count": 235,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A flight school",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scooter_parking",
+   "count": 234,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "concert_hall",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Hall designed for performances of live (usually classical) music.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "drop_box",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "storage",
+   "count": 229,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bear_box",
+   "count": 221,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Food storage locker resistant to wild animals.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boat_sharing",
+   "count": 216,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Indicates the location of a boat to share.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "carpet_washing",
+   "count": 216,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to wash carpets at",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dog_parking",
+   "count": 215,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to tie a dog to.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "laboratory",
+   "count": 211,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "church",
+   "count": 207,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rv_storage",
+   "count": 207,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Large lot used to park unoccupied recreational vehicles during the off-season.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public_facility",
+   "count": 204,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mailroom",
+   "count": 202,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A mailroom for receiving packages or letters.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sports_viewing_centre",
+   "count": 200,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "animal_hitch",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where animals can be hitched or tied to.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobile_money",
+   "count": 198,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sailing_school",
+   "count": 198,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A sailing school where students learn to sail boats.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "events_centre",
+   "count": 197,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A large, multi-purpose building used to hold events",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lifeboat",
+   "count": 197,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "harbourmaster",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "government",
+   "count": 191,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Vivienda",
+   "count": 190,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "industrial",
+   "count": 189,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boathouse",
+   "count": 184,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking_exit",
+   "count": 181,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "threshing_floor",
+   "count": 181,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "art_school",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An arts school.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "convent",
+   "count": 175,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trade_school",
+   "count": 174,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A trade school is a post-secondary school that provides practicable training for an industry or skill.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "madrasa",
+   "count": 170,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tourist_bus_parking",
+   "count": 169,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place for parking tourist buses",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "juice_bar",
+   "count": 168,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A juice bar.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "market_stall",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sports_centre",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "trailer_park",
+   "count": 165,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:landuse=residential + tag:residential=trailer_park or tag:tourism=caravan_site instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public",
+   "count": 164,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_basket;vending_machine",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "health_centre",
+   "count": 157,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residential",
+   "count": 154,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "service",
+   "count": 154,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "meditation_centre",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Place where people can learn and practice meditation.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "washing_place",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "community_hall",
+   "count": 150,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cooking_school",
+   "count": 149,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "buildings",
+   "count": 148,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "alias"
+  },
+  {
+   "value": "food",
+   "count": 148,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "left_luggage",
+   "count": 145,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A staffed place to temporarily store luggage so as to not have to carry it.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tap",
+   "count": 145,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "seat",
+   "count": 142,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A seat which permanently located at the same place.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dog_wash",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Washing dog box.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "reuse",
+   "count": 138,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "market",
+   "count": 137,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clothing_donation",
+   "count": 135,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place for a clothing donation.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vivienda",
+   "count": 135,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fish_cleaning",
+   "count": 132,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A quayside table for fishers to gut and clean their catch.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sign",
+   "count": 132,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nursing_room",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A room for various caretaking activities.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "commerce",
+   "count": 130,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shared_taxi",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "internet_access",
+   "count": 127,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "meeting_point",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vending_machine;waste_basket",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "canal",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "water_tank",
+   "count": 122,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "security",
+   "count": 120,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "museum",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "museum",
+   "match": "name"
+  },
+  {
+   "value": "reception_area",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "outdoor_seating",
+   "count": 116,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "financial_advice",
+   "count": 114,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "laundry",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "laundry",
+   "match": "name"
+  },
+  {
+   "value": "lost_property_office",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where lost articles can be retrieved if found by someone.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "retail shops",
+   "count": 113,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "beer_garden",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "towing",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "education",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:amenity=college, tag:amenity=school, tag:amenity=language_school, tag:amenity=university, or tag:landuse=education instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "garages",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sport",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parish_hall",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public_office",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "general",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "exhibition_hall",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "club",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "crypt",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Crypt is a stone chamber or vault beneath the floor of a burial vault possibly containing sarcophagi, coffins or relics.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "culture_center",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "factory",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "loading_ramp",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "research",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fodder_rack",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "flowerpot",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "water_tap",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "church_hall",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nest_box",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mountain_rescue",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tourism",
+   "count": 93,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "enclosing",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_point",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "garden",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "garden",
+   "match": "name"
+  },
+  {
+   "value": "osmica",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A covered or open-air area where operator produced food and beverage are served.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "concession_stand",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:amenity=fast_food or tag:shop=snack instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "retail",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sink",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An object, or collection of objects to collect water with a faucet to dispense water.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "proposed",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:proposed:amenity instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "library_dropoff_pickup",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A remote drop-off og pick-up location for a library.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pagoda",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cloakroom",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A room for people to hang their cloaks or other outerwear when they enter a building",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "deer_feeding",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "personal_service",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "road_maintenance",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hall",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bus_garage",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stroller_parking",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A parking space designed for strollers and prams.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "water_well",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dryer",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A laundry dryer.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "information",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "information",
+   "match": "name"
+  },
+  {
+   "value": "lifeboat_station",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "temple",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "faculty",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tent_ground",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "well",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hotel",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dispensary",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "freeshop",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A facility larger than a tag:amenity=give_box where people drop off and pick up various types of items in the sense of free sharing and reuse. Consists of one or several, dedicated room(s).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "power",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "conveneince_store",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "grocery",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "grocery",
+   "match": "name"
+  },
+  {
+   "value": "salt_lick",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wifi",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hammock",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "other",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mobilemoney",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ashtray",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lockers",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mooring_space",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "convention_centre",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A large building used to hold conventions, conferences and similar events.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "administration",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:office=government + key:government for most administrative government offices, or tag:amenity=townhall for the primary location of a municipal government such as a city hall, town hall or village hall.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ground_sign",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rental",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mosque",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "nursery",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:amenity=kindergarten or tag:amenity=childcare instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "presbytery",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "small_vehicle_parking",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "emergency_service",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "planter",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "store",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "walkingbus_stop",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "apartments",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "park",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "restaurant;cafe",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bakery",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bakery",
+   "match": "name"
+  },
+  {
+   "value": "embassy",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Formerly used tag to map a representation of a country in another country.",
+   "icon": "embassy",
+   "match": "name"
+  },
+  {
+   "value": "leisure",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "beauty",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bleachers",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chiropractor",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "donation_box",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "aquaculture",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bench;waste_basket",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "care_home",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "notice_board",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "student_accomodations",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sport_school",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:leisure=sports_centre + tag:training=sport or tag:leisure=sports_hall + tag:training=sport instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "supermarket",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "auction_house",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An auction house.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle_library",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A bicycle library is a facility for lending bicycles and cycling accessories to riders for trial or use.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "elevator",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "elevator",
+   "match": "name"
+  },
+  {
+   "value": "loud_speaker",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "reception",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "restaurant;bar",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bicycle_parking;motorcycle_parking",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chapel",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ctc",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "guest_house",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "industry",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "industry",
+   "match": "name"
+  },
+  {
+   "value": "ticket_booth",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tool_library",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "first_aid_school",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where people can go for first aid courses.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "microwave",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A microwave.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "school;place_of_worship",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scooter_rental",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place that rents motor scooters.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scout_hall",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "snow_removal_station",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Ramp for removing snow from trucks.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "avalanche_transceiver",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "company",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "loading_zone",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scout_camp",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "truck_stop",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vivarium",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A usually enclosed area for keeping and raising animals or plants for observation or research. Often, a portion of the ecosystem for a particular species is simulated on a smaller scale, with controls for environmental conditions.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bandstand",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "billboard",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fortune_teller",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fridge",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A fridge appliance, e.g. at a camp site or elsewhere.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "no",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A pointless tag.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "private_dwelling",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "public_prive",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tutoring",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "charity",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cold_storage",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hairdresser",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "hairdresser",
+   "match": "name"
+  },
+  {
+   "value": "scrapyard",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "5602",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "adult_gaming_centre",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bird_bath",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An artificial puddle where birds may bath, drink and cool themselves. Ideal for bird watching.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "speed bump",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wayside_cross",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cafeteria",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "education_centre",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "microfinance",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "telescope",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wildlife_feeding",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "*",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "coast_radar_station",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A station doing radar surveillance of coastal areas and waterways.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hearing_aids",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "social_center",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "escooter_rental",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "kindergarten;school",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "meeting_room",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "paved",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "utc",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cafe;fast_food",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "classroom",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "home",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "home",
+   "match": "name"
+  },
+  {
+   "value": "picnic_table",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "register_office",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:office=government + tag:government=register_office instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "schoolyard",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tuition",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A supplementary school with a commercial-basis.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "coffin_rest",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A platform for resting a coffin on the way to the funeral.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "electronics",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "health_facility",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hostel",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "depot",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "dispenser",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "rehearsal_studio",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A facility that offers rehearsal rooms for musicians.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "school;kindergarten",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cafe;bar",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "clothes",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "leaning_bench",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "passenger_information_display",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stock_exchange",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boutique",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chairs",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "community_health_center",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "firewood",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "mall",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "microfinance_bank",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "credit_institution",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "low-income housing",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "manhole",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "milk_collection",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "physiotherapist",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "scale",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A publicly available scale for humans.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "telephone_exchange",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "weigh_station",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cat_place",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cram_school",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "culture",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fish_hatchery",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "House",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Maison",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "publisher",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "recreation_ground",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shed",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "banquet_hall",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "boot_scraper",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorcycle_taxi",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where motorcycle taxis wait for passengers.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking_section",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "podiatrist",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pub;restaurant",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "grass_strip",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lecture_hall",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stool",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A stool which remains located in the same place.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bar;restaurant",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cafe;restaurant",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "caravan_storage",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "habitation",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ischial_support",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "manhole_drain",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "snack_cart",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "teahouse",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "teahouse",
+   "match": "name"
+  },
+  {
+   "value": "academy",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "advice",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Commercial",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "commercial",
+   "match": "name"
+  },
+  {
+   "value": "community_information_kiosk",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sun_shelter",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "transformer",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "building:flats",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "funeral_directors",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "horse_parking",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking_spot",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "self_storage",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "swings",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "theater_seating",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wifihotspot",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "courier",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "health_center",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "none",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "outdoor_education_centre",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "product_pickup",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "solar_water_heater",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "study_room",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A dedicated place for studying, usually in an education setting.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "waste_basket;bench",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "art_gallery",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "art-gallery",
+   "match": "name"
+  },
+  {
+   "value": "astronomical_observatory",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "coffee",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "gallery",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "junction",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lamp",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lodge",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motel",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "motorcycle_parking;bicycle_parking",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking;parking_entrance",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "repair",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "agriculture",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "catering",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "confectionery",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "confectionery",
+   "match": "name"
+  },
+  {
+   "value": "medical_supply",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "orphanage",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "parking_row",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "playground",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "playground",
+   "match": "name"
+  },
+  {
+   "value": "plaza",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "stable",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "student_accomodation",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "swimming_school",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tailor",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "telecommunication",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "umbrella",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ambulance_station",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "building:residential",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chemist",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "courtyard",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cro",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "drinks",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "lsd",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "note",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "retirement_village",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "salon",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "washingline",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "weight_station",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "beacon",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bin",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bus_stop",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "comerce",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "entrance",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "entrance",
+   "match": "name"
+  },
+  {
+   "value": "handwashing",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hospice",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Formerly used tag to map a hospice with focus on care for terminally ill patients. A more common tag is tag:healthcare=hospice.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "maison",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "massage",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "post_locker",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residential_home",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "security_post",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "spring_board",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "accommodation",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "audiologist",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:healthcare=audiologist or tag:shop=hearing_aids instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "chain_change_area",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "health_facility:type",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "insurance",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "LINE SETTLEMENT",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "restaurant;fast_food",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "science_park",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "shoe_shine",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place of shoe shine.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sports_hall",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "Stairs",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "thermometer",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "vehicle_impound",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  }
+ ]
+}

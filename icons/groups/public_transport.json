@@ -1,0 +1,425 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "public_transport",
+ "total": 208,
+ "returned": 46,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "bus",
+ "values": [
+  {
+   "value": "platform",
+   "count": 4233950,
+   "fraction": 0.6326,
+   "inWiki": true,
+   "description": "The place where passengers are waiting for the public transport vehicles.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "stop_position",
+   "count": 1639778,
+   "fraction": 0.245,
+   "inWiki": true,
+   "description": "The position on the street or rails where a public transport vehicle stops.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "stop_area",
+   "count": 587974,
+   "fraction": 0.0878,
+   "inWiki": true,
+   "description": "A relation that contains all elements of a train, subway, monorail, tram, bus, trolleybus, aerialway, or ferry stop.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "station",
+   "count": 205047,
+   "fraction": 0.0306,
+   "inWiki": true,
+   "description": "A station is an area designed to access public transport.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "stop_area_group",
+   "count": 7145,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A relation that contains stop areas that make up a public transport interchange.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "pole",
+   "count": 3640,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A pole belonging to a public transport platform.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 2820,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A feature not used for public transport.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "entrance_pass",
+   "count": 2696,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "entrance",
+   "count": 1650,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "",
+   "icon": "entrance",
+   "match": "name"
+  },
+  {
+   "value": "halt",
+   "count": 1309,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "info_board",
+   "count": 1066,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "platform_section_sign",
+   "count": 795,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sign marking a platform section",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "destination_display",
+   "count": 641,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "platform_edge",
+   "count": 561,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "departures_board",
+   "count": 526,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 449,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "waiting_room",
+   "count": 353,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "platform_access",
+   "count": 276,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "service_center",
+   "count": 272,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "train_station",
+   "count": 184,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "2",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "stop",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 95,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "pay_scale_area",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Used for NaPTAN imported PlusBus zones.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "bus_stop",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "route",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "information",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "information",
+   "match": "name"
+  },
+  {
+   "value": "dispatcher",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "network",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "pylon",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "abandoned",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "emergency_exit",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "area",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "transitional_area",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "platform;stop_position",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "service_point",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "disused",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "fare_zone",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A fare zone in public transport defined by geographical boundary.",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "bus",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "name"
+  },
+  {
+   "value": "bus_station",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "alias"
+  },
+  {
+   "value": "bus_park",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "railway_station",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "waiting_area",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "railway_halt",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  },
+  {
+   "value": "demand_transit",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bus",
+   "match": "group"
+  }
+ ]
+}

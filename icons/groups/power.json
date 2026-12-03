@@ -1,0 +1,884 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "power",
+ "total": 752,
+ "returned": 97,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "marker",
+ "values": [
+  {
+   "value": "pole",
+   "count": 21264238,
+   "fraction": 0.4048,
+   "inWiki": true,
+   "description": "A single pole supporting power lines, often a wood, steel, or concrete mast designed to carry minor power lines.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tower",
+   "count": 18717005,
+   "fraction": 0.3563,
+   "inWiki": true,
+   "description": "A tower or pylon carrying high voltage electricity cables. Often constructed from steel latticework but tubular or solid pylons are also used.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "generator",
+   "count": 6869210,
+   "fraction": 0.1308,
+   "inWiki": true,
+   "description": "A device which converts one form of energy to another, for example, an electrical generator.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "minor_line",
+   "count": 1684815,
+   "fraction": 0.0321,
+   "inWiki": true,
+   "description": "Minor power lines forming the distribution grid, usually carried by poles.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "line",
+   "count": 1197372,
+   "fraction": 0.0228,
+   "inWiki": true,
+   "description": "High-voltage power lines used for power transmission, usually supported by towers or pylons",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "substation",
+   "count": 898997,
+   "fraction": 0.0171,
+   "inWiki": true,
+   "description": "A facility which controls the flow of electricity in a power network with transformers, switchgear or compensators.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "catenary_mast",
+   "count": 473068,
+   "fraction": 0.009,
+   "inWiki": true,
+   "description": "A pole supporting the overhead wires used to supply electricity to vehicles equipped with a pantograph such as trams and trains.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "portal",
+   "count": 326888,
+   "fraction": 0.0062,
+   "inWiki": true,
+   "description": "A supporting structure for power lines, composed of vertical legs with cables between them attached to a horizontal crossarm.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "transformer",
+   "count": 265312,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "A device for stepping up or down electric voltage. Large power transformers are typically located inside substations",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cable",
+   "count": 191492,
+   "fraction": 0.0036,
+   "inWiki": true,
+   "description": "An insulated cable carrying electrical power, such as transmission or distribution cables located underground and undersea cables",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "switch",
+   "count": 172706,
+   "fraction": 0.0033,
+   "inWiki": true,
+   "description": "A device which allows electrical network operators to power up & down lines and transformers in substations or along the power grid.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "plant",
+   "count": 169038,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "An industrial facility where power (electricity, useful heat, biogas) is produced by individual power generator units.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "terminal",
+   "count": 85120,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A point of connection where an overhead power line ends on a building or wall; for example, when connecting it to an indoor substation.",
+   "icon": "terminal",
+   "match": "name"
+  },
+  {
+   "value": "heliostat",
+   "count": 64836,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A mirror of a heliostat device",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "insulator",
+   "count": 50499,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "An electrical insulator which connects a power line to a support structure and prevents grounding.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "circuit",
+   "count": 17139,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Arrangement of connected physical lines involved in the same connected power system.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "connection",
+   "count": 13544,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A free-standing electrical connection between two or more power lines or cables, not on power tower/pole/portal etc.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "catenary_portal",
+   "count": 12775,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Supporting structure for overhead lines (OLE), present in multi-railway lines.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "compensator",
+   "count": 10890,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A static power device used to ensure power quality and electrical network resilience.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "inverter",
+   "count": 7729,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A device to convert power from direct current to alternating current.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "switchgear",
+   "count": 7142,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A switchgear, which comprises one or more busbar assemblies and a number of bays each connecting a circuit to the busbar assembly.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cable_distribution_cabinet",
+   "count": 5259,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:man_made=street_cabinet + tag:utility=power instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cable_distribution",
+   "count": 5192,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "converter",
+   "count": 2790,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A device to convert power between alternating and direct current electrical power: often, but not only, over high voltage networks",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "transition",
+   "count": 2145,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "line_section",
+   "count": 1766,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Arrangement of continuous power line segments to form a section between two substations or tap points.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "abandoned:tower",
+   "count": 1536,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "razed",
+   "count": 1291,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "construction",
+   "count": 1270,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "yes",
+   "count": 1044,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "outlet",
+   "count": 760,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An individual publicly accessible power socket.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "roof_pole",
+   "count": 759,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "minor_cable",
+   "count": 755,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "minor_underground_cable",
+   "count": 736,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "proposed",
+   "count": 519,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "current_transformer",
+   "count": 422,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "historic:tower",
+   "count": 384,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tap",
+   "count": 368,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pole;transformer",
+   "count": 340,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "controls",
+   "count": 317,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "abandoned",
+   "count": 313,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "underground",
+   "count": 311,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "no",
+   "count": 298,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "storage",
+   "count": 279,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "box",
+   "count": 265,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "branch",
+   "count": 241,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Describes the connection of two circuits.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "capacitor_bank",
+   "count": 230,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "feeder",
+   "count": 230,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cross_arm",
+   "count": 215,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "street_pole",
+   "count": 206,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "abandoned:line",
+   "count": 181,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "anchor_block",
+   "count": 134,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bollard",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "transformer;pole",
+   "count": 116,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "400",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "meter",
+   "count": 102,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tower;pole",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "link",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "circuit_segment",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "solar",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "line;pole",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "800",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "busbar_switch",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pole;tower",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "disused",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "bay",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "removed:minor_line",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "wire",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pole;substation",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "capacitor",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "switch;insulator",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cables",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "current_trafo",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "low_line",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "historic:pole",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "portal;tower",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "service",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "station",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:power=substation for substations, tag:power=plant for power plants (power stations) or tag:power=generator for power generating equipment instead.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "transformer;substation",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "distribution",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "historic:line",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "antenna_line",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "fixme",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "hydro",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "22 kW",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "22kW",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "400WATT",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "busbar_section_disconnector",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "abandoned:pole",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "150",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "antenna",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "circuit_breaker",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pole;switch",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tower;portal",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "planned",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "pole;portal",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "tower;switch",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "aeroway",
+ "total": 254,
+ "returned": 56,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "airport",
+ "values": [
+  {
+   "value": "taxiway",
+   "count": 296141,
+   "fraction": 0.2634,
+   "inWiki": true,
+   "description": "A route where airplanes manouevre between runways and parking areas within an aerodrome",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "navigationaid",
+   "count": 240577,
+   "fraction": 0.214,
+   "inWiki": true,
+   "description": "A facility that supports visual navigation for aircraft",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "parking_position",
+   "count": 131961,
+   "fraction": 0.1174,
+   "inWiki": true,
+   "description": "A location where an airplane can park.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "hangar",
+   "count": 77177,
+   "fraction": 0.0686,
+   "inWiki": true,
+   "description": "A large airport building with extensive floor area that is used for housing aircraft or spacecraft.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "helipad",
+   "count": 71696,
+   "fraction": 0.0638,
+   "inWiki": true,
+   "description": "A landing area or platform designed for helicopters. It might be part of an aerodrome, heliport, hospital, hotel etc.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "runway",
+   "count": 66956,
+   "fraction": 0.0596,
+   "inWiki": true,
+   "description": "A designated strip of surface on which aircrafts can take off and land.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "apron",
+   "count": 49038,
+   "fraction": 0.0436,
+   "inWiki": true,
+   "description": "An area of an airport where planes are parked, unloaded, loaded, refueled, or boarded.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "aerodrome",
+   "count": 46345,
+   "fraction": 0.0412,
+   "inWiki": true,
+   "description": "An aerodrome, airport or airfield",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "holding_position",
+   "count": 43079,
+   "fraction": 0.0383,
+   "inWiki": true,
+   "description": "A point behind which aircraft are considered clear of a crossing way",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "gate",
+   "count": 21797,
+   "fraction": 0.0194,
+   "inWiki": true,
+   "description": "The bounded space, inside the airport terminal, where passengers wait before boarding their flight",
+   "icon": "gate",
+   "match": "name"
+  },
+  {
+   "value": "taxilane",
+   "count": 20152,
+   "fraction": 0.0179,
+   "inWiki": true,
+   "description": "A path for aircraft in an airport that is part of the aircraft parking area or apron",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "jet_bridge",
+   "count": 13941,
+   "fraction": 0.0124,
+   "inWiki": true,
+   "description": "An enclosed, movable connector that extends from an airport terminal to an airplane",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "windsock",
+   "count": 11416,
+   "fraction": 0.0102,
+   "inWiki": true,
+   "description": "An object that shows wind direction and speed.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "terminal",
+   "count": 10408,
+   "fraction": 0.0093,
+   "inWiki": true,
+   "description": "An airport passenger building",
+   "icon": "terminal",
+   "match": "name"
+  },
+  {
+   "value": "airstrip",
+   "count": 5949,
+   "fraction": 0.0053,
+   "inWiki": true,
+   "description": "A field or area where light aircraft can land and take off from.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "stopway",
+   "count": 4055,
+   "fraction": 0.0036,
+   "inWiki": true,
+   "description": "A rectangular surface beyond the end of a runway used to support an aeroplane during an aborted takeoff.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "threshold",
+   "count": 2630,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "Landing threshold",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "tower",
+   "count": 1933,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A tall, windowed structure common at airports used to control aircraft for take-off, landing, and ground movements.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "aerodrome_marking",
+   "count": 1693,
+   "fraction": 0.0015,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "aircraft_crossing",
+   "count": 868,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A point where the flow of traffic is impacted by crossing aircraft.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "marking",
+   "count": 817,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "heliport",
+   "count": 808,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A special aerodrome built for helicopters. A heliport will usually have one or more helipads.",
+   "icon": "heliport",
+   "match": "name"
+  },
+  {
+   "value": "communication",
+   "count": 639,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "fuel",
+   "count": 570,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "An aviation fuel station.",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "shelter",
+   "count": 503,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "model_runway",
+   "count": 237,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Take-off and landing runway for model aircraft",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "obstacle",
+   "count": 214,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "arresting_gear",
+   "count": 186,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A mechanical system used to rapidly decelerate an aircraft as it lands on a runway.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "highway_strip",
+   "count": 168,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Designated emergency or military landing strip on an otherwise used highway.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 163,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "launchpad",
+   "count": 156,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A launchpad for a spacecraft.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 152,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "landing_light",
+   "count": 131,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "launch_complex",
+   "count": 100,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A space launch complex",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "turn_pad",
+   "count": 88,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "control_center",
+   "count": 60,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A facility responsible for controlling aircraft en route in a particular volume of airspace (a Flight Information Region) at high altitudes between airport approaches and departures.",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 59,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "check-in",
+   "count": 57,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "radar",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "blast_pad",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "model_taxiway",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "compass_rose",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "baggage_claim",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "gse-road",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "light",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "staging_area",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "approach_light",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "clearway",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "spaceport",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A spaceport or cosmodrome: a site for launching or receiving spacecraft",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "deicing_pad",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "signal_area",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "airtanker_base",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A location to supply water and retardant to water bombers",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "flame_trench",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A flame trench for spacecraft",
+   "icon": "airport",
+   "match": "group"
+  },
+  {
+   "value": "building",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "building",
+   "match": "name"
+  },
+  {
+   "value": "fbo",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "airport",
+   "match": "group"
+  }
+ ]
+}

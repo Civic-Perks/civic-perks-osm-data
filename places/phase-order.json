@@ -1,0 +1,16 @@
+{
+  "schema": "civic-perks.osm-places/phases/1",
+  "note": "The order the world is filled in. A phase may be partial: a city with no capture yet is listed with count 0 and status \"pending\", never with invented places.",
+  "phases": [
+    { "phase": 1, "id": "europe", "name": "Europe" },
+    { "phase": 2, "id": "middle-east", "name": "Middle East" },
+    { "phase": 3, "id": "africa", "name": "Africa" },
+    { "phase": 4, "id": "india", "name": "India" },
+    { "phase": 5, "id": "asia", "name": "Asia" },
+    { "phase": 6, "id": "russia", "name": "Russia" },
+    { "phase": 7, "id": "south-america", "name": "South America" },
+    { "phase": 8, "id": "north-america", "name": "North America" },
+    { "phase": 9, "id": "oceania", "name": "Australia and Oceania" },
+    { "phase": 10, "id": "other", "name": "Islands and places outside the continents above" }
+  ]
+}

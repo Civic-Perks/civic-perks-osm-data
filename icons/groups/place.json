@@ -1,0 +1,524 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "place",
+ "total": 766,
+ "returned": 57,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "marker",
+ "values": [
+  {
+   "value": "hamlet",
+   "count": 2143888,
+   "fraction": 0.2238,
+   "inWiki": true,
+   "description": "A smaller rural community, typically with fewer than 100-200 inhabitants, and little infrastructure.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "locality",
+   "count": 1995432,
+   "fraction": 0.2083,
+   "inWiki": true,
+   "description": "A named place that has no population.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "village",
+   "count": 1785734,
+   "fraction": 0.1864,
+   "inWiki": true,
+   "description": "A smaller distinct settlement, smaller than a town with few facilities available with people traveling to nearby towns to access these.",
+   "icon": "village",
+   "match": "name"
+  },
+  {
+   "value": "isolated_dwelling",
+   "count": 862209,
+   "fraction": 0.09,
+   "inWiki": true,
+   "description": "The smallest kind of settlement (1-2 households).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "islet",
+   "count": 728315,
+   "fraction": 0.076,
+   "inWiki": true,
+   "description": "A very small island (smaller than 1 km²).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "neighbourhood",
+   "count": 557206,
+   "fraction": 0.0582,
+   "inWiki": true,
+   "description": "A neighbourhood is a smaller named, geographically localised place within a suburb of a larger city or within a town or village",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "plot",
+   "count": 324584,
+   "fraction": 0.0339,
+   "inWiki": true,
+   "description": "A named plot is a tract or parcel of land owned or meant to be owned by some owner.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "farm",
+   "count": 290326,
+   "fraction": 0.0303,
+   "inWiki": true,
+   "description": "An individually named farm.",
+   "icon": "farm",
+   "match": "name"
+  },
+  {
+   "value": "quarter",
+   "count": 165716,
+   "fraction": 0.0173,
+   "inWiki": true,
+   "description": "A quarter is a named, geographically localised place within a suburb of a larger city or within a town, which is bigger than a neighbourhood.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "suburb",
+   "count": 164441,
+   "fraction": 0.0172,
+   "inWiki": true,
+   "description": "A part of a town or city with a well-known name and often a distinct identity.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "town",
+   "count": 116792,
+   "fraction": 0.0122,
+   "inWiki": true,
+   "description": "An important urban centre, between a village and a city in size.",
+   "icon": "town",
+   "match": "name"
+  },
+  {
+   "value": "square",
+   "count": 115231,
+   "fraction": 0.012,
+   "inWiki": true,
+   "description": "A town or village square: a (typically) paved open space, generally of architectural significance, which is surrounded by buildings in a built-up area such as a city, town or village.",
+   "icon": "square",
+   "match": "name"
+  },
+  {
+   "value": "city_block",
+   "count": 106605,
+   "fraction": 0.0111,
+   "inWiki": true,
+   "description": "A named city block, usually surrounded by streets.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "island",
+   "count": 100865,
+   "fraction": 0.0105,
+   "inWiki": true,
+   "description": "Any piece of land that is completely surrounded by water and isolated from other significant landmasses (bigger than 1 km²).",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "municipality",
+   "count": 25574,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "A municipality - single urban administrative division having corporate status.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "allotments",
+   "count": 22788,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A separate settlement, which is located outside an officially inhabited locality and has its own addressing",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "cadastral_community",
+   "count": 16636,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Special-purpose tag specific to Czech Republic",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "city",
+   "count": 15380,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "The largest urban settlement or settlements within the territory.",
+   "icon": "city",
+   "match": "name"
+  },
+  {
+   "value": "county",
+   "count": 8873,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A county - a geographical region of a country.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "district",
+   "count": 7144,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A district – a type of administrative division that, in some countries, is managed by local government.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "region",
+   "count": 4792,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Used both as a broad tag for geographic or historical areas with no clear boundary and for distinct administration areas (with specific boundaries) in some countries.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "civil_parish",
+   "count": 4302,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "archipelago",
+   "count": 2912,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A named group or chain of closely related islands and islets.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "state",
+   "count": 2022,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A large sub-national political/administrative area.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "block",
+   "count": 1301,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subdivision",
+   "count": 1294,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "yes",
+   "count": 1197,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subdistrict",
+   "count": 1050,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A subdistrict - a subdivision of a district used for administrative or other purposes.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "borough",
+   "count": 798,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A part in a larger city grouped into administrative unit.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "field",
+   "count": 668,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "province",
+   "count": 634,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A subdivision of a country similar to a state.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "department",
+   "count": 352,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "zone",
+   "count": 291,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "township",
+   "count": 250,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "country",
+   "count": 228,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A nation state or other high-level national political/administrative area.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "polder",
+   "count": 220,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A land area that constitutes an artificial hydrological entity, enclosed by embankments and usually below sea level.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "ward",
+   "count": 202,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "community",
+   "count": 185,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subward",
+   "count": 180,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "sea",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A large body of salt water part of, or connected to, an ocean.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "camp",
+   "count": 143,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "atoll",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "historic",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "historic",
+   "match": "name"
+  },
+  {
+   "value": "abandoned:isolated_dwelling",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "woodland",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "compound",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "unknown",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subcounty",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Kenyan administrative division.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "croft",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "building_complex",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A named group of multiple individual buildings that is commonly understood as one complex.",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "islet;island",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "unincorporated_area",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subregion",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "locality_cadastral",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "residence",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "subprovince",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  },
+  {
+   "value": "banner",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "marker",
+   "match": "fallback"
+  }
+ ]
+}

@@ -1,0 +1,956 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "waterway",
+ "total": 598,
+ "returned": 105,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "water",
+ "values": [
+  {
+   "value": "stream",
+   "count": 29882394,
+   "fraction": 0.7343,
+   "inWiki": true,
+   "description": "A naturally-forming waterway that is too narrow to be classed as a river.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "ditch",
+   "count": 5058306,
+   "fraction": 0.1243,
+   "inWiki": true,
+   "description": "A small artificial drainage waterway, usually unlined.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "river",
+   "count": 2078196,
+   "fraction": 0.0511,
+   "inWiki": true,
+   "description": "The linear flow of a river, in flow direction.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drain",
+   "count": 1923065,
+   "fraction": 0.0473,
+   "inWiki": true,
+   "description": "An artificial free flow waterway used for carrying superfluous water, usually lined with concrete.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "canal",
+   "count": 816916,
+   "fraction": 0.0201,
+   "inWiki": true,
+   "description": "An artificial open flow waterway used to carry useful water for transportation, waterpower, or irrigation.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "dam",
+   "count": 274791,
+   "fraction": 0.0068,
+   "inWiki": true,
+   "description": "A barrier built across a river or stream to block and regulate the flow of the river.",
+   "icon": "dam",
+   "match": "name"
+  },
+  {
+   "value": "weir",
+   "count": 156219,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A barrier built across a river to control water speed and depth. Designed to let water flow over the top all the time or at least in specific conditions.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "rapids",
+   "count": 128920,
+   "fraction": 0.0032,
+   "inWiki": true,
+   "description": "A fast-flowing and turbulent section of a waterway which is not a waterfall.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "waterfall",
+   "count": 90472,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A place where water flows over a vertical drop or a series of drops in the course of a stream or river.",
+   "icon": "waterfall",
+   "match": "name"
+  },
+  {
+   "value": "flowline",
+   "count": 70434,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Slow-moving flow through a water body.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "tidal_channel",
+   "count": 29970,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A natural intertidal waterway in mangroves, salt marshes, and tidal flats with water flow in the direction of the tide.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "lock_gate",
+   "count": 24669,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A gate of a lock used to raise or lower boats.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "link",
+   "count": 17986,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A virtual (topological) connection in the waterway network over a body of water, to enable routing through the waterway network.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drystream",
+   "count": 16988,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A negative form of erosion relief formed by the activity of temporary streams.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "access_point",
+   "count": 14651,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A location for entering or leaving a body of water.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "artificial",
+   "count": 14053,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Tag used in poorly done import, despite high usage is not used in real mapping.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "pressurised",
+   "count": 13168,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "An artificial waterway where water flows in a closed space without air",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "milestone",
+   "count": 10753,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A landmark of stone or metal to indicate the distance traveled along a watercourse.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "fairway",
+   "count": 8926,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A navigable route in a lake or sea, often marked by buoys or beacons.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "dock",
+   "count": 7152,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An enclosed area for ships or boats within which the height of the water can be managed, or a dry dock.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "stream_end",
+   "count": 7081,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "The natural end of a stream (where it seeps into the ground).",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "boatyard",
+   "count": 5661,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place for constructing, repairing and storing vessels out of the water.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sluice_gate",
+   "count": 5350,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A gate that can be moved up and down to control the flow of water.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "soakhole",
+   "count": 4494,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "The point at which a river or stream percolates into or through the soil",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "fish_pass",
+   "count": 3482,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A fish pass, also known as a fish ladder, a fishway or fish steps, is a structure on or around artificial barriers (such as dams and locks) to facilitate diadromous fishes natural migration.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "wadi",
+   "count": 3216,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:waterway=river / tag:waterway=stream + tag:intermittent=yes or tag:natural=valley, depending on situation.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "derelict_canal",
+   "count": 2800,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A derelict artificial open waterway used for transportation, waterpower, or irrigation.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "fuel",
+   "count": 2488,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place to get fuel for boats",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "yes",
+   "count": 2099,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "floodgate",
+   "count": 1126,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A floodgate.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "check_dam",
+   "count": 1116,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "brook",
+   "count": 1105,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Tiny waterway, often, but not always, dry part of the year.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "tile_line",
+   "count": 1052,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "riverbank",
+   "count": 942,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:natural=water + tag:water=river instead.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "floating_barrier",
+   "count": 913,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A connected line of floats across the surface of a body of water which prevents passage of watercraft or debris.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "water_point",
+   "count": 821,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to fill fresh water holding tanks of a boat.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "flow_control",
+   "count": 783,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A flow control device on the waterway.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "turning_point",
+   "count": 768,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place to turn the driving direction for vessels, where the boats are longer than the river/canal is wide.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sanitary_dump_station",
+   "count": 723,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Marine facility for depositing human waste from a toilet holding tank.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drainage_channel",
+   "count": 711,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A narrow and shallow drainage channel dug in peat, with active drainage flow in the spring to remove standing water on grass.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 481,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "confluence",
+   "count": 478,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A notable junction point between waterways.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "connector",
+   "count": 418,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 321,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "security_lock",
+   "count": 302,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A security lock is a specific type of floodgate.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sewer",
+   "count": 302,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "depth",
+   "count": 295,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "oxbow",
+   "count": 284,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "ford",
+   "count": 209,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drawbridge",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "pumping_station",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "riverbed",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "debris_screen",
+   "count": 153,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A grate, usually made of metal, in a waterway that allows water to pass through while preventing larger debris from entering canals and intakes to protect the infrastructure.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "swale",
+   "count": 149,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "man_hole",
+   "count": 138,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 133,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "dyke",
+   "count": 129,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "take_left_side",
+   "count": 129,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drain_inlet",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "canoe_pass",
+   "count": 123,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A passage made for whitewater praticants to cross dam/weir, staying in the boat.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drain:pipe_inflow",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "take_right_side",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "hazard",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "pressurized",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "offshore_field",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "source",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "underground_drain",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sluice",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drainage_gutter",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "rock_ramp",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "boat_lift",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Boat lift",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "spring",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "razed",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "surface_barrier",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "biwak",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "low_weir",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "abandoned",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "canal;flowline",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "sink",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "dredged_area",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Area dredged to maintain a certain minimum depth.",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "navigation",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "seaway",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "waste_disposal",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "junction",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "traffic_signals",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "wreck",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "culvert",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drain:building_drain",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "bifurcation",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "mineral_spring",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "penstock",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "basin",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "disused_canal",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "drain:outflow",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "spillway",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A structure allowing the controlled release of water from a waterbody (reservoir, canal, river)",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "bend",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "buoy",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "wastewater",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "flume",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "gaging_station",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "mooring",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "log_flume",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "unknown",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  },
+  {
+   "value": "duct",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "water",
+   "match": "group"
+  }
+ ]
+}

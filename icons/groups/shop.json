@@ -1,0 +1,4304 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "shop",
+ "total": 11279,
+ "returned": 477,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "shop",
+ "values": [
+  {
+   "value": "convenience",
+   "count": 851656,
+   "fraction": 0.1163,
+   "inWiki": true,
+   "description": "A small local shop carrying a variety of everyday products, such as packaged food and hygiene products.",
+   "icon": "convenience",
+   "match": "name"
+  },
+  {
+   "value": "supermarket",
+   "count": 498511,
+   "fraction": 0.0681,
+   "inWiki": true,
+   "description": "A large shop selling groceries, fresh produce, and other goods.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "clothes",
+   "count": 471224,
+   "fraction": 0.0643,
+   "inWiki": true,
+   "description": "A shop which primarily sells clothing",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hairdresser",
+   "count": 420183,
+   "fraction": 0.0574,
+   "inWiki": true,
+   "description": "A hairdressers or barbers shop, where hair is cut",
+   "icon": "hairdresser",
+   "match": "name"
+  },
+  {
+   "value": "car_repair",
+   "count": 299314,
+   "fraction": 0.0409,
+   "inWiki": true,
+   "description": "A business where cars are repaired.",
+   "icon": "car-repair",
+   "match": "name"
+  },
+  {
+   "value": "bakery",
+   "count": 257621,
+   "fraction": 0.0352,
+   "inWiki": true,
+   "description": "A shop selling bread",
+   "icon": "bakery",
+   "match": "name"
+  },
+  {
+   "value": "yes",
+   "count": 196898,
+   "fraction": 0.0269,
+   "inWiki": true,
+   "description": "A shop of unspecified type or an indicator that a feature such as a fuel station has a shop.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beauty",
+   "count": 194812,
+   "fraction": 0.0266,
+   "inWiki": true,
+   "description": "A non-hairdresser beauty shop, spa, nail salon, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car",
+   "count": 167390,
+   "fraction": 0.0229,
+   "inWiki": true,
+   "description": "A place that primarily sells cars (automobiles)",
+   "icon": "car",
+   "match": "name"
+  },
+  {
+   "value": "hardware",
+   "count": 108695,
+   "fraction": 0.0148,
+   "inWiki": true,
+   "description": "Shop selling primarily metal fasteners and tools, sometimes also other workshop and homeware products.",
+   "icon": "hardware",
+   "match": "name"
+  },
+  {
+   "value": "butcher",
+   "count": 106210,
+   "fraction": 0.0145,
+   "inWiki": true,
+   "description": "A shop selling meat or meat products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "kiosk",
+   "count": 104532,
+   "fraction": 0.0143,
+   "inWiki": true,
+   "description": "A small shop on the pavement that sells magazines, tobacco, newspapers, sweets and stamps.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_phone",
+   "count": 103991,
+   "fraction": 0.0142,
+   "inWiki": true,
+   "description": "A shop that primarily sells mobile phones and accessories.",
+   "icon": "mobile-phone",
+   "match": "name"
+  },
+  {
+   "value": "furniture",
+   "count": 102721,
+   "fraction": 0.014,
+   "inWiki": true,
+   "description": "A shop selling furniture.",
+   "icon": "furniture",
+   "match": "name"
+  },
+  {
+   "value": "car_parts",
+   "count": 98135,
+   "fraction": 0.0134,
+   "inWiki": true,
+   "description": "A place selling auto parts, auto accessories, motor oil, car chemicals, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "alcohol",
+   "count": 93724,
+   "fraction": 0.0128,
+   "inWiki": true,
+   "description": "A shop selling alcoholic drinks",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "variety_store",
+   "count": 92103,
+   "fraction": 0.0126,
+   "inWiki": true,
+   "description": "A variety store or price-point retailer is a retail shop that sells inexpensive items.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "florist",
+   "count": 88877,
+   "fraction": 0.0121,
+   "inWiki": true,
+   "description": "A shop selling bouquets of flowers.",
+   "icon": "florist",
+   "match": "name"
+  },
+  {
+   "value": "optician",
+   "count": 85546,
+   "fraction": 0.0117,
+   "inWiki": true,
+   "description": "A shop that sells, fits, and repairs prescription eyeglasses and contact lenses.",
+   "icon": "optician",
+   "match": "name"
+  },
+  {
+   "value": "vacant",
+   "count": 85200,
+   "fraction": 0.0116,
+   "inWiki": true,
+   "description": "Shop that is currently not being used.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "jewelry",
+   "count": 85157,
+   "fraction": 0.0116,
+   "inWiki": true,
+   "description": "A shop that sells rings, necklaces, earrings, watches, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "outpost",
+   "count": 84662,
+   "fraction": 0.0116,
+   "inWiki": true,
+   "description": "Shop primarily used to pick-up items ordered online. May have meager supply of products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "electronics",
+   "count": 84567,
+   "fraction": 0.0115,
+   "inWiki": true,
+   "description": "A shop selling consumer electronics such as TVs, radios and fridges.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shoes",
+   "count": 83658,
+   "fraction": 0.0114,
+   "inWiki": true,
+   "description": "A shop selling shoes",
+   "icon": "shoe",
+   "match": "alias"
+  },
+  {
+   "value": "mall",
+   "count": 79245,
+   "fraction": 0.0108,
+   "inWiki": true,
+   "description": "A group of stores, typically associated with a single building structure.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gift",
+   "count": 75428,
+   "fraction": 0.0103,
+   "inWiki": true,
+   "description": "Shop selling gifts, greeting cards, or tourist gifts (souvenirs).",
+   "icon": "gift",
+   "match": "name"
+  },
+  {
+   "value": "doityourself",
+   "count": 69398,
+   "fraction": 0.0095,
+   "inWiki": true,
+   "description": "A Do-it-Yourself-store, a large hardware and home improvement shop",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "greengrocer",
+   "count": 67813,
+   "fraction": 0.0093,
+   "inWiki": true,
+   "description": "A shop which sells fruits and vegetables",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "chemist",
+   "count": 62680,
+   "fraction": 0.0086,
+   "inWiki": true,
+   "description": "A shop selling articles of personal hygiene, cosmetics, and household cleaning products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "laundry",
+   "count": 60438,
+   "fraction": 0.0083,
+   "inWiki": true,
+   "description": "A shop to wash clothes and bedding, generally self-service and unattended.",
+   "icon": "laundry",
+   "match": "name"
+  },
+  {
+   "value": "books",
+   "count": 59165,
+   "fraction": 0.0081,
+   "inWiki": true,
+   "description": "A store specializing in the sale of books, although it may also sell other printed publications, such as newspapers and magazines.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bicycle",
+   "count": 57375,
+   "fraction": 0.0078,
+   "inWiki": true,
+   "description": "A store where you can buy and/or repair your bike and buy accessories.",
+   "icon": "bicycle",
+   "match": "name"
+  },
+  {
+   "value": "department_store",
+   "count": 52838,
+   "fraction": 0.0072,
+   "inWiki": true,
+   "description": "A large store with multiple clothing and other general merchandise departments.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pet",
+   "count": 51198,
+   "fraction": 0.007,
+   "inWiki": true,
+   "description": "A shop selling pets and/or pet supplies",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "travel_agency",
+   "count": 50389,
+   "fraction": 0.0069,
+   "inWiki": true,
+   "description": "A shop selling travel related products and services",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "stationery",
+   "count": 50001,
+   "fraction": 0.0068,
+   "inWiki": true,
+   "description": "A shop selling office supplies.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sports",
+   "count": 46660,
+   "fraction": 0.0064,
+   "inWiki": true,
+   "description": "A shop selling sports equipment and clothing.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "confectionery",
+   "count": 42797,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "A shop selling sweets and candies.",
+   "icon": "confectionery",
+   "match": "name"
+  },
+  {
+   "value": "storage_rental",
+   "count": 42048,
+   "fraction": 0.0057,
+   "inWiki": true,
+   "description": "Paid storage of household goods, i.e. self storage.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tyres",
+   "count": 41986,
+   "fraction": 0.0057,
+   "inWiki": true,
+   "description": "A shop selling tyres.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tobacco",
+   "count": 40735,
+   "fraction": 0.0056,
+   "inWiki": true,
+   "description": "A shop selling tobacco, and possibly other convenience items",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cosmetics",
+   "count": 40203,
+   "fraction": 0.0055,
+   "inWiki": true,
+   "description": "Shop primarily selling cosmetics.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "trade",
+   "count": 39016,
+   "fraction": 0.0053,
+   "inWiki": true,
+   "description": "A place of business that sells to a particular trade or trades, but normally also retails to normal consumers.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "massage",
+   "count": 38293,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "Massage shop",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tailor",
+   "count": 37147,
+   "fraction": 0.0051,
+   "inWiki": true,
+   "description": "A place where clothing is professionally made (and sold), repaired or altered.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "computer",
+   "count": 36660,
+   "fraction": 0.005,
+   "inWiki": true,
+   "description": "A shop selling computers, peripherals, software, ...",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "funeral_directors",
+   "count": 35830,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "A shop that provides services related to funeral arrangements, may also be known as a \"funeral parlour\" or \"undertakers\".",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pastry",
+   "count": 35778,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "A shop where sweet bakery products are sold.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "copyshop",
+   "count": 35764,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "A shop that offers photocopying and printing services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "motorcycle",
+   "count": 34911,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "A shop that sells motorcycles and/or related accessories and services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "dry_cleaning",
+   "count": 34627,
+   "fraction": 0.0047,
+   "inWiki": true,
+   "description": "A shop or kiosk offering a clothes dry cleaning service.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "farm",
+   "count": 34267,
+   "fraction": 0.0047,
+   "inWiki": true,
+   "description": "A shop at a farm, selling farm produce.",
+   "icon": "farm",
+   "match": "name"
+  },
+  {
+   "value": "garden_centre",
+   "count": 32587,
+   "fraction": 0.0044,
+   "inWiki": true,
+   "description": "A shop selling potted plants, seedlings for planting, and related items.",
+   "icon": "garden-centre",
+   "match": "name"
+  },
+  {
+   "value": "beverages",
+   "count": 31839,
+   "fraction": 0.0043,
+   "inWiki": true,
+   "description": "Shop focused on selling beverages and drinks, possibly including alcoholic and non-alcoholic ones.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "newsagent",
+   "count": 30792,
+   "fraction": 0.0042,
+   "inWiki": true,
+   "description": "A shop selling newspapers and magazines.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ticket",
+   "count": 29938,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A shop selling tickets for concerts, events, public transport, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "general",
+   "count": 29425,
+   "fraction": 0.004,
+   "inWiki": true,
+   "description": "A general store. Small shop selling variety of different products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "interior_decoration",
+   "count": 28045,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A shop focused on selling interior decorations.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "deli",
+   "count": 27252,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "A shop selling delicatessen (fine foods), e.g. cured meat and fish, expensive cheeses, luxury confectionery, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "houseware",
+   "count": 26016,
+   "fraction": 0.0036,
+   "inWiki": true,
+   "description": "A shop selling small household items.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "toys",
+   "count": 25025,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A shop focussed on selling children's toys.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "seafood",
+   "count": 24986,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A shop selling fish/seafood.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tattoo",
+   "count": 22575,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "A place where people can get permanent tattoos",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wine",
+   "count": 22483,
+   "fraction": 0.0031,
+   "inWiki": true,
+   "description": "Shop selling bottled wine.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wholesale",
+   "count": 21250,
+   "fraction": 0.0029,
+   "inWiki": true,
+   "description": "A store that sells items in bulk.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "second_hand",
+   "count": 20777,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "A shop selling second hand goods.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "paint",
+   "count": 20719,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "A shop where you can buy paints.",
+   "icon": "paint",
+   "match": "name"
+  },
+  {
+   "value": "pawnbroker",
+   "count": 20408,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "A business that offers secured loans against items of personal property as collateral.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "medical_supply",
+   "count": 18777,
+   "fraction": 0.0026,
+   "inWiki": true,
+   "description": "A store where you can buy medical equipment for private persons.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "charity",
+   "count": 18644,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "A shop operated by a charity",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bed",
+   "count": 17735,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A shop that specialises in selling mattresses and other bedding products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "photo",
+   "count": 17676,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A shop dealing with photos or video in any way.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "kitchen",
+   "count": 17618,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A shop where you can plan and buy your kitchen.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "art",
+   "count": 17448,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A shop which sells works of art.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bookmaker",
+   "count": 17303,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A shop that takes bets on sporting and other events at agreed upon odds.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "agrarian",
+   "count": 15985,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "Shop selling agricultural inputs such as pesticides, fertilizers, certified seed, feeds, agri tools, parts for agricultural machines etc:",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "lottery",
+   "count": 15823,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A shop of which the main or only purpose is the sale of lottery tickets.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "antiques",
+   "count": 15311,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "A shop where you can buy antiques.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "outdoor",
+   "count": 15207,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "A shop selling trekking, climbing, camping equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "e-cigarette",
+   "count": 14850,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A shop selling electronic cigarettes.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "coffee",
+   "count": 14846,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A shop selling primarily packaged coffee.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fabric",
+   "count": 14775,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A shop that sells fabric",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "perfumery",
+   "count": 13911,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A shop selling perfumes.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gas",
+   "count": 13733,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A shop selling and/or refilling bottled gas.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "motorcycle_repair",
+   "count": 13091,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A place where you can get your motorcycles repaired.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hearing_aids",
+   "count": 12526,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A shop specialized in selling hearing aids devices.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "appliance",
+   "count": 12519,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Shop selling white goods (fridges, ovens, dishwashers, washing machines etc.).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "electrical",
+   "count": 12154,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "Shop selling electrical supplies and devices.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "craft",
+   "count": 12063,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A place where customers can buy supplies for making art and crafts.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "telecommunication",
+   "count": 11694,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A shop of a telecommunications company.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pet_grooming",
+   "count": 11435,
+   "fraction": 0.0016,
+   "inWiki": true,
+   "description": "A shop offering grooming services for pets (most frequently dogs)",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "money_lender",
+   "count": 11255,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A shop offering small personal loans at high rates of interest.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tea",
+   "count": 11233,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A shop selling loose-leaf and/or packaged tea.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bag",
+   "count": 9973,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A shop selling bags.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "dairy",
+   "count": 9926,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A shop selling dairy products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "baby_goods",
+   "count": 9580,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A shop where you can buy objects for babies, like clothes, prams, cots or baby's baths.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "musical_instrument",
+   "count": 9559,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "Shop selling musical instruments, lyrics, scores.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "rental",
+   "count": 9278,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A shop that rents different kinds vehicles or (sport) equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fashion_accessories",
+   "count": 9038,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A shop focused on selling fashion accessories.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "health_food",
+   "count": 8940,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A health food shop; selling wholefoods, vitamins, nutrition supplements and meat and dairy alternatives.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cannabis",
+   "count": 8871,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A shop primarily and openly selling cannabis products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "chocolate",
+   "count": 8654,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "Shop focused on selling chocolate.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "boutique",
+   "count": 8395,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A small shop that sells expensive or designer clothing and/or accessories. Often misused due to its use in many different contexts.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "music",
+   "count": 8224,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A store that primarily sells recorded music (typically vinyl/CDs).",
+   "icon": "music",
+   "match": "name"
+  },
+  {
+   "value": "carpet",
+   "count": 8220,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A shop selling carpets.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cheese",
+   "count": 8005,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A shop mainly selling cheese.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "grocery",
+   "count": 7962,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A retail store that specializes in selling non-perishable food.",
+   "icon": "grocery",
+   "match": "name"
+  },
+  {
+   "value": "repair",
+   "count": 7750,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "A general repair shop. More precise tagging should be used where appropriate.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fishing",
+   "count": 7681,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "Store where you can buy fishing equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "locksmith",
+   "count": 7519,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A shop where you can get keys cut. May also sell new locks and related services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "nutrition_supplements",
+   "count": 7359,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "Shops that sells nutritional supplements different types of purified proteins, fats, vitamins, minerals and/or herbs.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bathroom_furnishing",
+   "count": 7346,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A shop selling mainly bathroom equipment and bathroom accessories.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "watches",
+   "count": 7263,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A shop that sells watches.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sewing",
+   "count": 6724,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A shop that sells sewing supplies (fabric, thread, yarn, knitting needles, sewing machines, etc.).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "video_games",
+   "count": 6500,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "Shop selling video games.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "curtain",
+   "count": 6135,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A shop that specialises in selling curtains or drapes.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "lighting",
+   "count": 5934,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A shop selling lighting fixtures and lamps.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "herbalist",
+   "count": 5799,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "Shop focused on selling herbs, often for medical purposes",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tiles",
+   "count": 5743,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A store that sells tiles.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "flooring",
+   "count": 5461,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A shop which sells a variety of floorings",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "frozen_food",
+   "count": 5316,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A shop that mainly sells frozen food.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "doors",
+   "count": 5307,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A place that specializes in selling only or mainly doors.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hifi",
+   "count": 5188,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Shop selling high fidelity audio components",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shoe_repair",
+   "count": 5019,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A place where one may have shoes repaired or altered.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "water",
+   "count": 4937,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A shop focused on selling drinking water.",
+   "icon": "water",
+   "match": "name"
+  },
+  {
+   "value": "party",
+   "count": 4922,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Shop selling party supplies like decorations, invitations and costumes.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "erotic",
+   "count": 4880,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A shop selling erotic products such as sex toys, erotic lingerie, fetish clothing, safe sex products, erotic games and gifts, and pornographic films and magazines.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "religion",
+   "count": 4559,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A shop selling merchandise related to religion",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "estate_agent",
+   "count": 4481,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A shop which sells and/or rents property.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "frame",
+   "count": 4392,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A shop where you can buy frames, or bring artwork/pictures to be framed.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "swimming_pool",
+   "count": 4287,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A store that sells swimming pool equipment and supplies",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hairdresser_supply",
+   "count": 4203,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A shop where you can buy hairdressing supplies",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "video",
+   "count": 4004,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A shop that sells or rents out videos/DVDs",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "games",
+   "count": 3969,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Shop selling board games, card games, battle games, RPGs.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "leather",
+   "count": 3845,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A shop for products made of leather.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "food",
+   "count": 3725,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A shop selling food.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "weapons",
+   "count": 3496,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Shop focused on selling weapons like knives, guns, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "country_store",
+   "count": 3489,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A Country Store is a UK term for a shop selling rural supplies.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fuel",
+   "count": 3284,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop selling fuels.",
+   "icon": "fuel",
+   "match": "name"
+  },
+  {
+   "value": "pottery",
+   "count": 3080,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A place where earthenware, stoneware and porcelain and other ceramic ware are sold.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "boat",
+   "count": 3063,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A boat shop, may also offer further services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 3038,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Indicator that feature such as fuel station has no shop, nowadays generally not used.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fireplace",
+   "count": 2962,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop selling fireplaces.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "collector",
+   "count": 2934,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop that focuses on selling collector's items, like stamps, coins, action figures, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "window_blind",
+   "count": 2881,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop that sells window blinds.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "convenience;gas",
+   "count": 2863,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tool_hire",
+   "count": 2665,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop hiring out tools.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "radiotechnics",
+   "count": 2597,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Shop focused on selling electronic components, electrical products, radio measuring devices, supplies for radio and electronics.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "caravan",
+   "count": 2589,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A shop for caravans, motorhomes & similar recreational vehicles",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "household_linen",
+   "count": 2426,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A shop that sells household linen.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "glaziery",
+   "count": 2310,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Selling and installing glazing for windows and doors.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ice_cream",
+   "count": 2177,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "For places selling ice cream.",
+   "icon": "ice-cream",
+   "match": "name"
+  },
+  {
+   "value": "printing",
+   "count": 2174,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A shop for printing on specific supports.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "spices",
+   "count": 1986,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A shop selling spices",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "scuba_diving",
+   "count": 1963,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A shop that sells equipment for scuba diving and/or related accessories and services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "building_materials",
+   "count": 1904,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A place of business that sells building materials.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_phone_accessories",
+   "count": 1812,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop that primarily sells accessories for mobile phones.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pyrotechnics",
+   "count": 1791,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Shop selling consumer pyrotechnics: fireworks, firecrackers, sparklers etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "printer_ink",
+   "count": 1790,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop that sells or refills printer ink cartridges.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "nuts",
+   "count": 1700,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop selling raw edible seeds, nuts, dried fruits, pistachios, almonds, hazelnuts etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gold_buyer",
+   "count": 1491,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop that buys and possibly sells gold (and often other precious metals, jewelry, coins, or valuables).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "truck",
+   "count": 1455,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A dealer that primarily sells trucks (heavy goods vehicles).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "security",
+   "count": 1453,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Stores selling security equipment: surveillance cameras, firefighting equipment, alarm systems, warning systems, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "model",
+   "count": 1408,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop selling scale models.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "groundskeeping",
+   "count": 1399,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop selling groundskeeping equipment, equipment service and supplies for groundskeeping.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "power_tools",
+   "count": 1378,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Shop selling power tools.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "candles",
+   "count": 1366,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Shop focused on selling candles and candle accessories (holders, etc)",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hunting",
+   "count": 1345,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Shop where you can buy gun and hunting equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pasta",
+   "count": 1342,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Shop focused on selling (fresh) pasta, ravioli, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "honey",
+   "count": 1308,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop selling honey.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "vacuum_cleaner",
+   "count": 1281,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop that specialises in the sale of vacuum cleaners and associated products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "camera",
+   "count": 1261,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop mainly selling cameras and lenses.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "rice",
+   "count": 1247,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A shop that exclusively or mainly sells various varieties of rice grains (uncooked rice).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "water_sports",
+   "count": 1072,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop sells items for water sports activities.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tortilla",
+   "count": 1054,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop focused on selling tortillas to the public.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "photo_studio",
+   "count": 1001,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where you can walk in and have your photo taken.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plant_hire",
+   "count": 952,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop hiring out heavy equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hobby",
+   "count": 908,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "motorcycle_parts",
+   "count": 905,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place selling motorcycle parts, accessories, motor oil, chemicals, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "anime",
+   "count": 866,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop that sells anime, manga, clothes for cosplay and related items.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "truck_repair",
+   "count": 855,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop that repairs large trucks (HGVs).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "psychic",
+   "count": 786,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A business that offers to predict the future for hire: fortune-telling, tarot, palmistry, tea-leaf reading, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "trophy",
+   "count": 735,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop selling trophies, awards, plaques, medals",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wigs",
+   "count": 731,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop focused on selling wigs.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "catalogue",
+   "count": 695,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hvac",
+   "count": 662,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop selling equipment for heating, ventilation & air-conditioning.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wool",
+   "count": 660,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop selling wool / yarn for knitting.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fashion",
+   "count": 639,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Fashion shop",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "military_surplus",
+   "count": 571,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop selling used military equipment",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "energy",
+   "count": 529,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop selling equipment and supplies for generating energy, such as solar panels or butane cylinders.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "snack",
+   "count": 464,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop which sells snacks.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "haberdashery",
+   "count": 441,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Haberdashery - shop selling small articles for sewing, such as buttons, ribbons, zips.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "brewing_supplies",
+   "count": 428,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop selling ingredients and equipment for home brewing of beer and wine.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "esoteric",
+   "count": 427,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop selling esoteric paraphernalia such as crystals, pendants, books, incense, oils, etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ski",
+   "count": 421,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop that sells skis and/or related accessories and services",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "garden_furniture",
+   "count": 416,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Shop focused on selling garden furniture (sheds, outdoor tables, gates, fences, ...).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "piercing",
+   "count": 395,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tractor",
+   "count": 370,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A shop that sells tractors, agricultural and forestry machinery and/or related spare parts and services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "accessories",
+   "count": 332,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "safety_equipment",
+   "count": 325,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop focused on selling safety equipment (personal protection, workplace safety, and emergency preparedness).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car;car_repair",
+   "count": 319,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hookah",
+   "count": 312,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells hookahs and/or related accessories.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pest_control",
+   "count": 309,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A business selling goods to exterminate rats, insects etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "surf",
+   "count": 292,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling surf related items.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "trailer",
+   "count": 289,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells trailers, related accessories and services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shopping_centre",
+   "count": 286,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shopping centre: a collection of shops facing a parking lot",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "water_filter",
+   "count": 282,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A store that sells water filters equipment and supplies.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "windows",
+   "count": 274,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop which sells windows.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wood",
+   "count": 273,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where customers can buy wood for crafts or as a fuel.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "equestrian",
+   "count": 270,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop where you can buy riding equipment for rider, horse and stable.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "garden_machinery",
+   "count": 267,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling home garden machinery for use in landscaping and gardening.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "golf",
+   "count": 267,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Golf equipment shop.",
+   "icon": "golf",
+   "match": "name"
+  },
+  {
+   "value": "bbq",
+   "count": 263,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells barbeque grills and accessories.",
+   "icon": "bbq",
+   "match": "name"
+  },
+  {
+   "value": "nail_salon",
+   "count": 257,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ship_chandler",
+   "count": 253,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "shop selling ship-related equipment",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "vending_machine",
+   "count": 252,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Automated store, multiple vending machines",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cleaning_supplies",
+   "count": 233,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling cleaning products and equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "household",
+   "count": 230,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fan",
+   "count": 222,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling items for sports fans.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "workshop",
+   "count": 221,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "money_transfer",
+   "count": 219,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "skate",
+   "count": 216,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells skateboards and similar items.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "souvenir",
+   "count": 213,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=gift instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "camp",
+   "count": 205,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A convenience store for campers.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "auction_house",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "scooter",
+   "count": 194,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling scooters.",
+   "icon": "scooter",
+   "match": "name"
+  },
+  {
+   "value": "packaging",
+   "count": 191,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A store dedicated to providing a range of packaging materials and related products.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "knives",
+   "count": 182,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop which is selling primarily knives",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "insurance",
+   "count": 178,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling insurance services from one or more insurance carriers.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "furnace",
+   "count": 169,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "battery",
+   "count": 162,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop selling batteries.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "eggs",
+   "count": 158,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling primarily edible eggs.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plumbing",
+   "count": 157,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "atv",
+   "count": 156,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells ATVs (Quads) and related accessories and services.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "kitchenware",
+   "count": 151,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Like the less specific tag:shop=houseware, but for the kitchen.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wedding",
+   "count": 151,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "auction",
+   "count": 150,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shipping",
+   "count": 150,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "general_store",
+   "count": 149,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "tools",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells tools.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "orthopedics",
+   "count": 141,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Specialized retail establishment that offers products and services related to orthopedics.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "signs",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "glass",
+   "count": 138,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:craft=glaziery or tag:shop=glaziery instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "retail",
+   "count": 136,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "point_of_sale",
+   "count": 129,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "market",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tableware",
+   "count": 128,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bathroom",
+   "count": 127,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "handicraft",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "salon",
+   "count": 122,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=hairdresser or tag:shop=beauty instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shed",
+   "count": 121,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A store that sells sheds, including other types of storage sheds.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobility",
+   "count": 119,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "soap",
+   "count": 117,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "3d_printing",
+   "count": 114,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop printing 3D objects.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "builder",
+   "count": 110,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "business_machines",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop which sells or leases equipment such as photocopiers, printers, cash registers etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "dentures",
+   "count": 108,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop specialized in making and fitting dentures",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "medical",
+   "count": 108,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Medical store / medical house",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobility_scooter",
+   "count": 106,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling mobility scooters.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "spare_parts",
+   "count": 105,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Spare part shop",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "clothes;shoes",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "organic",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use key:organic in combination with a general key:shop instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fishmonger",
+   "count": 103,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gun",
+   "count": 103,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop which is selling primarily firearms.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "office_supplies",
+   "count": 103,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling office supplies, not limited to stationery.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fireworks",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=pyrotechnics instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "health",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=medical_supply or tag:amenity=pharmacy or tag:shop=herbalist or tag:shop=health_food or tag:shop=nutrition_supplements instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "heating",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling services or goods related to heating.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_industrial_equipment",
+   "count": 100,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where mobile industrial equipments are sold.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sunglasses",
+   "count": 98,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop focused on selling sunglasses.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "discount",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Unclear value not documenting what is sold in the store. Please use more specific key:shop value.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_recharge",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "towing",
+   "count": 91,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "boat_repair",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where you can get your boat repaired.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "chandler",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A chandler, or also ship chandler are shops or agents specialized in offering a wide range of services towards ships.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "local shop",
+   "count": 90,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "disused",
+   "count": 88,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "spa",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car_repair;car",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "microenterprises",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_home",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop for mobile-, or manufactured-homes.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "showroom",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "number_plate",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "electronics_repair",
+   "count": 83,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hairdresser;beauty",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "street_vendor",
+   "count": 81,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop without its own building. Using this tag is discouraged, use tag:street_vendor=yes instead, combined with the proper POI tagging.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plumber",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "shoes;clothes",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "olive_oil",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "canoe_hire",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place where you can rent a canoe.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "saloon",
+   "count": 78,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "junk_yard",
+   "count": 77,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Focusing and storage and destruction of old automobiles including selling of after market parts.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "charcoal",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "communication",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use a more appropriate tag.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "print",
+   "count": 76,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "conveneince_store",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cleaning",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "window_tinting",
+   "count": 74,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A business that provides window tinting",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "new_age",
+   "count": 73,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling New Age goods",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car_detail",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beauty;hairdresser",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "marine",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "photography",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=photo, tag:shop=camera or tag:craft=photographer instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "smartshop",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that specialises in the sale of psychoactive substances",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "firewood",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pharmacy",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "pharmacy",
+   "match": "name"
+  },
+  {
+   "value": "sign",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "yarn",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bakery;pastry",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bridal",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "stone",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "catering",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "motorsports",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling off-road, watercraft, and/or sports vehicles and related accessories",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bicycle_repair",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Deprecated, consider using tag:shop=bicycle + tag:service:bicycle:repair=yes instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "optician;hearing_aids",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "computer_repair",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "headshop",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that specialises in the sale of products used for consumption of cannabis",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fast_food",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fast-food",
+   "match": "name"
+  },
+  {
+   "value": "ice",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "builders_merchant",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car_service",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "golf_cart",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that primarily sells golf carts.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ironing",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wallpaper",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells wallpapers.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wellness",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wellness shop.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "metal",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "clock",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "industrial",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "folk_art",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "lumber",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "printer",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "winery",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:craft=winery or tag:shop=wine or tag:shop=alcohol + tag:drink:wine=retail instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beekeeping",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop to buy supplies for a beekeeper (apiarist).",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "agricultural_engines",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ceramics",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:shop=pottery instead.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "auctioneer",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beer",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "beer",
+   "match": "name"
+  },
+  {
+   "value": "christmas",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop which almost exclusively sells christmas decorations.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "garage",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gold",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "local_shop",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "commerce",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "wine_cellar",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "grossery",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "aquarium",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "aquarium",
+   "match": "name"
+  },
+  {
+   "value": "internet",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "office",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pool",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "coffee_roasting",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "dressmaker",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fence",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "name"
+  },
+  {
+   "value": "baking_supplies",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling ingredients and equipment for baking.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cement",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "comics",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "printshop",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "supplements",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "building_supplies",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "duty_free",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "money",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "convenience;alcohol",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "decoration",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plants",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "satellite_tv",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cake",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "nails",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "betel_quid",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "growshop",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that specialises in the sale of products used for cultivation of cannabis",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "machinery",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "textiles",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "flour",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "laundromat",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sweets",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sauna",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A company that sells saunas or sauna equipment and supplies.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "pond",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "snowmobile",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells snowmobiles and/or related accessories and services.",
+   "icon": "snowmobile",
+   "match": "name"
+  },
+  {
+   "value": "truck_parts",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling primarily truck parts",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "umbrella",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "gravestone",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "license_plates",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "marketplace",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "outdoor;hunting",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "upholstery",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "batteries",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beauty_supply",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hydroponics",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop primarily selling hydroponics supplies.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plumbing_supplies",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "service",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "taxi",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "taxi",
+   "match": "name"
+  },
+  {
+   "value": "watch",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "watch",
+   "match": "name"
+  },
+  {
+   "value": "books;stationery",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "coins",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "phone",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "plastic",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "forklift",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "oil",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "telecommunication;mobile_phone",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_phone;electronics",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "restaurant",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "restaurant",
+   "match": "name"
+  },
+  {
+   "value": "welding",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "agricultural_machinery",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "animal_feed",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "art_supplies",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "balloon",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop selling balloons.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "beach",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling various items for usage on a beach, e.g. inflatable rings, towels or swimwear.",
+   "icon": "beach",
+   "match": "name"
+  },
+  {
+   "value": "print_shop",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "sewing_machines",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "upholsterer",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "window_construction",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "advertising",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "barber",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cafe",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Almost certainly an incorrect value, likely shop=coffee or amenity=cafe was meant, maybe amenity=internet_cafe",
+   "icon": "cafe",
+   "match": "name"
+  },
+  {
+   "value": "candy",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "lawn_mower",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "coffee_machines",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "design",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "flag",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "milk",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "motorhome",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop that sells motor homes (RVs). Distinct from tag:shop=mobile_home, selling homes that become statically fixed.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "christmas_trees",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "concept_store",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "dog_grooming",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "juice",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "junk_yard;car_parts",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "leatherworking",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop for leather hides and leather crafting supplies etc.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "retails",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "roofing",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "blinds",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "car_repair;tyres",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "kitchen;bathroom_furnishing",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "maps",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling primarily maps.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "stairs",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop where you can purchase different kinds of stairs.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "warehouse",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "warehouse",
+   "match": "name"
+  },
+  {
+   "value": "bar",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bar",
+   "match": "name"
+  },
+  {
+   "value": "embroidery",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "flea_market",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "hat",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "minerals",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "newspaper",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "restaurant_supply",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "solar",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "timber",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "doors;glaziery",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "drugstore",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "newsagent;tobacco",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "tourism",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "weaver",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop which sells weavers.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "weighing_scales",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling weighing scales.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "free_flying",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Shop focused on selling free flying equipment.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fruit",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "interior_design",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cooking_utensils",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "equipment_rental",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fairtrade",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "farm_equipment",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "fitness_equipment",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "magic",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop selling equipment for magicians",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mortgage",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "packing",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "stamps",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "vintage",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "agriculture",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "angling",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "bedding",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "condo",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Sales centre for a residential real-estate development",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "cutlery",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "electrician",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "knitting",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "mobile_money_agent",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "outlet",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "popcorn",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "ski_rental",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "snacks",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shop which sells snacks.",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "swimming_pool_construction",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "van",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "vape",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  },
+  {
+   "value": "vulcanizing",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shop",
+   "match": "group"
+  }
+ ]
+}

@@ -1,0 +1,1406 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "craft",
+ "total": 3259,
+ "returned": 155,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "hardware",
+ "values": [
+  {
+   "value": "grinding_mill",
+   "count": 39171,
+   "fraction": 0.0994,
+   "inWiki": true,
+   "description": "A device that breaks solid materials into smaller pieces by grinding, crushing, or cutting. The aftermath is powdered product, not liquid extract like oil mill.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "carpenter",
+   "count": 21688,
+   "fraction": 0.055,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesperson who makes and installs wooden frames of buildings (structural walls, trusses, rafters, joists for floors and ceilings, etc.).",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "electronics_repair",
+   "count": 19253,
+   "fraction": 0.0488,
+   "inWiki": true,
+   "description": "Repair shops and service centres which provides repair of computers, phones, appliance etc.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "winery",
+   "count": 17819,
+   "fraction": 0.0452,
+   "inWiki": true,
+   "description": "A place where wine is produced",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "metal_construction",
+   "count": 17351,
+   "fraction": 0.044,
+   "inWiki": true,
+   "description": "Workplace or office of a person who work with metal. This applies to: planning, construction, trade, repair.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "photographer",
+   "count": 15766,
+   "fraction": 0.04,
+   "inWiki": true,
+   "description": "A workplace or office of a person who takes photographs using a camera.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "electrician",
+   "count": 15081,
+   "fraction": 0.0383,
+   "inWiki": true,
+   "description": "A person or company that works with electricity or electrical systems.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "hvac",
+   "count": 12899,
+   "fraction": 0.0327,
+   "inWiki": true,
+   "description": "A workplace or office of a person or company that install and maintain HVAC systems (Heating, Ventilating, and Air Conditioning).",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "plumber",
+   "count": 12538,
+   "fraction": 0.0318,
+   "inWiki": true,
+   "description": "A workplace or office of a skilled tradesperson who specializes in (drinking) water supply, sewage and drainage systems.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "brewery",
+   "count": 11711,
+   "fraction": 0.0297,
+   "inWiki": true,
+   "description": "A small establishment that makes beer by traditional methods.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "tailor",
+   "count": 10835,
+   "fraction": 0.0275,
+   "inWiki": true,
+   "description": "A place where clothing is made, repaired, or altered professionally, especially suits and men's clothing.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "caterer",
+   "count": 10776,
+   "fraction": 0.0273,
+   "inWiki": true,
+   "description": "A workplace or office of one who prepares customized meals for takeout, or provides prepared meals or supplies to a group at social gatherings",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sawmill",
+   "count": 10429,
+   "fraction": 0.0265,
+   "inWiki": true,
+   "description": "A sawmill is a facility where logs are cut into timber",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "shoemaker",
+   "count": 10245,
+   "fraction": 0.026,
+   "inWiki": true,
+   "description": "A place where shoes, boots, sandals, clogs and moccasins are created, repaired or altered to fit personal needs.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "window_construction",
+   "count": 9791,
+   "fraction": 0.0248,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesperson who constructs and installs windows.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "handicraft",
+   "count": 7815,
+   "fraction": 0.0198,
+   "inWiki": true,
+   "description": "A place where useful and decorative devices are made completely by hand or using only simple tools.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "gardener",
+   "count": 7696,
+   "fraction": 0.0195,
+   "inWiki": true,
+   "description": "A workplace or office of a garden designer or a landscape gardener.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "joiner",
+   "count": 7241,
+   "fraction": 0.0184,
+   "inWiki": true,
+   "description": "An artisan who builds things by joining pieces of wood, particularly furniture or ornamental work.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "stonemason",
+   "count": 6753,
+   "fraction": 0.0171,
+   "inWiki": true,
+   "description": "A place where rough pieces of rock are shaped into accurate geometrical shapes.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "dressmaker",
+   "count": 6700,
+   "fraction": 0.017,
+   "inWiki": true,
+   "description": "Dressmaker is a person who makes custom clothing for women, such as dresses, blouses, and evening gowns.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "confectionery",
+   "count": 6694,
+   "fraction": 0.017,
+   "inWiki": true,
+   "description": "A place where the set of food items that are rich in sugar, any one or type of which is called a confection is produced.",
+   "icon": "confectionery",
+   "match": "name"
+  },
+  {
+   "value": "painter",
+   "count": 6582,
+   "fraction": 0.0167,
+   "inWiki": true,
+   "description": "A workplace or office of a house painter, which is a tradesman responsible for the painting and decorating of buildings.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "glaziery",
+   "count": 6558,
+   "fraction": 0.0166,
+   "inWiki": true,
+   "description": "A place where residential, commercial, and artistic glass is selected, cut, installed, replaced, and removed.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "beekeeper",
+   "count": 6321,
+   "fraction": 0.016,
+   "inWiki": true,
+   "description": "The workplace of a beekeeper (apiarist).",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "roofer",
+   "count": 6195,
+   "fraction": 0.0157,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesman who is specialized in roof covering and sealing.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "builder",
+   "count": 5878,
+   "fraction": 0.0149,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesman who performs structural alterations and additions to buildings.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 5297,
+   "fraction": 0.0134,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "cleaning",
+   "count": 4973,
+   "fraction": 0.0126,
+   "inWiki": true,
+   "description": "Workplace or office of a person who cleans buildings, industrial facilities or windows.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "key_cutter",
+   "count": 4902,
+   "fraction": 0.0124,
+   "inWiki": true,
+   "description": "A place where keys can be duplicated from originals.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "upholsterer",
+   "count": 4814,
+   "fraction": 0.0122,
+   "inWiki": true,
+   "description": "A place where furniture, especially seats are provided with padding, springs, webbing, and fabric or leather covers.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "pottery",
+   "count": 3902,
+   "fraction": 0.0099,
+   "inWiki": true,
+   "description": "A place where earthenware, stoneware and porcelain and other ceramic ware is made by potters.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "blacksmith",
+   "count": 3843,
+   "fraction": 0.0097,
+   "inWiki": true,
+   "description": "A place where a blacksmith forges tools, horseshoes, etc. from iron.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "signmaker",
+   "count": 3409,
+   "fraction": 0.0086,
+   "inWiki": true,
+   "description": "A maker of signs, mainly for shops and other businesses.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "distillery",
+   "count": 3080,
+   "fraction": 0.0078,
+   "inWiki": true,
+   "description": "An establishment for distilling, especially for distilling alcoholic liquors.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "agricultural_engines",
+   "count": 2913,
+   "fraction": 0.0074,
+   "inWiki": true,
+   "description": "A workplace or office of a person who plans and construct engines and tools for agricultural use.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "jeweller",
+   "count": 2281,
+   "fraction": 0.0058,
+   "inWiki": true,
+   "description": "A place where necklaces, rings, brooches, earrings and bracelets and other personal adornments are created or repaired.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "locksmith",
+   "count": 2060,
+   "fraction": 0.0052,
+   "inWiki": true,
+   "description": "The workshop of a craftsman who installs or repairs locks and opens locked doors.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "tiler",
+   "count": 1960,
+   "fraction": 0.005,
+   "inWiki": true,
+   "description": "A workplace or office of a person who lays tiles on floors, swimming pools and such.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "watchmaker",
+   "count": 1943,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "A watchmaker is an artisan who makes and repairs watches. Today due to industrial production they mostly repair watches.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "photographic_laboratory",
+   "count": 1885,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "A place where photos taken on a film or digital images are transformed into a more permanent form, often on paper or plastic foil.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "printer",
+   "count": 1633,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A small printing business which produces published works such as newspapers, books, magazines, etc.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "bakery",
+   "count": 1629,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A workplace for fresh bakery goods. May have no shop or be combined with a shop.",
+   "icon": "bakery",
+   "match": "name"
+  },
+  {
+   "value": "floorer",
+   "count": 1483,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A workplace or office of a floorer or flooring contractor.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "clockmaker",
+   "count": 1461,
+   "fraction": 0.0037,
+   "inWiki": true,
+   "description": "A workplace or office of a clockmaker that is building, repairing or engraving clocks of all sorts.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "tinsmith",
+   "count": 1191,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "A person who makes and repairs things made of light-coloured metal, particularly tinware.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "welder",
+   "count": 1171,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sculptor",
+   "count": 974,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "The workplace of a sculptor.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "boatbuilder",
+   "count": 972,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "A workplace where boats are planned and constructed",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "scaffolder",
+   "count": 900,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesman who builds temporary structure used to support people and material in the construction or repair of buildings and other large structures.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "atelier",
+   "count": 856,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A place where visual artists work",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "plasterer",
+   "count": 833,
+   "fraction": 0.0021,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesman who works with plaster, such as forming a layer of plaster on an interior wall or plaster decorative moldings on ceilings or walls.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "oil_mill",
+   "count": 791,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A mill designed to crush or bruise oil-bearing seeds, such as linseed or peanuts, or other oil-rich vegetable material.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "bookbinder",
+   "count": 779,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A workplace for physically assembling a book from a number of sheets of paper.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "optician",
+   "count": 770,
+   "fraction": 0.002,
+   "inWiki": true,
+   "description": "A place where lenses for the correction of a person's vision are designed, fitted and dispensed.",
+   "icon": "optician",
+   "match": "name"
+  },
+  {
+   "value": "insulation",
+   "count": 739,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A workplace or office of a person who does thermal insulation in buildings.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "cabinet_maker",
+   "count": 723,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A person who makes fine wooden furniture",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "dental_technician",
+   "count": 611,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "A workplace for a dental technician who constructs custom-made restorative and dental appliances.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "saddler",
+   "count": 551,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A place where saddles or accessories for cars and boats are produced or repaired.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "chimney_sweeper",
+   "count": 509,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A workplace or office of a person who cleans chimneys for a living.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "carpet_layer",
+   "count": 484,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "A carpet layer is a tradesmen who specializes in laying carpets",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 471,
+   "fraction": 0.0012,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "print_shop",
+   "count": 427,
+   "fraction": 0.0011,
+   "inWiki": true,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "parquet_layer",
+   "count": 383,
+   "fraction": 0.001,
+   "inWiki": true,
+   "description": "A workplace or office of a parquet layer.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sun_protection",
+   "count": 372,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place where sun protection is made, repaired, or delivered for assembly, especially awnings and shutters.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "car_painter",
+   "count": 370,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A place specializing in painting cars.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "coffee_roaster",
+   "count": 311,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "musical_instrument",
+   "count": 297,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A craftsman creating musical instruments",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "furniture",
+   "count": 293,
+   "fraction": 0.0007,
+   "inWiki": false,
+   "description": "",
+   "icon": "furniture",
+   "match": "name"
+  },
+  {
+   "value": "printmaker",
+   "count": 287,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "A producer of fine art prints.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "embroiderer",
+   "count": 273,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Needlework or textile artist",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "cheese",
+   "count": 260,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Dedicated to the making of cheese.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sailmaker",
+   "count": 253,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A workshop of a sailmaker who cleans, repairs and makes sails.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "goldsmith",
+   "count": 250,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "The workplace of a person who forges things out of gold, especially jewelry.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "metal_works",
+   "count": 243,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "toolmaker",
+   "count": 242,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A workplace of a company that builds complex tools, machine tools, moulds, gauges,... .",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "luthier",
+   "count": 236,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "Workshop of a luthier, who makes or repairs stringed wooden musical instruments, such as lutes, violins, and guitars.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "electronics",
+   "count": 235,
+   "fraction": 0.0006,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "basket_maker",
+   "count": 218,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A person weaving baskets.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "turner",
+   "count": 217,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A workplace or office of a turner.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "photo_studio",
+   "count": 214,
+   "fraction": 0.0005,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "pest_control",
+   "count": 204,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A business that offers pest control services",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "interior_decorator",
+   "count": 197,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "Workplace or office of a person who does interior decoratoring.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "engraver",
+   "count": 196,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A workplace or office of an engraver.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "leather",
+   "count": 196,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A leatherworker; a person who makes things from leather.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "interior_work",
+   "count": 170,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Workplace of a person who builds/installs non-load-bearing interior walls, especially drywall.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "fence_maker",
+   "count": 167,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A workplace or office of a person or company specialized in manufacturing and installing fences.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "restoration",
+   "count": 167,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Restorer.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "computer",
+   "count": 155,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "glassblower",
+   "count": 150,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A person or company that blows bottles or other objects from molten glass.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "workshop",
+   "count": 138,
+   "fraction": 0.0004,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "mason",
+   "count": 135,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "car_repair",
+   "count": 132,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "",
+   "icon": "car-repair",
+   "match": "name"
+  },
+  {
+   "value": "ceiling",
+   "count": 132,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "stand_builder",
+   "count": 130,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A workplace of a company that builds stands/booths for fairs.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "printing",
+   "count": 120,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "door_construction",
+   "count": 119,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A workplace or office of a tradesperson who constructs and installs doors.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "heating_engineer",
+   "count": 116,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "photovoltaic",
+   "count": 114,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A workplace or office who installed or planned photovoltaic systems.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "organ_builder",
+   "count": 111,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Organ building is the profession of designing, building, restoring and maintaining pipe organs.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "laboratory",
+   "count": 108,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A laboratory.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "paver",
+   "count": 106,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "The workshop or office of a paver/paving contractor.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "beauty",
+   "count": 104,
+   "fraction": 0.0003,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "rigger",
+   "count": 103,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "The workplace of a person who sets up the rigging for sailboats and sailing ships (or possibly a person who works on ropes, booms, lifts, hoists and the like for a stage production).",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sewing",
+   "count": 99,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A craft related to sewing. This tag is too ambiguous. Consider using more specific tag instead.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "artist",
+   "count": 94,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "tatami",
+   "count": 93,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A workplace or office of an artisan for tatami mat.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "carpet_cleaner",
+   "count": 91,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A carpet cleaner is a tradesman who specializes in cleaning carpets",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "weaver",
+   "count": 83,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Workshop of a person producing something by weaving, may offer products for sale",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "shoemaker;key_cutter",
+   "count": 78,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "stove_fitter",
+   "count": 76,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A workplace/office of a person / company who designs and builds stoves / tiled stoves.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "excavation",
+   "count": 74,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A craft business for excavation, earthmoving, and haulage services in civil engineering.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "repair",
+   "count": 73,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "mobile_phone",
+   "count": 70,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "mobile-phone",
+   "match": "name"
+  },
+  {
+   "value": "hvac;plumber",
+   "count": 66,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "water_well_drilling",
+   "count": 65,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A craftsman or company who drill water wells.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "pastry",
+   "count": 64,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "elevator",
+   "count": 63,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Company specialized in installing elevators.",
+   "icon": "elevator",
+   "match": "name"
+  },
+  {
+   "value": "sharpening",
+   "count": 57,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "shoe_repair",
+   "count": 57,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "confectionary",
+   "count": 53,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "woodworking",
+   "count": 53,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "graphic_design",
+   "count": 51,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "basket_weaver",
+   "count": 49,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "contractor",
+   "count": 49,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "glass",
+   "count": 49,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "juice_bottler",
+   "count": 49,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sweep",
+   "count": 49,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "concrete",
+   "count": 48,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "embroidery",
+   "count": 46,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "plumber;hvac",
+   "count": 46,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "butcher",
+   "count": 44,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "clothes_mending",
+   "count": 42,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A place where clothing is mended (repaired) or altered professionally.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "landscaper",
+   "count": 42,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "piano_tuner",
+   "count": 42,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A piano tuner or technician. A professional that tunes, regulates and makes the maintenance of pianos. Most of them repair simple problems and some restore a whole piano.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "arborist",
+   "count": 39,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "art",
+   "count": 38,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "key_cutter;shoemaker",
+   "count": 36,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "mechanic",
+   "count": 35,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A mechanic.",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "bicycle",
+   "count": 34,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "bicycle",
+   "match": "name"
+  },
+  {
+   "value": "electrician;plumber",
+   "count": 33,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "cider",
+   "count": 32,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "taxidermy",
+   "count": 32,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A workplace or office of a taxidermist who creates taxidermy mounts",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "art_painter",
+   "count": 31,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "furniture_maker",
+   "count": 31,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "interior_design",
+   "count": 31,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "brickmaker",
+   "count": 29,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "soap",
+   "count": 29,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "dairy",
+   "count": 28,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "engineering",
+   "count": 28,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "sake",
+   "count": 28,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "varnisher",
+   "count": 27,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "construction_company",
+   "count": 26,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "grinder",
+   "count": 26,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "appliance_repair",
+   "count": 25,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  },
+  {
+   "value": "stained_glass",
+   "count": 25,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "hardware",
+   "match": "group"
+  }
+ ]
+}

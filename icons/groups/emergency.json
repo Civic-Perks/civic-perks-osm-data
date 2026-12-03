@@ -1,0 +1,785 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "emergency",
+ "total": 558,
+ "returned": 86,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "emergency-phone",
+ "values": [
+  {
+   "value": "fire_hydrant",
+   "count": 2587587,
+   "fraction": 0.7501,
+   "inWiki": true,
+   "description": "An active fire protection measure, and a source of water provided in most urban, suburban, and rural areas with municipal water service to enable fire fighters to tap into the municipal water supply to assist in extinguishing a fire.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "access_point",
+   "count": 195632,
+   "fraction": 0.0567,
+   "inWiki": true,
+   "description": "A sign number which can be used to define your current position in case of an emergency",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "defibrillator",
+   "count": 181020,
+   "fraction": 0.0525,
+   "inWiki": true,
+   "description": "Defibrillator (AED), an external and portable electronic device that diagnoses and can correct arrhythmia of the heart automatically.",
+   "icon": "defibrillator",
+   "match": "name"
+  },
+  {
+   "value": "yes",
+   "count": 138460,
+   "fraction": 0.0401,
+   "inWiki": true,
+   "description": "Indicates either that a road is accessible to emergency vehicles or that a hospital is equipped to deal with emergencies.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "phone",
+   "count": 74683,
+   "fraction": 0.0216,
+   "inWiki": true,
+   "description": "An emergency telephone is a phone that anyone can use to contact an emergency service.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "water_tank",
+   "count": 44688,
+   "fraction": 0.013,
+   "inWiki": true,
+   "description": "A large water basin or tank for a fire department to take water.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "siren",
+   "count": 26326,
+   "fraction": 0.0076,
+   "inWiki": true,
+   "description": "A loud noise maker, such as an air raid siren or a tornado siren.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "assembly_point",
+   "count": 23226,
+   "fraction": 0.0067,
+   "inWiki": true,
+   "description": "A designated (safe) place where people can gather or must report to during an emergency or a fire drill.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_extinguisher",
+   "count": 21499,
+   "fraction": 0.0062,
+   "inWiki": true,
+   "description": "An active fire protection device used to extinguish or control small fires, often in emergency situations.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "designated",
+   "count": 21205,
+   "fraction": 0.0061,
+   "inWiki": true,
+   "description": "An emergency access road",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "suction_point",
+   "count": 20254,
+   "fraction": 0.0059,
+   "inWiki": true,
+   "description": "A preferred point to pump water off a river or other waters for a fire department.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 19116,
+   "fraction": 0.0055,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "life_ring",
+   "count": 16846,
+   "fraction": 0.0049,
+   "inWiki": true,
+   "description": "A floating ring to throw out to someone who is struggling in water.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "ambulance_station",
+   "count": 16488,
+   "fraction": 0.0048,
+   "inWiki": true,
+   "description": "An ambulance station is a structure or other area set aside for storage of ambulance vehicles, medical equipment, personal protective equipment, and other medical supplies.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_hose",
+   "count": 7504,
+   "fraction": 0.0022,
+   "inWiki": true,
+   "description": "A high-pressure hose used to carry water or other fire retardant (such as foam) to a fire to extinguish it.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_water_pond",
+   "count": 6532,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A man made or natural pond with water for a fire department.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard",
+   "count": 6415,
+   "fraction": 0.0019,
+   "inWiki": true,
+   "description": "A place where a lifeguard is on duty",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_service_inlet",
+   "count": 5248,
+   "fraction": 0.0015,
+   "inWiki": true,
+   "description": "An inlet that allows the fire brigade to pump water into a building.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "landing_site",
+   "count": 4711,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "Preselected flat area for a helicopter to land in an emergency situation",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "emergency_ward_entrance",
+   "count": 4194,
+   "fraction": 0.0012,
+   "inWiki": true,
+   "description": "The entrance to an emergency ward.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "disaster_response",
+   "count": 3210,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "A station where equipment and volunteers/paid members are based to work in an area affected by a natural or anthropogenic disaster.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "destination",
+   "count": 3052,
+   "fraction": 0.0009,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "disaster_help_point",
+   "count": 2486,
+   "fraction": 0.0007,
+   "inWiki": true,
+   "description": "Marks places using as disaster help points.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_alarm_box",
+   "count": 2208,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A device used for notifying a fire department of a fire.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "drinking_water",
+   "count": 2000,
+   "fraction": 0.0006,
+   "inWiki": true,
+   "description": "A facility that provides drinking water in emergency situations",
+   "icon": "drinking-water",
+   "match": "name"
+  },
+  {
+   "value": "psap",
+   "count": 1715,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "first_aid_kit",
+   "count": 1282,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A collection of supplies and equipment that is used to give medical treatment.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "mountain_rescue",
+   "count": 1131,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A mountain rescue base for a team providing search and rescue services in mountainous environments.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_lookout",
+   "count": 1035,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A location used for fire spotting.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "water_rescue",
+   "count": 949,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A water search and rescue station, with rescues carried out by boats or other means.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "official",
+   "count": 713,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "ladder_site",
+   "count": 630,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "An installation area for fire engines.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_detection_system",
+   "count": 540,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "slipway",
+   "count": 388,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Places that can be used as slipway in an emergency, including places that are not usually used as slipways.",
+   "icon": "slipway",
+   "match": "name"
+  },
+  {
+   "value": "fire_hydrant_sign",
+   "count": 379,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A sign for fire hydrants",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "air_rescue_service",
+   "count": 362,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An air rescue service station.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "dry_riser_inlet",
+   "count": 358,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "control_centre",
+   "count": 328,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Public Safety Answering Point.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "bleed_control_kit",
+   "count": 315,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A box containing materials to staunch emergency bleeding.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "key_depot",
+   "count": 304,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Storage of a master key for the fire department.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "first_aid",
+   "count": 180,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A first aid facility.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "exit",
+   "count": 156,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "evacuation_centre",
+   "count": 144,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard_tower",
+   "count": 140,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:emergency=lifeguard + tag:lifeguard=tower instead.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "water_rescue_station",
+   "count": 132,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using of this tag is discouraged, use tag:emergency=water_rescue or tag:emergency=lifeguard instead.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "helisign",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Text markings used to identify ground features from the air.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "Rekomendasi Titik Pengungsian",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rekomendasi titik pengungsian",
+   "count": 109,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard_base",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_flapper",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wildland firefighting tool also called a swatter or a beater. It is designed for extinguishing minor fires in rural areas such as heaths.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_station",
+   "count": 101,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fire-station",
+   "match": "name"
+  },
+  {
+   "value": "rescue_equipment",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "throw_bag",
+   "count": 92,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A rope in a bag to throw out to someone who is struggling in water.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "marine_rescue",
+   "count": 86,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_equipment",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A container or trailer with fire fighting equipment in a suburban and forest border area",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rescue_box",
+   "count": 80,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A box in a mountain or wilderness area, containing a stretcher and first-aid materials",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_alarm_control_panel",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "shower",
+   "count": 79,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A shower for use in emergency situations",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_monitor",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "lifeboat_station",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:emergency=water_rescue instead.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "alarm",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_hydrant к-500",
+   "count": 65,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "water_tower",
+   "count": 61,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rescue_ladder",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "shelter",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "shelter",
+   "match": "name"
+  },
+  {
+   "value": "fire_point_stand",
+   "count": 52,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Fire point stand (fire cabinet) presents on the territory of any enterprise and public place. It's often equipped with one or two carbon dioxide type fire extinguishers, pike pole, shovel, bar, fire-arresting sheet, hatchet, and buckets.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_truck",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "coast_guard",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Coast guard, see also amenity=coast_guard",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "portable_altitude_chamber",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "ses_station",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_sand_bin",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A fire sand storage bin designed for the bulk storage of fire sand.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rescue_beacon",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "train_stop",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "generator",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "lifeguard_platform",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rekomendasi titik pendaratan helikopter",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "police",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "police",
+   "match": "name"
+  },
+  {
+   "value": "standpipe",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A standpipe without a Siamese connection.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "water-distribution-site",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_control_system",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "private",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "Rekomendasi Titik Pendaratan Helikopter",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "rescue_buoy",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A floating buoy to throw out to someone who is struggling in water.",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "map",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "no_fire_equipment",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  },
+  {
+   "value": "fire_service",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "emergency-phone",
+   "match": "group"
+  }
+ ]
+}

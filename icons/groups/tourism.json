@@ -1,0 +1,560 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "tourism",
+ "total": 1387,
+ "returned": 61,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "attraction",
+ "values": [
+  {
+   "value": "information",
+   "count": 1543254,
+   "fraction": 0.3723,
+   "inWiki": true,
+   "description": "Information for tourists and visitors, including information offices",
+   "icon": "information",
+   "match": "name"
+  },
+  {
+   "value": "hotel",
+   "count": 457160,
+   "fraction": 0.1103,
+   "inWiki": true,
+   "description": "Hotel – an establishment that provides paid lodging.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "artwork",
+   "count": 376729,
+   "fraction": 0.0909,
+   "inWiki": true,
+   "description": "A public piece of art.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "viewpoint",
+   "count": 267207,
+   "fraction": 0.0645,
+   "inWiki": true,
+   "description": "A place worth visiting, often high, with a good view of surrounding countryside or notable buildings.",
+   "icon": "viewpoint",
+   "match": "name"
+  },
+  {
+   "value": "attraction",
+   "count": 256570,
+   "fraction": 0.0619,
+   "inWiki": true,
+   "description": "An object of interest for a tourist, or a purpose-built tourist attraction",
+   "icon": "attraction",
+   "match": "name"
+  },
+  {
+   "value": "guest_house",
+   "count": 201775,
+   "fraction": 0.0487,
+   "inWiki": true,
+   "description": "Accommodation smaller than a hotel and typically owner-operated, such as bed&breakfasts etc.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "picnic_site",
+   "count": 169637,
+   "fraction": 0.0409,
+   "inWiki": true,
+   "description": "A locality that is suitable for outdoors eating, with facilities to aid a picnic such as tables and benches.",
+   "icon": "picnic-site",
+   "match": "name"
+  },
+  {
+   "value": "camp_site",
+   "count": 159337,
+   "fraction": 0.0384,
+   "inWiki": true,
+   "description": "An area where people can camp overnight using tents, camper vans, or caravans.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "camp_pitch",
+   "count": 147315,
+   "fraction": 0.0355,
+   "inWiki": true,
+   "description": "A tent or caravan pitch location within a campsite or caravan site.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "chalet",
+   "count": 113747,
+   "fraction": 0.0274,
+   "inWiki": true,
+   "description": "A holiday cottage with self-contained cooking and bathroom facilities.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "museum",
+   "count": 112196,
+   "fraction": 0.0271,
+   "inWiki": true,
+   "description": "A museum: an institution with exhibitions on scientific, historical, cultural topics",
+   "icon": "museum",
+   "match": "name"
+  },
+  {
+   "value": "apartment",
+   "count": 92506,
+   "fraction": 0.0223,
+   "inWiki": true,
+   "description": "A furnished apartment or flat with cooking and bathroom facilities that can be rented for holiday vacations.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "hostel",
+   "count": 63010,
+   "fraction": 0.0152,
+   "inWiki": true,
+   "description": "Cheap accommodation with shared bedrooms.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "motel",
+   "count": 49732,
+   "fraction": 0.012,
+   "inWiki": true,
+   "description": "Short term accommodation, particularly for people travelling by car.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "caravan_site",
+   "count": 36221,
+   "fraction": 0.0087,
+   "inWiki": true,
+   "description": "A place where you can stay in a caravan overnight or for longer periods.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "gallery",
+   "count": 22895,
+   "fraction": 0.0055,
+   "inWiki": true,
+   "description": "An area or building that displays a variety of visual art exhibitions.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "wilderness_hut",
+   "count": 17165,
+   "fraction": 0.0041,
+   "inWiki": true,
+   "description": "A remote building, typically unserviced, providing temporary shelter and sleeping accommodation.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "alpine_hut",
+   "count": 14104,
+   "fraction": 0.0034,
+   "inWiki": true,
+   "description": "A remote building located in the mountains intended to provide board and lodging.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "theme_park",
+   "count": 11212,
+   "fraction": 0.0027,
+   "inWiki": true,
+   "description": "An amusement park where entertainment is provided by rides, games, concessions.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 9962,
+   "fraction": 0.0024,
+   "inWiki": true,
+   "description": "A general tourist attraction.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "zoo",
+   "count": 9331,
+   "fraction": 0.0023,
+   "inWiki": true,
+   "description": "A zoological garden, where animals are confined for viewing by the public.",
+   "icon": "zoo",
+   "match": "name"
+  },
+  {
+   "value": "aquarium",
+   "count": 1722,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "A facility with living aquatic animals for public viewing.",
+   "icon": "aquarium",
+   "match": "name"
+  },
+  {
+   "value": "trail_riding_station",
+   "count": 1612,
+   "fraction": 0.0004,
+   "inWiki": true,
+   "description": "Offers temporary accommodation for guest horses and usually also for riders.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "checkpoint",
+   "count": 1096,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "cabin",
+   "count": 882,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 698,
+   "fraction": 0.0002,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "hunting_lodge",
+   "count": 673,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Small country property specifically used for organising hunting parties or small cabin used by hunters during hunting trips.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "wine_cellar",
+   "count": 673,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A wine cellar, a storage room for wine in bottles or barrels.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "lean_to",
+   "count": 440,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "giant_furniture",
+   "count": 436,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "resort",
+   "count": 322,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:leisure=resort or tag:leisure=beach_resort or tag:tourism=hotel instead.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "picnic_table",
+   "count": 222,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "spa_resort",
+   "count": 176,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "An establishment offering relaxing treatment for health and beauty, the types that are called spa-treatments. Should involve some kind of bathing.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "disused_camp_site",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "nature_centre",
+   "count": 151,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "holiday_village",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A holiday resort offering (chalet) accommodation, shopping, entertainment, and other amenities.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "winery",
+   "count": 145,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Deprecated, please use tag:craft=winery, tag:shop=wine, tag:industrial=winery or tag:shop=alcohol.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "register",
+   "count": 142,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "guest_house;apartment",
+   "count": 139,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "photopoint",
+   "count": 124,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A place specifically located or designed for tourists to take photos.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "ruins",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 71,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "hanami",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "tours",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Type of guided tours offered for tourists and visitors.",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "hut",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "park",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "park",
+   "match": "name"
+  },
+  {
+   "value": "rv_pitch",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "apartments",
+   "count": 58,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "valley",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "camp_lodging",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "exhibit",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "hotel;motel",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "holiday_park",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "monument",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "monument",
+   "match": "name"
+  },
+  {
+   "value": "narrow_gauge_railway",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "self_catering",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "memorial",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "preserved_railway",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "map;guidepost",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  },
+  {
+   "value": "tower",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "attraction",
+   "match": "group"
+  }
+ ]
+}

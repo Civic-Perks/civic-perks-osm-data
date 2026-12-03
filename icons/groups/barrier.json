@@ -1,0 +1,2090 @@
+{
+ "schema": "civic-perks.osm-icons/group/1",
+ "key": "barrier",
+ "total": 2580,
+ "returned": 231,
+ "truncated": true,
+ "minimumCount": 25,
+ "fallback": "fence",
+ "values": [
+  {
+   "value": "fence",
+   "count": 9850220,
+   "fraction": 0.2816,
+   "inWiki": true,
+   "description": "A freestanding structure designed to restrict or prevent movement across a boundary, generally distinguished from a wall by the lightness of its construction.",
+   "icon": "fence",
+   "match": "name"
+  },
+  {
+   "value": "gate",
+   "count": 6881891,
+   "fraction": 0.1967,
+   "inWiki": true,
+   "description": "A section in a wall or fence which can be opened to allow access.",
+   "icon": "gate",
+   "match": "name"
+  },
+  {
+   "value": "wall",
+   "count": 6305955,
+   "fraction": 0.1802,
+   "inWiki": true,
+   "description": "A freestanding structure, designed to restrict or prevent movement across a boundary, typically made from solid brick, concrete or rocks, and almost always built so that it is opaque to vision.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "hedge",
+   "count": 4442784,
+   "fraction": 0.127,
+   "inWiki": true,
+   "description": "A line of closely spaced shrubs and tree species, which form a barrier or mark the boundary of an area.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "kerb",
+   "count": 3243229,
+   "fraction": 0.0927,
+   "inWiki": true,
+   "description": "A stone edging to a pavement or raised path.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bollard",
+   "count": 1047259,
+   "fraction": 0.0299,
+   "inWiki": true,
+   "description": "One or more solid (usually concrete or metal) pillar(s) used to control traffic.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "retaining_wall",
+   "count": 745881,
+   "fraction": 0.0213,
+   "inWiki": true,
+   "description": "A linear structure that holds back soil or rock. Lower side is right (direction of OSM way).",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "lift_gate",
+   "count": 594524,
+   "fraction": 0.017,
+   "inWiki": true,
+   "description": "A bar or pole pivoted (rotates upwards to open) in such a way as to allow the boom to block vehicular access through a controlled point.",
+   "icon": "lift-gate",
+   "match": "name"
+  },
+  {
+   "value": "guard_rail",
+   "count": 238838,
+   "fraction": 0.0068,
+   "inWiki": true,
+   "description": "A rail, typically metal, designed to keep vehicles within their roadway and prevent collisions or runaways. Right side faces outward. In iD, the \"poles\" on the left mark the protected side, and the smooth right side goes toward traffic.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "block",
+   "count": 218706,
+   "fraction": 0.0063,
+   "inWiki": true,
+   "description": "One or more large immobile block(s) usually barring free access along a way.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "yes",
+   "count": 159378,
+   "fraction": 0.0046,
+   "inWiki": true,
+   "description": "Unspecified barrier. If possible, use a more specific value.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cycle_barrier",
+   "count": 155657,
+   "fraction": 0.0044,
+   "inWiki": true,
+   "description": "A barrier along a path that slows or prevents access for bicycle users.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "swing_gate",
+   "count": 133939,
+   "fraction": 0.0038,
+   "inWiki": true,
+   "description": "A gate consisting of a bar or pole pivoted (rotates sidewards to open) in such a way as to allow the boom to block vehicular access through a controlled point.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "entrance",
+   "count": 103721,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "An opening or gap in a barrier.",
+   "icon": "entrance",
+   "match": "name"
+  },
+  {
+   "value": "stile",
+   "count": 103444,
+   "fraction": 0.003,
+   "inWiki": true,
+   "description": "A structure which provides people a passage through or over a boundary via steps, ladders or narrow gaps.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cattle_grid",
+   "count": 98132,
+   "fraction": 0.0028,
+   "inWiki": true,
+   "description": "A hole in the road surface covered in a series of bars that allow wheeled vehicles but not animals to cross.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "ditch",
+   "count": 88007,
+   "fraction": 0.0025,
+   "inWiki": true,
+   "description": "A ditch or a trench is a long and narrow man-made barrier dug in the ground to prevent access to the other side.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "toll_booth",
+   "count": 64112,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A place where a road usage toll or fee is collected.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "city_wall",
+   "count": 62488,
+   "fraction": 0.0018,
+   "inWiki": true,
+   "description": "A fortification used to defend settlements in ancient to modern times.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wicket_gate",
+   "count": 60856,
+   "fraction": 0.0017,
+   "inWiki": true,
+   "description": "A pedestrian door or gate built into a wall or fence near or within a larger gate.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "kissing_gate",
+   "count": 49197,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A type of gate where you have to go into an enclosure and open a gate to get through.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "chain",
+   "count": 48487,
+   "fraction": 0.0014,
+   "inWiki": true,
+   "description": "A chain used to prevent motorised vehicles.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "jersey_barrier",
+   "count": 45918,
+   "fraction": 0.0013,
+   "inWiki": true,
+   "description": "A barrier made of heavy prefabricated blocks.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "height_restrictor",
+   "count": 28928,
+   "fraction": 0.0008,
+   "inWiki": true,
+   "description": "A height restrictor which prevents access of vehicles higher than a set limit.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "turnstile",
+   "count": 17724,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A turnstile, a passage on foot designed to allow one person at a time to pass",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sliding_gate",
+   "count": 16972,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A section in a wall or fence which slides or rolls to the side to allow access (note: barrier=gate is the standard tagging for such objects, this tag is used primarily by Grab employees).",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "handrail",
+   "count": 16619,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A rail designed to be grasped by the hand so as to provide stability or support.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "log",
+   "count": 16379,
+   "fraction": 0.0005,
+   "inWiki": true,
+   "description": "A log blocking access.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "hampshire_gate",
+   "count": 10255,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A section of wire fence which can be removed temporarily.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "border_control",
+   "count": 9636,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "A control point at an international border between two countries.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "planter",
+   "count": 9415,
+   "fraction": 0.0003,
+   "inWiki": true,
+   "description": "Boxes and other structures, which typically contain plants for decoration, acting as a barrier.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "avalanche_protection",
+   "count": 7419,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A feature to protect from avalanches or to keep them from going off.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "debris",
+   "count": 6969,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "Debris blocking a road",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "rope",
+   "count": 6678,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A flexible barrier made of rope.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sally_port",
+   "count": 6385,
+   "fraction": 0.0002,
+   "inWiki": true,
+   "description": "A secure, controlled entryway to a fortification or prison.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "embankment",
+   "count": 4274,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "full-height_turnstile",
+   "count": 4256,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A full-height turnstile.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "door",
+   "count": 3648,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "berm",
+   "count": 3605,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A berm is a level space, shelf, or raised barrier (usually made of compacted soil) separating two areas.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "line",
+   "count": 3274,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "field_boundary",
+   "count": 3181,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cable_barrier",
+   "count": 3042,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A road side or median barrier made of steel wire ropes mounted on weak posts.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "traffic_island",
+   "count": 2764,
+   "fraction": 0.0001,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wire_fence",
+   "count": 2764,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "Using this tag is discouraged, use tag:barrier=fence + tag:fence_type=wire instead.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bump_gate",
+   "count": 2426,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A drive-through gate used in rural areas to provide a barrier to livestock that does not require the driver to exit the vehicle.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "step",
+   "count": 2286,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An individual step.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bar",
+   "count": 2054,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A fixed horizontal bar which blocks motor vehicles.",
+   "icon": "bar",
+   "match": "name"
+  },
+  {
+   "value": "tank_trap",
+   "count": 1962,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A static anti-tank obstacle.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "collision_protection",
+   "count": 1945,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A feature intended to protect an area or an object from being hit by vehicles.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "barrier_board",
+   "count": 1884,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "A barrier board to restrict the passage of a way or to block off an area.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "no",
+   "count": 1852,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "This tag is deprecated, use tag:fenced=no or tag:barrier=entrance instead.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "coupure",
+   "count": 1810,
+   "fraction": 0.0001,
+   "inWiki": true,
+   "description": "An opening in a (flood)wall or levee (dyke) for a road or railway. Closable in case of flooding.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "motorcycle_barrier",
+   "count": 1612,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barrier along a path preventing access by motorcycles.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sliding_beam",
+   "count": 1576,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A horizontal bar that blocks access through a controlled point and slides aside to allow moving.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "rock",
+   "count": 1484,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "floating_boom",
+   "count": 1476,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barrier designed to float on the surface of a waterbody.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "parking_bumper",
+   "count": 1258,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A special kerb setting a wheel stop position for parked cars.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "property_boundary",
+   "count": 1253,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "spikes",
+   "count": 1058,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Spikes on the ground preventing unauthorized access.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "stone",
+   "count": 1029,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "furrow",
+   "count": 989,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "tyres",
+   "count": 838,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A crash barrier made from tyres stacked on top of each other, commonly found at motor racing circuits.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bus_trap",
+   "count": 837,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A short section of the roadway where there is a deep dip in the middle to prevent passage by some traffic.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sump_buster",
+   "count": 818,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barrier to stop cars (two tracked vehicles with less than a certain ground clearance and width between tracks).",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wood_fence",
+   "count": 731,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "slide_gate",
+   "count": 729,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "horse_stile",
+   "count": 726,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A horse stile allows pedestrians and horses to cross a gap through a fence",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "shelf",
+   "count": 622,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "horse_jump",
+   "count": 580,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Artificially placed obstacle for horse riders in the countryside.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "railing",
+   "count": 574,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "tree",
+   "count": 537,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fallen_tree",
+   "count": 520,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "net",
+   "count": 484,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "footgate",
+   "count": 480,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "dry_bush",
+   "count": 438,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "garden boundary",
+   "count": 425,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "construction",
+   "count": 421,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "construction",
+   "match": "name"
+  },
+  {
+   "value": "snow_fence",
+   "count": 400,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "parking_lock",
+   "count": 393,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A foldable barrier, usually a U-shaped metal tube, which prevents unauthorized parking when folded up.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "trench",
+   "count": 371,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "water_gate",
+   "count": 367,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wedge",
+   "count": 358,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wedge-shaped barrier that rises out of the ground to block traffic.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "unknown",
+   "count": 328,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "delineator_kerb",
+   "count": 327,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Low linear barrier usually made of concrete or plastic hindering crossing by wheeled vehicles.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "perceived",
+   "count": 324,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "barricade",
+   "count": 321,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barricade of a type used for temporary control of vehicle traffic, used to close or block a road.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "metal_bow",
+   "count": 286,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "earth_bank",
+   "count": 279,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "proposed",
+   "count": 268,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "windfall",
+   "count": 242,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "delineators",
+   "count": 234,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A barrier made of plastic/rubber posts, common on one-way two-lane roads where overtaking is prohibited, or on busy roads to prevent forbidden turns or parking along the curb.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "median",
+   "count": 224,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "avalanche_barrier",
+   "count": 223,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "steeplechase_jump",
+   "count": 223,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "Obstacle for horses in steeplechases.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wicked_gate",
+   "count": 220,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "checkpoint",
+   "count": 217,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "attenuator",
+   "count": 208,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "flowerpot",
+   "count": 204,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "earthworks",
+   "count": 199,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "lock_gate",
+   "count": 193,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "barrier",
+   "count": 189,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "barrier",
+   "match": "name"
+  },
+  {
+   "value": "lych_gate",
+   "count": 186,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A gate covered by a roof at the entrance to a churchyard or cemetery.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pole",
+   "count": 181,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "trellis",
+   "count": 171,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "mound",
+   "count": 168,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "armadillo",
+   "count": 155,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A small, mountable bump often used to separate cycle lanes or keep traffic out of neutral areas.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "overgrown",
+   "count": 146,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "median_strip",
+   "count": 138,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "underground_wall",
+   "count": 134,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "boulder",
+   "count": 131,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "chicane",
+   "count": 130,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "parking_lane",
+   "count": 126,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate;kissing_gate",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "obstacle",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "rocks",
+   "count": 125,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "central_reservation",
+   "count": 118,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "separate",
+   "count": 116,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "steps",
+   "count": 111,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cliff",
+   "count": 108,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "edging",
+   "count": 107,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "electric_cattle_gate",
+   "count": 104,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wood",
+   "count": 99,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "stones",
+   "count": 97,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wall;fence",
+   "count": 96,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wire",
+   "count": 94,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "blocks",
+   "count": 89,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "traffic_beacon",
+   "count": 87,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "noise_barrier",
+   "count": 85,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "*",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "slope",
+   "count": 82,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pipe",
+   "count": 75,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "hekomheining",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "v_stile",
+   "count": 72,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "chain_link",
+   "count": 70,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gap",
+   "count": 69,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sign",
+   "count": 68,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "haha",
+   "count": 67,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A recessed retaining wall with a grassy ditch on one side.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "scrub",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "track_break",
+   "count": 66,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate;stile",
+   "count": 64,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "forest_boundary",
+   "count": 63,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pipeline",
+   "count": 62,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "f",
+   "count": 60,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "flood_bank",
+   "count": 59,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate;entrance",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "ramp",
+   "count": 57,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "grass",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "shark_net",
+   "count": 56,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "step_over",
+   "count": 55,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "boulders",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fenced",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "flood_gate",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "knee_rail",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "snow_trap",
+   "count": 54,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "rampart",
+   "count": 53,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate;lift_gate",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "palisade",
+   "count": 51,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "dragons_teeth",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "logs",
+   "count": 50,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bank",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bank",
+   "match": "name"
+  },
+  {
+   "value": "cattle_grid;gate",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "swing_gate;entrance",
+   "count": 49,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "retaining_wall;fence",
+   "count": 48,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "wa",
+   "count": 47,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "windthrow",
+   "count": 46,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "column",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "drop",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fence;wall",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "floodgate",
+   "count": 45,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "seperate",
+   "count": 44,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "heap",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "railings",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "squeeze",
+   "count": 43,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "boardwalk",
+   "count": 42,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "checkout",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "sliding gate",
+   "count": 41,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cattle_grid;swing_gate",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "dam",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "dam",
+   "match": "name"
+  },
+  {
+   "value": "h",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pen",
+   "count": 40,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "chevron_lines",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pengate",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "traffic_cones",
+   "count": 39,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "pillar",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "seats",
+   "count": 38,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bag_check",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "buoy",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate;cattle_grid",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "lift_gate;gate",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "metal",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "washout",
+   "count": 37,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "crash_attenuator",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fence;hedge",
+   "count": 36,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "flood_wall",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "hedge_bank",
+   "count": 35,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "breakwater",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fenced_wall",
+   "count": 34,
+   "fraction": 0,
+   "inWiki": true,
+   "description": "A wall with a fence on top of it.",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bund",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "ticket_barrier",
+   "count": 33,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "floating",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fosse",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "garden_bed",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "gate:closed",
+   "count": 32,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "customs_control",
+   "count": 31,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "concrete_barrier",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fance",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "rail",
+   "count": 30,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "rail",
+   "match": "name"
+  },
+  {
+   "value": "afc_gate",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "city_gate",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "earth_wall",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fenceq",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "garden_gate",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "platform_gates",
+   "count": 29,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "arch",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bodenschwelle",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "grille",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "large_block",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "roller_shutter",
+   "count": 28,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "hemisphere",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "kissing_gate;gate",
+   "count": 27,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "cable",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fe",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "fende",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "horse_barrier",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "portal",
+   "count": 26,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "bars",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "bar",
+   "match": "alias"
+  },
+  {
+   "value": "krall",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "mooring",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  },
+  {
+   "value": "paint",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "paint",
+   "match": "name"
+  },
+  {
+   "value": "post",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "post",
+   "match": "name"
+  },
+  {
+   "value": "stone_wall",
+   "count": 25,
+   "fraction": 0,
+   "inWiki": false,
+   "description": "",
+   "icon": "fence",
+   "match": "group"
+  }
+ ]
+}
