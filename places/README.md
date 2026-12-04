@@ -88,15 +88,16 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Today: all 170 cities of the mirror's world list are captured — 613,711 places**, thirty-nine of
+**Today: all 170 cities of the mirror's world list are captured — 663,704 places**, forty-five of
 them at city bounds (Seoul 116,349, Osaka 47,117, Tehran 39,620, Bengaluru 34,959, Taipei 34,824,
-Singapore 29,233, Kyoto 24,045, Baghdad 21,751, Delhi 21,380, Lisbon 17,994, Kuala Lumpur 17,130,
-Tashkent 14,534, Kathmandu 14,256, Tbilisi 12,915, Mumbai 11,543, Yerevan 9,369, Montevideo 9,213,
-Chennai 9,170, Manila 8,349, Tallinn 8,120, Abu Dhabi 8,081, Baku 7,556, Hong Kong 7,182,
-Venice 5,784, Ljubljana 5,351, Phnom Penh 5,259, Geneva 4,744, Luxembourg 4,536, Doha 4,223,
-Tel Aviv 3,523, Colombo 3,345, Vientiane 3,252, Jerusalem 3,106, Kolkata 2,859, Beirut 2,735,
-Kigali 2,048, Nicosia 1,800, Monaco 831, Valletta 555 — 578,641 places inside their own boundaries)
-and the rest as 1.2 km disks (Asia 56 cities / 526,172 places, Europe 47 / 58,815, South America
+Singapore 29,233, Dhaka 26,255, Kyoto 24,045, Baghdad 21,751, Delhi 21,380, Lisbon 17,994,
+Kuala Lumpur 17,130, Tashkent 14,534, Kathmandu 14,256, Tbilisi 12,915, Mumbai 11,543, Yerevan 9,369,
+Montevideo 9,213, Chennai 9,170, Manila 8,349, Yangon 8,252, Tallinn 8,120, Abu Dhabi 8,081,
+Baku 7,556, Lahore 7,199, Hong Kong 7,182, Venice 5,784, Ljubljana 5,351, Phnom Penh 5,259,
+Geneva 4,744, Islamabad 4,669, Astana 4,632, Luxembourg 4,536, Doha 4,223, Tel Aviv 3,523,
+Colombo 3,345, Vientiane 3,252, Jerusalem 3,106, Kolkata 2,859, Beirut 2,735, Kigali 2,048,
+Nicosia 1,800, Monaco 831, Valletta 555, Muscat 54 — 629,702 places inside their own boundaries)
+and the rest as 1.2 km disks (Asia 56 cities / 576,165 places, Europe 47 / 58,815, South America
 13 / 12,679, Africa 24 / 7,982, North America 20 / 5,948, Oceania 10 / 2,115). India's five cities
 are all read as their own shapes: 79,911 places. A city that has not been read yet would still be
 written `pending` with zero places; none is.
