@@ -54,7 +54,11 @@ source/<id>.json           the raw capture a city file is built from
 
 Only the tags a card can show are kept (`name`, the kind key, `addr:*`,
 `opening_hours`, `phone`/`contact:phone`, `website`/`contact:website`), so a city
-file stays small enough for a phone to load on demand.
+file stays small enough for a phone to load on demand. A city still too big for
+that is written as numbered parts of 1 MB under `cities/<id>/<n>.json`, and its
+own file carries `parts` and `partCount` instead of `places` — Seoul, at 116,349
+places, is a 1.8 KB record and 28 parts. `mirror/scripts/lib/city-parts.mjs`
+decides the split, and the dataset check refuses a part over the limit.
 
 ## The phases
 
@@ -76,18 +80,18 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Today: all 170 cities of the mirror's world list are captured — 568,515 places**, thirty-seven of
+**Today: all 170 cities of the mirror's world list are captured — 613,711 places**, thirty-nine of
 them at city bounds (Seoul 116,349, Osaka 47,117, Tehran 39,620, Bengaluru 34,959, Taipei 34,824,
-Singapore 29,233, Delhi 21,380, Lisbon 17,994, Kuala Lumpur 17,130, Tashkent 14,534, Kathmandu
-14,256, Tbilisi 12,915, Mumbai 11,543, Yerevan 9,369, Montevideo 9,213, Chennai 9,170, Manila 8,349,
-Tallinn 8,120, Abu Dhabi 8,081, Baku 7,556, Hong Kong 7,182, Venice 5,784, Ljubljana 5,351,
-Phnom Penh 5,259, Geneva 4,744, Luxembourg 4,536, Doha 4,223, Tel Aviv 3,523, Colombo 3,345,
-Vientiane 3,252, Jerusalem 3,106, Kolkata 2,859, Beirut 2,735, Kigali 2,048, Nicosia 1,800,
-Monaco 831, Valletta 555 — 532,845 places inside their own boundaries) and the rest as 1.2 km disks
-(Asia 56 cities / 480,976 places, Europe 47 / 58,815, South America 13 / 12,679, Africa 24 / 7,982,
-North America 20 / 5,948, Oceania 10 / 2,115). India's five cities are all read as their own shapes:
-79,911 places. A city that has not been read yet would still be written `pending` with zero places;
-none is.
+Singapore 29,233, Kyoto 24,045, Baghdad 21,751, Delhi 21,380, Lisbon 17,994, Kuala Lumpur 17,130,
+Tashkent 14,534, Kathmandu 14,256, Tbilisi 12,915, Mumbai 11,543, Yerevan 9,369, Montevideo 9,213,
+Chennai 9,170, Manila 8,349, Tallinn 8,120, Abu Dhabi 8,081, Baku 7,556, Hong Kong 7,182,
+Venice 5,784, Ljubljana 5,351, Phnom Penh 5,259, Geneva 4,744, Luxembourg 4,536, Doha 4,223,
+Tel Aviv 3,523, Colombo 3,345, Vientiane 3,252, Jerusalem 3,106, Kolkata 2,859, Beirut 2,735,
+Kigali 2,048, Nicosia 1,800, Monaco 831, Valletta 555 — 578,641 places inside their own boundaries)
+and the rest as 1.2 km disks (Asia 56 cities / 526,172 places, Europe 47 / 58,815, South America
+13 / 12,679, Africa 24 / 7,982, North America 20 / 5,948, Oceania 10 / 2,115). India's five cities
+are all read as their own shapes: 79,911 places. A city that has not been read yet would still be
+written `pending` with zero places; none is.
 
 ## How to add a city
 
@@ -120,12 +124,13 @@ the last tile is done. Each attempt is bounded (75 s per host, `OVERPASS_ATTEMPT
 stderr, so one hanging host cannot own a run. `.jobs/` is working state and is never published.
 
 Tiles are ordered by distance from the city point, so a short run reads the city a person means
-first — without that, Monaco's eight-tile start was all sea and the French shore. Twenty-three cities
+first — without that, Monaco's eight-tile start was all sea and the French shore. Twenty-five cities
 have been read this way, each finished start-to-finish over several bounded runs: Delhi (78 tiles),
-Singapore (83), Tehran (44), Abu Dhabi (42), Seoul (41), Tashkent (40), Vientiane (37), Bengaluru
-(36), Tbilisi (36), Phnom Penh (36), Doha (22), Osaka (20), Taipei (20), Yerevan (20), Baku (15),
-Kuala Lumpur (14), Hong Kong (11), Manila (10), Jerusalem (9), Tel Aviv (7), Colombo (6), Beirut (3)
-and Nicosia (2). The next city starts with `--tiles` and continues from the next queued tile.
+Singapore (83), Kyoto (49), Baghdad (49), Tehran (44), Abu Dhabi (42), Seoul (41), Tashkent (40),
+Vientiane (37), Bengaluru (36), Tbilisi (36), Phnom Penh (36), Doha (22), Osaka (20), Taipei (20),
+Yerevan (20), Baku (15), Kuala Lumpur (14), Hong Kong (11), Manila (10), Jerusalem (9), Tel Aviv (7),
+Colombo (6), Beirut (3) and Nicosia (2). The next city starts with `--tiles` and continues from the
+next queued tile.
 
 What a job has read is a list of tile indices (`mirror/scripts/lib/tile-queue.mjs`), never a
 subtraction from the queue's length: a requeued tile would be counted as one read twice, and a queue
