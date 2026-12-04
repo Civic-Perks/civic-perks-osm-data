@@ -76,13 +76,17 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Today: all 170 cities of the mirror's world list are captured — 139,221 places**, fourteen of them
-at city bounds (Lisbon 17,994, Kathmandu 14,256, Mumbai 11,543, Montevideo 9,213, Chennai 9,170,
-Tallinn 8,120, Venice 5,784, Ljubljana 5,351, Geneva 4,744, Luxembourg 4,536, Kolkata 2,859, Kigali
-2,048, Monaco 831, Valletta 555 — 97,004 places inside their own boundaries) and the rest as 1.2 km
-disks (Europe 47 cities / 58,815 places, Asia 56 / 51,682, South America 13 / 12,679, Africa 24 /
-7,982, North America 20 / 5,948, Oceania 10 / 2,115). A city that has not been read yet would still
-be written `pending` with zero places; none is.
+**Today: all 170 cities of the mirror's world list are captured — 327,216 places**, thirty-one of
+them at city bounds (Bengaluru 34,959, Taipei 34,824, Singapore 29,233, Delhi 21,380, Lisbon 17,994,
+Kathmandu 14,256, Tbilisi 12,915, Mumbai 11,543, Yerevan 9,369, Montevideo 9,213, Chennai 9,170,
+Tallinn 8,120, Abu Dhabi 8,081, Baku 7,556, Hong Kong 7,182, Venice 5,784, Ljubljana 5,351,
+Phnom Penh 5,259, Geneva 4,744, Luxembourg 4,536, Doha 4,223, Tel Aviv 3,523, Colombo 3,345,
+Vientiane 3,252, Jerusalem 3,106, Kolkata 2,859, Beirut 2,735, Kigali 2,048, Nicosia 1,800,
+Monaco 831, Valletta 555 — 289,746 places inside their own boundaries) and the rest as 1.2 km disks
+(Asia 56 cities / 239,677 places, Europe 47 / 58,815, South America 13 / 12,679, Africa 24 / 7,982,
+North America 20 / 5,948, Oceania 10 / 2,115). India's five cities are all read as their own shapes:
+79,911 places. A city that has not been read yet would still be written `pending` with zero places;
+none is.
 
 ## How to add a city
 
@@ -115,10 +119,12 @@ the last tile is done. Each attempt is bounded (75 s per host, `OVERPASS_ATTEMPT
 stderr, so one hanging host cannot own a run. `.jobs/` is working state and is never published.
 
 Tiles are ordered by distance from the city point, so a short run reads the city a person means
-first — without that, Monaco's eight-tile start was all sea and the French shore. Mumbai (28 tiles),
-Chennai (23), Kolkata (15) and Kathmandu (4) were the last cities read this way, each finished
-start-to-finish over several bounded runs; the next city starts with `--tiles` and continues from
-the next queued tile.
+first — without that, Monaco's eight-tile start was all sea and the French shore. The last batch read
+seventeen cities this way, each finished start-to-finish over several bounded runs: Delhi (78 tiles),
+Bengaluru (36), Singapore (83), Taipei (20), Tbilisi (36), Yerevan (20), Abu Dhabi (42), Baku (15),
+Hong Kong (11), Phnom Penh (36), Doha (22), Tel Aviv (7), Colombo (6), Vientiane (37), Jerusalem (9),
+Beirut (3) and Nicosia (2). The next city starts with `--tiles` and continues from the next queued
+tile.
 
 What a job has read is a list of tile indices (`mirror/scripts/lib/tile-queue.mjs`), never a
 subtraction from the queue's length: a requeued tile would be counted as one read twice, and a queue
