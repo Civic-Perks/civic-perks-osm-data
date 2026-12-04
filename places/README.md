@@ -76,7 +76,8 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Today: all 170 cities of the mirror's world list are captured — 45,758 places** (Europe 47 cities /
+**Today: all 170 cities of the mirror's world list are captured — 63,552 places**, one of them at
+city bounds (Lisbon, 17,994 places inside its own polygon) and the rest as 1.2 km disks (Europe 47 cities /
 13,100 places, Asia 56 / 14,707, Africa 24 / 6,122, North America 20 / 5,948, South America 13 / 3,766,
 Oceania 10 / 1,915). A city that has not been read yet would still be written `pending` with zero
 places; none is.
@@ -94,6 +95,23 @@ places, tried against three public Overpass hosts with a naming User-Agent. That
 is a pilot's shape, not a city's: full-city coverage needs tiled captures (each
 tile is one Overpass answer) and is the per-city work of the next pass. The file
 records `radiusMeters`, so no client can mistake a disk for a city.
+
+## A city that is the city, read in pieces
+
+`mirror/scripts/fetch-cities-bbox.mjs` reads the city's administrative boundary and captures the
+places inside its box, so a file can say "the city" instead of "a 1.2 km disk around it". Public
+Overpass instances are often at capacity, so the tool is built for that:
+
+```bash
+node mirror/scripts/fetch-cities-bbox.mjs --force --tiles 6 lisbon   # one piece
+node mirror/scripts/fetch-cities-bbox.mjs --tiles 8 lisbon           # resume
+```
+
+One run reads at most `--tiles` tiles (4 by default) and saves the boundary, the tile list and every
+place kept in `mirror/places/.jobs/<city>.json` after each tile; the source file is written only when
+the last tile is done. Each attempt is bounded (75 s per host, `OVERPASS_ATTEMPT_MS`) and named on
+stderr, so one hanging host cannot own a run. Lisbon is 195 tiles at 0.05° and is being filled tile
+by tile. `.jobs/` is working state and is never published.
 
 For a whole continent, use the batch tool: it asks for several cities' disks in
 one query and splits the answer locally by distance, falling back to one city at
