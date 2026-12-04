@@ -60,6 +60,14 @@ own file carries `parts` and `partCount` instead of `places` — Seoul, at 116,3
 places, is a 1.8 KB record and 28 parts. `mirror/scripts/lib/city-parts.mjs`
 decides the split, and the dataset check refuses a part over the limit.
 
+Every file under `places/` is at most 1 MB. A raw capture — the record of one
+read of a city, in `source/<id>.json` — is split the same way when its places
+do not fit: `source/<id>/<n>.json` holds the places, and the record keeps the
+polygon, box, tiles and count. `mirror/scripts/lib/source-parts.mjs` decides it,
+`mirror/scripts/split-source-captures.mjs` rewrites older captures, and the
+fetch script writes a new one through the same module.
+
+
 ## The phases
 
 | Phase | Continent | Cities in the tree |
