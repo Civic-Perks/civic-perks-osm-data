@@ -11,6 +11,7 @@ osm-icons.json          the list a map draws, in one file (25 keys, 5,365 values
 index.json              counts and the file of every kind
 groups/<key>.json       one key: every value with its count, description and icon
 maki.json               the icon vocabulary (names only; Maki is CC0)
+presets/maki.json       the iD editor's presets drawn with a Maki icon (ISC), pinned by version
 source/                 the cached answers this tree was built from
 ```
 
@@ -61,6 +62,22 @@ so a complete rebuild cannot bloat a phone's city client.
 
 The cached answers live in `source/`, so a rebuild without network reproduces
 the same tree; delete a cache file to re-read that key.
+
+## The iD presets
+
+`presets/maki.json` is a snapshot of the [iD tagging schema](https://github.com/openstreetmap/id-tagging-schema)'s
+`dist/presets.json`, kept only where the preset draws with a Maki name (517 of 1,742 in 7.3.0). It is
+the editor's opinion on which tag pair a thing is: `amenity=animal_boarding` is drawn `veterinary`,
+`aeroway=helipad` is drawn `heliport`. The app's generated icon table fills the pairs the census left
+without their own drawing from it — 205 of them — and never overrides a census pair.
+
+```bash
+node scripts/fetch-id-presets.mjs                  # pinned 7.3.0
+node scripts/fetch-id-presets.mjs --version 7.4.0  # a newer schema
+```
+
+The snapshot is committed, so the table builds without network. Presets drawn with temaki,
+font-awesome or roentgen are dropped: those files are not vendored in the app.
 
 ## Where it is published
 
