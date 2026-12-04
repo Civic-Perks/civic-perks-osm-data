@@ -76,12 +76,12 @@ The mirror's continent cut has six files, so the sub-phases the author named
 keep their place in `phase-order.json`; a country's own file is the unit that
 gets captured, whatever phase it belongs to.
 
-**Today: all 170 cities of the mirror's world list are captured — 83,653 places**, seven of them at
-city bounds (Lisbon 17,994, Venice 5,784, Ljubljana 5,351, Geneva 4,744, Luxembourg 4,536, Monaco 831,
-Valletta 555 — 39,795 places inside their own boundaries) and the rest as 1.2 km disks (Europe 47
-cities / 50,995 places, Asia 56 / 14,707, Africa 24 / 6,122, North America 20 / 5,948, South America
-13 / 3,766, Oceania 10 / 2,115). A city that has not been read yet would still be written `pending`
-with zero places; none is.
+**Today: all 170 cities of the mirror's world list are captured — 102,246 places**, ten of them at
+city bounds (Lisbon 17,994, Montevideo 9,213, Tallinn 8,120, Venice 5,784, Ljubljana 5,351, Geneva
+4,744, Luxembourg 4,536, Kigali 2,048, Monaco 831, Valletta 555 — 59,176 places inside their own
+boundaries) and the rest as 1.2 km disks (Europe 47 cities / 58,815 places, Asia 56 / 14,707, South
+America 13 / 12,679, Africa 24 / 7,982, North America 20 / 5,948, Oceania 10 / 2,115). A city that has not been read yet would still
+be written `pending` with zero places; none is.
 
 ## How to add a city
 
@@ -114,9 +114,10 @@ the last tile is done. Each attempt is bounded (75 s per host, `OVERPASS_ATTEMPT
 stderr, so one hanging host cannot own a run. `.jobs/` is working state and is never published.
 
 Tiles are ordered by distance from the city point, so a short run reads the city a person means
-first — without that, Monaco's eight-tile start was all sea and the French shore. Ljubljana was the
-last city read this way (24 tiles, finished start-to-finish over six bounded runs); the next city
-starts with `--tiles` and continues from the next queued tile.
+first — without that, Monaco's eight-tile start was all sea and the French shore. Ljubljana (24
+tiles) and Tallinn (22 tiles) were the last two cities read this way, each finished start-to-finish
+over several bounded runs; the next city starts with `--tiles` and continues from the next queued
+tile.
 
 What a job has read is a list of tile indices (`mirror/scripts/lib/tile-queue.mjs`), never a
 subtraction from the queue's length: a requeued tile would be counted as one read twice, and a queue
