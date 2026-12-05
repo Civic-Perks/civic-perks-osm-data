@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.05,"west":120.06,"north":30.06,"east":120.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7884786793",30.05331,120.06157,"里山渡口","amenity/ferry_terminal"],["node/7884786797",30.05977,120.06239,"东洲轮渡口","amenity/ferry_terminal"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.24,"west":120,"north":30.25,"east":120.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11593841572",30.24326,120.00324,"蔚来换电站","amenity/charging_station"],["way/1093272624",30.24717,120.00168,"闲林和睦小学","amenity/school"]]}

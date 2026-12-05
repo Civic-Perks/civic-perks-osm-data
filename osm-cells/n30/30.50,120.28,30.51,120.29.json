@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.5,"west":120.28,"north":30.51,"east":120.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2477776880",30.50576,120.28783,"卫生服务站","amenity/hospital"],["way/240398594",30.50624,120.28844,"健身点","leisure/playground"]]}

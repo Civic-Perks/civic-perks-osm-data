@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.17,"west":120.07,"north":30.18,"east":120.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3610057782",30.17,120.07067,"留泗路午山场西自行车租赁点","amenity/bicycle_rental"],["way/1098765729",30.1747,120.07863,"午山社区","office/government"]]}

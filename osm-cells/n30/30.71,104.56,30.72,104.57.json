@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.71,"west":104.56,"north":30.72,"east":104.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6060152159",30.71513,104.56272,"乡村小厨","amenity/restaurant"],["way/643863024",30.71571,104.56751,"淮口客运站","amenity/bus_station"]]}
