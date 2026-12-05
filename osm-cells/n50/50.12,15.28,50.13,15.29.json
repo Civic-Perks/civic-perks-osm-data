@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.12,"west":15.28,"north":50.13,"east":15.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/813944288",50.12078,15.2812,"TIR","amenity/parking"],["node/2608060998",50.1212,15.28143,"Shell","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.04,"west":4.5,"north":50.05,"east":4.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1223244004",50.04192,4.50098,"Lukoil","amenity/fuel"],["way/733695133",50.04568,4.50502,"Douane","office/government"]]}

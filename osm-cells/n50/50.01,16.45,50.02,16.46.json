@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.01,"west":16.45,"north":50.02,"east":16.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5403977239",50.01325,16.45562,"Hnátnice","amenity/post_office"],["way/424057854",50.01339,16.45552,"Coop Konzum","shop/convenience"]]}
