@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.14,"west":3.12,"north":51.15,"east":3.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6744639780",51.14245,3.1275,"Mini Bib","amenity/public_bookcase"],["way/1023620368",51.14399,3.12056,"POV Parking 1","amenity/parking"]]}

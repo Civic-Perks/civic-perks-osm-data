@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.25,"west":30.78,"north":52.26,"east":30.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/244676471",52.25085,30.78365,"ФАП","amenity/doctors"],["way/244919180",52.25535,30.78276,"лазня","leisure/sauna"]]}
