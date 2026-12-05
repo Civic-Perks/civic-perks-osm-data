@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.8,"west":116.65,"north":39.81,"east":116.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/255022307",39.80924,116.65761,"北京市公安局通州分局法制支队","office/government"],["way/255022311",39.80963,116.65791,"通州区看守所","amenity/prison"]]}

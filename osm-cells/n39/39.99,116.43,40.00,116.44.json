@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.99,"west":116.43,"north":40,"east":116.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9974121427",39.99607,116.43136,"蔚来超充站","amenity/charging_station"],["way/1566993146",39.99901,116.43537,"北京北辰高尔夫球会","leisure/golf_course"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.8,"west":116.86,"north":39.81,"east":116.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1499940852",39.80325,116.86981,"西集消防救援站","amenity/fire_station"],["way/1499940839",39.80586,116.86381,"西集应急方舱医院","healthcare/yes"]]}
