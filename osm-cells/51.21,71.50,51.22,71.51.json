@@ -1,1 +1,0 @@
-{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.21,"west":71.5,"north":51.22,"east":71.51},"source":"OpenStreetMap via Overpass API","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4714631189",51.212711,71.506609,"Аян","amenity/cafe"],["way/259330181",51.212818,71.506724,"грузовая мойка","amenity/car_wash"]]}
