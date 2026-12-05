@@ -1,19 +1,24 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-05T02:01:30.701Z",
- "source": "OpenStreetMap via Overpass API",
+ "at": "2026-12-05T14:21:07.994Z",
+ "source": "OpenStreetMap via Overpass API and Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
  "counts": {
   "cities": 170,
   "placesRead": 875370,
-  "places": 853853,
-  "cells": 13448,
+  "places": 1022762,
+  "cells": 33805,
   "withoutKind": 500,
-  "droppedByCellCap": 21017
+  "droppedByCellCap": 21103,
+  "countries": 1,
+  "placesFromCountries": 191282
  },
+ "countries": [
+  "PT"
+ ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 81822,
+ "largestBytes": 81844,
  "largestFile": "27.67,85.34,27.68,85.35.json",
  "maxBytes": 1000000
 }

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.21,"west":-8.53,"north":41.22,"east":-8.52},"source":"OpenStreetMap via Overpass API and Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/539470499",41.21408,-8.5249,"BP","amenity/car_wash"],["way/539470502",41.21413,-8.52476,"BP","amenity/fuel"]]}

@@ -16,7 +16,18 @@ continents/<id>.json       one continent: its countries, their counts
 countries/<ISO>.json       one country: its cities, their counts
 cities/<id>.json           one city: its places
 source/<id>.json           the raw capture a city file is built from
+cells/<cell>.json          one 0.01° box: the places a map reads around a street
+cells/index.json           the cells' totals and the rule they follow
 ```
+
+A city is cut into parts that carry no position, so a phone near a street cannot ask a city file
+for "the shops around me". `cells/` is the same named places re-cut by the 0.01° box they stand in,
+built by `node mirror/scripts/build-place-cells.mjs` and published as `osm-cells/` in the data
+repository. The same build cuts a published country extract into the same grid (`--country PT`), so
+a country's places are answered by a cell like any other; `shared/osm-country-cells.js` states the
+one difference between the row shapes (a settlement's `village` becomes `place/village`). A place
+row is `[id, lat, lon, name, kind]`, and a file never carries a phone, an
+address or a website. Each file is under one megabyte; the densest 900 places of a cell are kept.
 
 ## What a city file holds
 
