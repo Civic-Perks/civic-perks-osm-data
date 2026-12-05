@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.89,"west":120.04,"north":35.9,"east":120.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12973076635",35.89748,120.04255,"青岛市公安局黄岛分局灵山湾派出所","amenity/police"],["way/450606199",35.89967,120.04675,"青西新区胶南一中","amenity/school"]]}

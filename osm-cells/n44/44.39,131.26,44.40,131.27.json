@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.39,"west":131.26,"north":44.4,"east":131.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/496578189",44.39849,131.26143,"Автопарковка","amenity/parking"],["node/5771907254",44.39868,131.26271,"Транзит","amenity/cafe"]]}

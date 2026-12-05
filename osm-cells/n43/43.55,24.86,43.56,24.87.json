@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.55,"west":24.86,"north":43.56,"east":24.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5280563933",43.55315,24.8646,"ПС Асеново","amenity/post_office"],["way/546424922",43.55325,24.86463,"Асеново","amenity/townhall"]]}

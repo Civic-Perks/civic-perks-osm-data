@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.84,"west":87.52,"north":43.85,"east":87.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6832552686",43.84075,87.52649,"中铁快运","amenity/post_office"],["way/665420678",43.84638,87.52572,"长运石油","amenity/fuel"]]}

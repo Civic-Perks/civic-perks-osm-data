@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.47,"west":26.01,"north":42.48,"east":26.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9631321861",42.47677,26.01366,"Петрол","amenity/fuel"],["way/236681949",42.47724,26.01409,"ТИР паркинг","amenity/parking"]]}
