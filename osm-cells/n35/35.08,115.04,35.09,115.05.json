@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.08,"west":115.04,"north":35.09,"east":115.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14403062544",35.08852,115.04125,"中国邮政","amenity/post_office"],["way/1582831559",35.08916,115.04062,"小井初中","amenity/school"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.76,"west":118.4,"north":33.77,"east":118.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8712686665",33.76585,118.40297,"公共厕所","amenity/toilets"],["way/1549239223",33.76901,118.40528,"吉祥老年公寓","amenity/social_facility"]]}

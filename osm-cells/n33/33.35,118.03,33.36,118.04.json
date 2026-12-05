@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.35,"west":118.03,"north":33.36,"east":118.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8440793536",33.35065,118.03434,"上塘派出所","amenity/police"],["way/909073355",33.35673,118.03951,"上塘医院","amenity/hospital"]]}

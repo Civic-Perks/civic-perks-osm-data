@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.85,"west":118.32,"north":33.86,"east":118.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11135516235",33.85013,118.32934,"洋北街道船行社区卫生服务站","amenity/clinic"],["way/927692366",33.85365,118.32965,"中国石油宿迁船行加油站","amenity/fuel"]]}

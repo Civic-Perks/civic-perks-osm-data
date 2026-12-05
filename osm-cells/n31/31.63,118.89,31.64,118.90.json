@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.63,"west":118.89,"north":31.64,"east":118.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11074517890",31.63188,118.89618,"校车停靠点","amenity/bus_station"],["way/581508684",31.63834,118.89733,"南京工业大学浦江学院(溧水校区)","amenity/college"]]}

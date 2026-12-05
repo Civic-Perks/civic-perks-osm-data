@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.71,"west":120.06,"north":31.72,"east":120.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12506950340",31.71864,120.06831,"永安行","amenity/bicycle_rental"],["way/665243938",31.71902,120.06915,"戚墅堰公交中心站","amenity/bus_station"]]}

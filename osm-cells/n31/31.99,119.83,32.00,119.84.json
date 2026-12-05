@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.99,"west":119.83,"north":32,"east":119.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13136290272",31.9925,119.83981,"国家电网","amenity/charging_station"],["way/1236042278",31.99366,119.83112,"孟河镇消防站","amenity/fire_station"]]}

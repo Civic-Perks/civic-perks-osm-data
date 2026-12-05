@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.45,"west":120.54,"north":31.46,"east":120.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/857454379",31.45323,120.545,"苏州监狱","amenity/prison"],["way/857454380",31.45769,120.54835,"苏州看守所","amenity/police"]]}
