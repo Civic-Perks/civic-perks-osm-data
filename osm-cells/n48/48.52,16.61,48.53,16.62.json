@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.52,"west":16.61,"north":48.53,"east":16.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2121193248",48.52006,16.61651,"BP","amenity/fuel"],["way/1379122613",48.5207,16.61401,"w4storage","shop/storage_rental"]]}

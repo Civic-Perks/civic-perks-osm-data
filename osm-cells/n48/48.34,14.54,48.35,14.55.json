@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.34,"west":14.54,"north":48.35,"east":14.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3486085850",48.34749,14.5416,"FF Pregarten","amenity/fire_station"],["node/841517103",48.34965,14.5404,"Polizei","amenity/police"]]}
