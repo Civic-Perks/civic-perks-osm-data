@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.89,"west":119.4,"north":36.9,"east":119.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7283816401",36.89193,119.40172,"昌邑公共自行车(昌邑监察大队站)","amenity/bicycle_rental"],["way/373163423",36.89301,119.40101,"昌邑市看守所","amenity/prison"]]}

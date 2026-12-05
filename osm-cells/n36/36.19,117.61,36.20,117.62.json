@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.19,"west":117.61,"north":36.2,"east":117.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13096643013",36.19758,117.61393,"中国石化","amenity/fuel"],["node/13096643014",36.19758,117.61437,"石化易电","amenity/charging_station"]]}
