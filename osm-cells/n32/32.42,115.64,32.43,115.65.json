@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.42,"west":115.64,"north":32.43,"east":115.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1387592385",32.42227,115.64376,"往流渡口","amenity/ferry_terminal"],["node/1387645292",32.42347,115.64301,"邢郢渡口","amenity/ferry_terminal"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.39,"west":119.45,"north":32.4,"east":119.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2648929282",32.39031,119.45667,"扬州农村商业银行","amenity/bank"],["way/363061710",32.39863,119.45601,"大润发（广陵店）","shop/mall"]]}

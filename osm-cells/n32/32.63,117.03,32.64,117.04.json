@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.63,"west":117.03,"north":32.64,"east":117.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4620343909",32.63158,117.03649,"大二区公交站","amenity/bicycle_rental"],["way/451043262",32.63434,117.03795,"大通区第二小学","amenity/school"]]}
