@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.48,"west":79.3,"north":40.49,"east":79.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1039107901",40.48709,79.30494,"中国石化","amenity/fuel"],["node/3818736134",40.48816,79.30652,"Police Check Point","amenity/police"]]}

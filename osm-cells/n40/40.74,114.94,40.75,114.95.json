@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.74,"west":114.94,"north":40.75,"east":114.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5224896650",40.74,114.94733,"机场","amenity/bus_station"],["way/499608001",40.7404,114.94969,"中国航油","amenity/fuel"]]}

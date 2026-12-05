@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.43,"west":116.22,"north":40.44,"east":116.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8868168911",40.43069,116.22908,"北京农商银行","amenity/bank"],["way/958452121",40.43819,116.22239,"大庄科乡社区卫生服务中心","amenity/clinic"]]}

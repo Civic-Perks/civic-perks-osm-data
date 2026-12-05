@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.39,"west":114.66,"north":39.4,"east":114.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11799905584",39.3918,114.66205,"国家电网","amenity/charging_station"],["way/1270648818",39.39215,114.66448,"中国石化","amenity/fuel"]]}
