@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.09,"west":27.09,"north":54.1,"east":27.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12677135129",54.09157,27.09499,"Амбулатория","amenity/doctors"],["way/475155689",54.09749,27.09127,"Белпошта","amenity/post_office"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.46,"west":26.39,"north":54.47,"east":26.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10584467473",54.46983,26.39293,"Мойка самообслуживания","amenity/car_wash"],["way/40130626",54.46988,26.39196,"СТО","shop/car_repair"]]}

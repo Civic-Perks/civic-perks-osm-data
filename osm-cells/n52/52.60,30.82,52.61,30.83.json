@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.6,"west":30.82,"north":52.61,"east":30.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/273262323",52.60116,30.826,"ФАП","amenity/clinic"],["node/6790051386",52.60654,30.82743,"Заправка «Белоруснефть»","amenity/fuel"]]}
