@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":-1.76,"north":12.35,"east":-1.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12922254747",12.34628,-1.75805,"CSPS","amenity/hospital"],["node/12922254859",12.34793,-1.75923,"Ecole primaire","amenity/school"]]}
