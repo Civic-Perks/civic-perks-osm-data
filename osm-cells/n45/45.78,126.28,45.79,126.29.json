@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.78,"west":126.28,"north":45.79,"east":126.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10722128891",45.78671,126.28966,"东发供电所","office/energy_supplier"],["way/960988761",45.78791,126.2881,"东发中心学校","amenity/school"]]}

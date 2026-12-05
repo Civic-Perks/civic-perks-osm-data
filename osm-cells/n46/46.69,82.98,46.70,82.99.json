@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.69,"west":82.98,"north":46.7,"east":82.99},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8380640858",46.69817,82.98304,"Taxis","amenity/taxi"],["way/787697171",46.69862,82.98421,"City Bus","amenity/bus_station"]]}

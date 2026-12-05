@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.66,"west":126.59,"north":45.67,"east":126.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/909192853",45.66157,126.59203,"南岗大队消防935中队","amenity/fire_station"],["node/7915338810",45.663,126.59444,"光宇道口","amenity/bus_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.61,"west":84.83,"north":45.62,"east":84.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/255894007",45.61611,84.83802,"驾考中心","amenity/driver_training"],["way/255894008",45.61643,84.83697,"拘留所","amenity/police"]]}
