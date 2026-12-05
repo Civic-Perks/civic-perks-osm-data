@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":24.95,"west":102.69,"north":24.96,"east":102.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1057055767",24.95139,102.69446,"中国石油","amenity/fuel"],["node/13843934989",24.9599,102.69094,"公共厕所","amenity/toilets"]]}

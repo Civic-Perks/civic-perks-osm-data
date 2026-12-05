@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.02,"west":114.26,"north":23.03,"east":114.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1193790089",23.02689,114.26195,"出租车及网约车上客区","amenity/taxi"],["way/1193790021",23.02778,114.26251,"赣深高铁仲恺站公交总站","amenity/bus_station"]]}

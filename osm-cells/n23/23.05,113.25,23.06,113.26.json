@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.05,"west":113.25,"north":23.06,"east":113.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8557238992",23.05106,113.25825,"西一下北渡口","amenity/ferry_terminal"],["way/1238492354",23.05503,113.25123,"永通驾校","amenity/driver_training"]]}

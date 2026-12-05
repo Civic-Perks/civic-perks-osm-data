@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.11,"west":112.86,"north":23.12,"east":112.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13519331429",23.1167,112.86681,"南方电网","amenity/charging_station"],["way/407489602",23.11683,112.86687,"三水南站公交站场","amenity/bus_station"]]}

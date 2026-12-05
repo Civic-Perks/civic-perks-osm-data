@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.5,"west":113.3,"north":23.51,"east":113.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/493262413",23.50488,113.308,"中国海油 CNOOC","amenity/fuel"],["node/13533373666",23.50548,113.30661,"广东交通集团充电站","amenity/charging_station"]]}

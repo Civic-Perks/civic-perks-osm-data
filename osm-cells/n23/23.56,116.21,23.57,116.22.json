@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.56,"west":116.21,"north":23.57,"east":116.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11035002613",23.56576,116.21101,"白塔人民法庭","amenity/courthouse"],["way/1188380007",23.56725,116.21055,"白塔医院","amenity/hospital"]]}
