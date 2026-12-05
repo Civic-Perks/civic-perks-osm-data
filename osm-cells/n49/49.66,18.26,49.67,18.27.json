@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.66,"west":18.26,"north":49.67,"east":18.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10070035749",49.66129,18.26619,"MOL","shop/yes"],["way/1230890766",49.66137,18.26538,"BUS","amenity/parking"]]}
