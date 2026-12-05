@@ -1,6 +1,6 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-05T14:21:07.994Z",
+ "at": "2026-12-05T14:25:06.665Z",
  "source": "OpenStreetMap via Overpass API and Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
@@ -18,7 +18,7 @@
   "PT"
  ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 81844,
+ "largestBytes": 81822,
  "largestFile": "27.67,85.34,27.68,85.35.json",
  "maxBytes": 1000000
 }
