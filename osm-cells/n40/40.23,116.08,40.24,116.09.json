@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.23,"west":116.08,"north":40.24,"east":116.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8747961105",40.23609,116.08866,"新冠疫苗接种点","amenity/clinic"],["way/687779817",40.23612,116.08555,"北京昌平砺志国防教育培训学校","amenity/school"]]}

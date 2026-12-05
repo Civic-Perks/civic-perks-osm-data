@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.55,"west":23.74,"north":41.56,"east":23.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12871245525",41.55335,23.74801,"Каравана","amenity/bar"],["way/1160192088",41.55374,23.74731,"ОУ \"Христо Ботев\"","amenity/school"]]}

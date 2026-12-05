@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.96,"west":85.36,"north":41.97,"east":85.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3836732703",41.96797,85.36832,"Police Checkpoint","amenity/police"],["way/1096790552",41.9699,85.36339,"S I P P Fuel","amenity/fuel"]]}
