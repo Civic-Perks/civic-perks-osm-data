@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":28.15,"west":119.64,"north":28.16,"east":119.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9979025905",28.15173,119.64101,"Nio Power","amenity/charging_station"],["way/1089366565",28.15189,119.64033,"中国石化","amenity/fuel"]]}

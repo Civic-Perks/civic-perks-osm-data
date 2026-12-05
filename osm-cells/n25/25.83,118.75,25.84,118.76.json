@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.83,"west":118.75,"north":25.84,"east":118.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3144952564",25.83361,118.7596,"同安卫生院","amenity/hospital"],["node/3144952565",25.83392,118.75906,"同安派出所","amenity/police"]]}

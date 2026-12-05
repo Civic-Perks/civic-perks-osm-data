@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.1,"west":120.18,"north":27.11,"east":120.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3925046261",27.10561,120.18718,"景区公交车站","amenity/bus_station"],["way/389348702",27.10583,120.18853,"景区入口广场","amenity/parking"]]}
